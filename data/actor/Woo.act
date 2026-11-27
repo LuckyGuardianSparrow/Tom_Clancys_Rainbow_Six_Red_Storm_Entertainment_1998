@@ -1,0 +1,26 @@
+"Tracy Woo"		// Actor Name
+"woof.bmp"		// Graphic of team member that appears in Team Window
+"wool.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+50			// Agression
+75			// Leadership
+85			// Self-control
+96			// Stamina
+96			// Teamwork
+30			// Demolitions
+85			// Electronics
+80			// Firearms
+50			// Grenades
+98			// Stealth
+1000			// Radio voice pitch adjustment (1000 = normal)
+"woo.bmp"		// Headshot of team member that appears in Content Window
+"Woo.bio"		// Background text file
+"american.bmp"		// Nationality flag bitmap
+"woo.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"FEMALE"			// Sex, MALE or FEMALE
+1, .945, 1			// scale
+"woo_hrt_light.bmp"		// HRT light face texture
+"woo_camo_light.bmp"	// Camo light face texture
+"woo_camo_light.bmp"		// Desert light face texture
