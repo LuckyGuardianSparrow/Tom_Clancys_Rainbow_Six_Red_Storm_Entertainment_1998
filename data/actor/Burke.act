@@ -1,0 +1,26 @@
+"Andrew Burke"		// Actor Name
+"burkef.bmp"		// Graphic of team member that appears in Team Window
+"burkel.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+91			// Agression
+85			// Leadership
+75			// Self-control
+94			// Stamina
+89			// Teamwork
+75			// Demolitions
+53			// Electronics
+93			// Firearms
+67			// Grenades
+78			// Stealth
+1050			// Radio voice pitch adjustment (1000 = normal)
+"burke.bmp"		// Headshot of team member that appears in Content Window
+"Burke.bio"		// Background text file
+"british.bmp"		// Nationality flag bitmap
+"burke.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, .97, 1			// scale
+"burke_hrt_light.bmp"	// HRT light face texture
+"burke_camo_light.bmp"	// Camo light face texture
+"burke_camo_light.bmp"	// Desert light face texture
