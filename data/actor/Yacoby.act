@@ -1,0 +1,26 @@
+"Ayana Yacoby"		// Actor Name
+"yacobyf.bmp"		// Graphic of team member that appears in Team Window
+"yacobyl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+95			// Agression
+65			// Leadership
+70			// Self-control
+95			// Stamina
+75			// Teamwork
+30			// Demolitions
+86			// Electronics
+97			// Firearms
+60			// Grenades
+97			// Stealth
+1010			// Radio voice pitch adjustment (1000 = normal)
+"yacoby.bmp"		// Headshot of team member that appears in Content Window
+"Yacoby.bio"		// Background text file
+"israeli.bmp"		// Nationality flag bitmap
+"yacoby.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"FEMALE"			// Sex, MALE or FEMALE
+1, .945, 1			// scale
+"yacoby_hrt_light.bmp"	// HRT light face texture
+"yacoby_camo_light.bmp"	// Camo light face texture
+"yacoby_camo_light.bmp"	// Desert light face texture
