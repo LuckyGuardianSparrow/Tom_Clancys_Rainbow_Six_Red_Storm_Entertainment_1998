@@ -1,0 +1,26 @@
+"Gerald Morris"		// Actor Name
+"morrisf.bmp"		// Graphic of team member that appears in Team Window
+"morrisl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+40			// Agression
+72			// Leadership
+80			// Self-control
+79			// Stamina
+89			// Teamwork
+99			// Demolitions
+54			// Electronics
+80			// Firearms
+97			// Grenades
+71			// Stealth
+1050			// Radio voice pitch adjustment (1000 = normal)
+"morris.bmp"		// Headshot of team member that appears in Content Window
+"Morris.bio"		// Background text file
+"american.bmp"		// Nationality flag bitmap
+"morris.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1.05, 1			// scale
+"morris_hrt_light.bmp"		// HRT light face texture
+"morris_camo_light.bmp"		// Camo light face texture
+"morris_camo_light.bmp"		// Desert light face texture
