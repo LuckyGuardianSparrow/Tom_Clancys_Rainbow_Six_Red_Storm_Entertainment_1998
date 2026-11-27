@@ -1,0 +1,26 @@
+"Kazimiera Rakuzanka"	// Actor Name
+"rakuzanf.bmp"		// Graphic of team member that appears in Team Window
+"rakuzanl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+85			// Agression
+85			// Leadership
+60			// Self-control
+96			// Stamina
+94			// Teamwork
+50			// Demolitions
+52			// Electronics
+96			// Firearms
+70			// Grenades
+80			// Stealth
+980			// Radio voice pitch adjustment (1000 = normal)
+"rakuzank.bmp"		// Headshot of team member that appears in Content Window
+"Rakuzank.bio"		// Background text file
+"polish.bmp"		// Nationality bitmap flag
+"rakuzank.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"FEMALE"			// Sex, MALE or FEMALE
+1, .945, 1			// scale
+"rakuzanka_hrt_light.bmp"		// HRT light face texture
+"rakuzanka_camo_light.bmp"	// Camo light face texture
+"rakuzanka_camo_light.bmp"		// Desert light face texture
