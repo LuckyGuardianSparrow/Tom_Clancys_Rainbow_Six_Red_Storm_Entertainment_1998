@@ -1,0 +1,26 @@
+"Karl Haider"		// Actor Name
+"haiderf.bmp"		// Graphic of team member that appears in Team Window
+"haiderl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+100			// Agression
+75			// Leadership
+71			// Self-control
+96			// Stamina
+93			// Teamwork
+42			// Demolitions
+55			// Electronics
+89			// Firearms
+71			// Grenades
+74			// Stealth
+900			// Radio voice pitch adjustment (1000 = normal)
+"haider.bmp"		// Headshot of team member that appears in Content Window
+"Haider.bio"		// Background text file
+"austrian.bmp"		// Nationality flag bitmap
+"haider.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1.05, 1			// scale
+"haider_hrt_light.bmp"	// HRT light face texture
+"haider_camo_light.bmp"	// Camo light face texture
+"haider_camo_light.bmp"	// Desert light face texture
