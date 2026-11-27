@@ -1,0 +1,17 @@
+"Disarm Bomb"	// Type of objective
+
+50galdrum_bomb.sob	// Before objective completed model
+50galdrum_bomb.sob	// After objective completed model
+
+"cylinder"	// Collision Type
+
+"demolitions"	// Skill required
+8.0		// Minimum Time 
+
+"none.wav"	// Looping operating sound
+"C_BLMTTK.WAV"	// Sound made when shot
+"BOMB.wav"	// Objective completed sound
+0		// Looping sound 0 == FALSE, 1 == TRUE
+
+200		// Min Sound Emitter Distance in cm.
+2500		// Max Sound Emitter Distance in cm.
