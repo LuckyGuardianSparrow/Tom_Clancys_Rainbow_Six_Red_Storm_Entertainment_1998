@@ -1,0 +1,5 @@
+Selecting sound device Alto-falantes (Realtek Audio)
+   driver is {0.0.0.00000000}.{5bbbab2b-7ae1-4252-8a26-4c56a1ae858e}
+VOICECOMPRESSION: Could not find an appropriate Voxware CODEC
+Rainbow Six was not able to initialize the Voxware voice compression
+  engine; make sure Rainbow Six is correctly installed on your machine
