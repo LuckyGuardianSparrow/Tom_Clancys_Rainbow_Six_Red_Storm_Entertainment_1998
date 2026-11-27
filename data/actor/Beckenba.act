@@ -1,0 +1,26 @@
+"Lars Beckenbauer"	// Actor Name
+"beckenbf.bmp"		// Graphic of team member that appears in Team Window
+"beckenbl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+55			// Agression
+78			// Leadership
+77			// Self-control
+81			// Stamina
+74			// Teamwork
+100			// Demolitions
+91			// Electronics
+76			// Firearms
+80			// Grenades
+72			// Stealth
+900			// Radio voice pitch adjustment (1000 = normal)
+"beckenba.bmp"		// Headshot of team member that appears in Content Window
+"Beckenba.bio"		// Background text file
+"german.bmp"		// Nationality flag bitmap
+"beckenba.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1, 1			// scale
+"Beckenbauer_hrt_light.BMP"	// HRT light face texture
+"Beckenbauer_camo_light.BMP"	// Camo light face texture
+"Beckenbauer_camo_light.BMP"	// Desert light face texture
