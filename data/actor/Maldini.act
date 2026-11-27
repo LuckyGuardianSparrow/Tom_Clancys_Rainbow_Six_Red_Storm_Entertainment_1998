@@ -1,0 +1,26 @@
+"Antonio Maldini"	// Actor Name
+"maldinif.bmp"		// Graphic of team member that appears in Team Window
+"maldinil.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+50			// Agression
+60			// Leadership
+80			// Self-control
+95			// Stamina
+80			// Teamwork
+65			// Demolitions
+65			// Electronics
+90			// Firearms
+50			// Grenades
+100			// Stealth
+1075			// Radio voice pitch adjustment (1000 = normal)
+"maldini.bmp"		// Headshot of team member that appears in Content Window
+"Maldini.bio"		// Background text file
+"italian.bmp"		// Nationality flag bitmap
+"maldini.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, .97, 1			// scale
+"maldini_hrt_light.bmp"		// HRT light face texture
+"maldini_camo_light.bmp"	// Camo light face texture
+"maldini_camo_light.bmp"		// Desert light face texture
