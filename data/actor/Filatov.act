@@ -1,0 +1,26 @@
+"Genedy Filatov"		// Actor Name
+"filatovf.bmp"		// Graphic of team member that appears in Team Window
+"filatovl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+82			// Agression
+82			// Leadership
+87			// Self-control
+83			// Stamina
+88			// Teamwork
+62			// Demolitions
+36			// Electronics
+91			// Firearms
+85			// Grenades
+70			// Stealth
+930			// Radio voice pitch adjustment (1000 = normal)
+"filatov.bmp"		// Headshot of team member that appears in Content Window
+"Filatov.bio"		// Background text file
+"russian.bmp"		// Nationality bitmap flag
+"filatov.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1, 1			// scale
+"filatov_hrt_light.bmp"	// HRT light face texture
+"filatov_camo_light.bmp"	// Camo light face texture
+"filatov_camo_light.bmp"	// Desert light face texture
