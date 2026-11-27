@@ -1,0 +1,17 @@
+"Switch"	// Type of objective
+
+big_red_button.sob	// Before objective completed model
+big_red_button.sob	// After objective completed model
+
+"box"		// Collision Type
+
+"electronics"	// Skill required
+-4.0		// Minimum Time 
+
+"none.wav"	// Looping operating sound
+"none.wav"	// Sound made when shot
+"L_abell.wav"	// Objective completed sound
+1		// Looping sound 0 == FALSE, 1 == TRUE
+
+20		// Min Sound Emitter Distance in cm.
+200		// Max Sound Emitter Distance in cm.
