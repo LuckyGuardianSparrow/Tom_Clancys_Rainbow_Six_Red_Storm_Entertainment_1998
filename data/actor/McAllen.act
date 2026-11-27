@@ -1,0 +1,26 @@
+"Roger McAllen"		// Actor Name
+"mcallenf.bmp"		// Graphic of team member that appears in Team Window
+"mcallenl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+70			// Agression
+70			// Leadership
+70			// Self-control
+98			// Stamina
+90			// Teamwork
+97			// Demolitions
+71			// Electronics
+96			// Firearms
+100			// Grenades
+70			// Stealth
+990			// Radio voice pitch adjustment (1000 = normal)
+"mcallen.bmp"		// Headshot of team member that appears in Content Window
+"McAllen.bio"		// Background text file
+"canadian.bmp"		// Nationality flag bitmap
+"mcallen.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1, 1			// scale
+"mcallen_hrt_light.bmp"		// HRT light face texture
+"mcallen_camo_light.bmp"	// Camo light face texture
+"mcallen_camo_light.bmp"		// Desert light face texture
