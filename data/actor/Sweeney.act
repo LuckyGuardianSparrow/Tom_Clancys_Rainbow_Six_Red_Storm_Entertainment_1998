@@ -1,0 +1,26 @@
+"Kevin Sweeney"		// Actor Name
+"sweeneyf.bmp"		// Graphic of team member that appears in Team Window
+"sweeneyl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+45			// Agression
+65			// Leadership
+95			// Self-control
+85			// Stamina
+90			// Teamwork
+30			// Demolitions
+96			// Electronics
+90			// Firearms
+50			// Grenades
+99			// Stealth
+1030			// Radio voice pitch adjustment (1000 = normal)
+"sweeney.bmp"		// Headshot of team member that appears in Content Window
+"Sweeney.bio"		// Background text file
+"british.bmp"		// Nationality bitmap flag
+"sweeney.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, .97, 1			// scale
+"sweeney_hrt_light.bmp"		// HRT light face texture
+"sweeney_camo_light.bmp"	// Camo light face texture
+"sweeney_camo_light.bmp"		// Desert light face texture
