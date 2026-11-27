@@ -1,0 +1,27 @@
+"Greg Stelmack"
+"chrisfac.bmp"
+"chrisfacl.bmp"
+100			// Health
+100			// Fatigue
+50			// Agression
+100			// Leadership
+75			// Self-control
+50			// Stamina
+100			// Teamwork
+50			// Demolitions
+50			// Electronics
+50			// Firearms
+50			// Grenades
+50			// Stealth
+1000			// Radio voice pitch adjustment (1000 = normal)
+"chriscon.bmp"
+"chris.txt"
+"american.bmp"
+"hostage.prf"
+"USA"					// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+0.95, 0.92, 0.95			// scale
+"burke_hrt_light.bmp"	// HRT Light and HRT Medium face texture
+"burke_hrt_breach.bmp"	// HRT Breach face texture
+"burke_camo_light.bmp"	// Camo light face texture
+"burke_camo_heavy.bmp"	// Camo heavy face texture
