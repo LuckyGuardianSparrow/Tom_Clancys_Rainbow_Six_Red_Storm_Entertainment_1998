@@ -1,0 +1,26 @@
+"Alain DuBarry"		// Actor Name
+"dubarryf.bmp"		// Graphic of team member that appears in Team Window
+"dubarryl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+72			// Agression
+81			// Leadership
+76			// Self-control
+91			// Stamina
+66			// Teamwork
+76			// Demolitions
+100			// Electronics
+84			// Firearms
+81			// Grenades
+73			// Stealth
+1030			// Radio voice pitch adjustment (1000 = normal)
+"dubarry.bmp"		// Headshot of team member that appears in Content Window
+"DuBarry.bio"		// Background text file
+"french.bmp"		// Nationality bitmap flag
+"dubarry.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, .97, 1			// scale
+"dubarry_hrt_light.bmp"		// HRT light face texture
+"dubarry_camo_light.bmp"	// Camo light face texture
+"dubarry_camo_light.bmp"		// Desert light face texture
