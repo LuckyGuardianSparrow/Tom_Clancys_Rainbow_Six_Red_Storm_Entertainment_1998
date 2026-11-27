@@ -1,0 +1,26 @@
+"Annika Lofquist"	// Actor Name
+"lofquisf.bmp"		// Graphic of team member that appears in Team Window
+"lofquisl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+80			// Agression
+92			// Leadership
+77			// Self-control
+82			// Stamina
+88			// Teamwork
+61			// Demolitions
+97			// Electronics
+85			// Firearms
+69			// Grenades
+69			// Stealth
+970			// Radio voice pitch adjustment (1000 = normal)
+"lofquist.bmp"		// Headshot of team member that appears in Content Window
+"Lofquist.bio"		// Background text file
+"swedish.bmp"		// Nationality flag bitmap
+"lofquist.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"FEMALE"			// Sex, MALE or FEMALE
+1, .945, 1			// scale
+"lofquist_hrt_light.bmp"	// HRT light face texture
+"lofquist_camo_light.bmp"	// Camo light face texture
+"lofquist_camo_light.bmp"	// Desert light face texture
