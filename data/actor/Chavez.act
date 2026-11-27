@@ -1,0 +1,26 @@
+"Ding Chavez"		// Actor Name
+"chavezf.bmp"		// Graphic of team member that appears in Team Window
+"chavezl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+95			// Agression
+100			// Leadership
+92			// Self-control
+97			// Stamina
+94			// Teamwork
+71			// Demolitions
+67			// Electronics
+100			// Firearms
+74			// Grenades
+100			// Stealth
+1010			// Radio voice pitch adjustment (1000 = normal)
+"chavez.bmp"		// Headshot of team member that appears in Content Window
+"Chavez.bio"		// Background text file
+"american.bmp"		// Nationality Flag bitmap
+"chavez.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, .97, 1			// scale
+"chavez_hrt_light.bmp"	// HRT light face texture
+"chavez_camo_light.bmp"	// Camo light face texture
+"chavez_camo_light.bmp"	// Desert light face texture
