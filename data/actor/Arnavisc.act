@@ -1,0 +1,26 @@
+"Santiago Arnavisca"		// Actor Name
+"arnavisf.bmp"		// Graphic of team member that appears in Team Window
+"arnavisl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+72			// Agression
+81			// Leadership
+94			// Self-control
+83			// Stamina
+92			// Teamwork
+24			// Demolitions
+34			// Electronics
+100			// Firearms
+65			// Grenades
+82			// Stealth
+1000			// Radio voice pitch adjustment (1000 = normal)
+"arnavisc.bmp"		// Headshot of team member that appears in Content Window
+"Arnavisc.bio"		// Background text file
+"spanish.bmp"		// Nationality flag bitmap
+"arnavisc.prf"		// Actor profile
+"Europe"		// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1, 1			// scale
+"arnavisca_hrt_light.bmp"	// HRT light face texture
+"arnavisca_camo_light.bmp"	// Camo light face texture
+"arnavisca_camo_light.bmp"	// Desert light face texture
