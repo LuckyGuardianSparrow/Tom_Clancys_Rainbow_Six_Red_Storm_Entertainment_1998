@@ -1,0 +1,26 @@
+"Daniel Bogart"		// Actor Name
+"bogartf.bmp"		// Graphic of team member that appears in Team Window
+"bogartl.bmp"		// graphic of team member if a leader in action widget
+100			// Health
+100			// Fatigue
+89			// Agression
+96			// Leadership
+93			// Self-control
+97			// Stamina
+95			// Teamwork
+20			// Demolitions
+20			// Electronics
+98			// Firearms
+50			// Grenades
+73			// Stealth
+950			// Radio voice pitch adjustment (1000 = normal)
+"bogart.bmp"		// Headshot of team member that appears in Content Window
+"Bogart.bio"		// Background text file
+"american.bmp"		// Nationality flag bitmap
+"bogart.prf"		// Actor profile
+"USA"			// Gun Ready style - USA or Europe - 
+"MALE"			// Sex, MALE or FEMALE
+1, 1.05, 1			// scale
+"bogart_hrt_light.bmp"	// HRT light face texture
+"bogart_camo_light.bmp"	// Camo light face texture
+"bogart_camo_light.bmp"	// Desert light face texture
