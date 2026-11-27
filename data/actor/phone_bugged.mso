@@ -1,0 +1,17 @@
+"Plant Bug"	// Type of objective
+
+phone_bugged.sob	// Before objective completed model
+phone_bugged.sob	// After objective completed model
+
+"box"		// Collision Type
+
+"electronics"	// Skill required
+4.0		// Minimum Time 
+
+"none.wav"	// Looping operating sound
+"L_abeep.wav"	// Sound made when shot
+"BOMB.wav"	// Objective completed sound
+0		// Looping sound 0 == FALSE, 1 == TRUE
+
+40		// Min Sound Emitter Distance in cm.
+300		// Max Sound Emitter Distance in cm.
