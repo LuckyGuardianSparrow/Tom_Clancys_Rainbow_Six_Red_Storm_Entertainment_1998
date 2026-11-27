@@ -1,0 +1,17 @@
+"Disable Virus Release Capsule"	// Type of objective
+
+bio_bomb_1.sob	// Before objective completed model
+bio_bomb_1.sob	// After objective completed model
+
+"box"		// Collision Type
+
+"demolitions"	// Skill required
+6.0		// Minimum Time 
+
+"L_mbeep.wav"	// Looping operating sound
+"none.wav"	// Sound made when shot
+"BOMB.wav"	// Objective completed sound
+0		// Looping sound 0 == FALSE, 1 == TRUE
+
+200		// Min Sound Emitter Distance in cm.
+800		// Max Sound Emitter Distance in cm.
