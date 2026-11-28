@@ -1,0 +1,2 @@
+"Okay"
+"Never show this dialog again"
