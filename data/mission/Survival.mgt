@@ -1,0 +1,12 @@
+// Multiplayer game basics: Name and description
+VC_AGT_SV_NAME
+VC_AGT_SV_DESCRIPTION
+
+// Victory conditions
+0						// No additional victory conditions are applied
+
+// Side Specific Rules
+0						// No sides are allowed, Free For All
+	
+// Mission Limitations
+1						// All missions are valid
