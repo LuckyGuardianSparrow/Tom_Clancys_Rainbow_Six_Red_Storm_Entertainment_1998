@@ -1,0 +1,13 @@
+"killhouse_single.mis"
+
+1
+
+0
+1
+leader "assault.kit"
+32939.1 32777 34939.3
+228
+"Safety Advance" "Leave Hostages"
+1
+WaitFor 1
+
