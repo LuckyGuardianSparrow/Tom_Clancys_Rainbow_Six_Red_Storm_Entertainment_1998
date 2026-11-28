@@ -1,0 +1,49 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+11	// Number of landmarks
+
+0	"Biohazard"		"Biohazard Area. Do not enter without biosuits."
+1	"Research"		"Research Area."
+2	"Loading Dock"	"Side Loading Dock.  Alternate entrance to main building."
+3	"HMV"			"Running HMV.  May be used by terrorists attempting to escape."
+4	"Trailer"		"Dining Quarters.  Terrorists may loiter here."
+5	"Trailer"		"Sleeping Quarters.  Terrorists may loiter here."
+6	"Main Entrance"	"Main Entrance. Primary entrance to main building."
+7	"Insertion Zone"	"Start your plans here."
+8	"Monitored Zone"	"Watched by security cameras.  Use caution."
+9	"Monitored Zone"	"Watched by security cameras.  Use caution."
+10	"Main Gate"		"Likely escape route for fleeing terrorists."
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+12	// Number of terrorists
+
+"Building1Patrol1"	"Guard"		"Trailer Patrol."
+"Building2Guard3"	"Guard"		"Trailer Guard."
+"BuildingMainGuard3"	"Guard"		"Loading Dock Guard."
+"BuildingMainGuard4"	"Guard"		"Loading Dock Guard."
+"BuildingMainGuard5"	"Guard"		"Front Entrance."
+"BuildingMainGuard7"	"Guard"		"Hot Zone Guard."
+"BuildingMainGuard8"	"Guard"		"Hallway Guard."
+"runner"		"Leader"		"May attempt to escape."
+"BuildingMainGuard11"	"Guard"		"Research Area Guard."
+"BuildingMainGuard13"	"Guard"		"Research Area Guard."
+"BuildingMainGuard14"	"Guard"		"Biohazard Zone Guard."
+"BuildingMainPatrol16"	"Guard"		"Biohazard Zone Patrol."
+
+
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of hostages
+
+
