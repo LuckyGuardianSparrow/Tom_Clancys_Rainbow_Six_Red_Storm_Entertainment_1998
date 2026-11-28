@@ -1,0 +1,39 @@
+//----------------------------------
+// Shell Text for Team Group Widget
+//----------------------------------
+// Team Colors
+"BLUE"
+"RED"
+"GREEN"
+"GOLD"
+// Advancing Rules of Engagement
+"NONE"
+"CLEAR"
+"CLEAR"
+"CLEAR"
+"ENGAGE"
+"ENGAGE"
+"ENGAGE"
+"ADVANCE"
+"ADVANCE"
+"ADVANCE"
+"ESCORT"
+"ESCORT"
+"ESCORT"
+// Clearing Rules of Engagement
+"NONE"
+"BLITZ"
+"NORMAL"
+"SAFETY"
+"BLITZ"
+"NORMAL"
+"SAFETY"
+"BLITZ"
+"NORMAL"
+"SAFETY"
+"BLITZ"
+"NORMAL"
+"SAFETY"
+// Hold Flag
+"HOLD"
+
