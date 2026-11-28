@@ -1,0 +1,12 @@
+//----------------------------------------------
+// Shell Text for Multiplayer Connection Widget
+//----------------------------------------------
+"CANCEL"
+"OK"
+"CONNECTION"
+"NAME:"
+"CONNECTION TYPE:"
+"INVALID DATA"
+"YOU MUST ENTER A NAME."
+"OK"
+"CANCEL"
