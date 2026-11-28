@@ -1,0 +1,48 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+9	// Number of landmarks
+0	"Insertion Zone"	"Start your plans here."
+1	"Extraction Zone"	"Return all hostages to this area."
+2	"Insertion Zone"	"An alternate place to start your plans."
+3	"Stairs"		"Lead to the catwalks above the ride."
+4	"Catwalks"		"These catwalks are above the hostages."
+5	"Stairs"		"Lead to the catwalks above the ride."
+6	"Control Room"		"This control room overlooks the main entrance."
+7	"Control Room"		"This control room overlooks the room where the hostages are held."
+8	"Tunnels"		"These hallways provide hidden access to all the rooms of the ride."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+14	// Number of terrorists
+"HostageGuard1"		"Terrorist"	"Guarding hostages."
+"HostageGuard2"		"Terrorist"	"Guarding hostages."
+"HostageGuard3"		"Terrorist"	"Guarding entrance to hostage room."
+"HostageGuard4"		"Terrorist"	"Guarding entrance to hostage room."
+"Room5Guard"		"Terrorist"	"Guarding approach to hostage room."
+"Room9Guard"		"Terrorist"	"Guarding approach to hostage room."
+"ControlRoom30Guard"	"Terrorist"	"Guarding a control room."
+"ControlRoom18Guard"	"Terrorist"	"Guarding a control room."
+"CatwalkPatrol"		"Terrorist"	"Patrolling the catwalks."
+"CatwalkGuardA"		"Terrorist"	"Guarding the catwalks."
+"CatwalkGuardB"		"Terrorist"	"Guarding the catwalks."
+"CatwalkGuardC"		"Terrorist"	"Guarding the catwalks."
+"BoyHunter1"		"Terrorist"	"Searching for separated boy."
+"BoyHunter2"		"Terrorist"	"Searching for separated boy."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+5	// Number of hostages
+"Hostage1"	"Hostage"	"Boy hostage."
+"Hostage2"	"Hostage"	"Girl hostage."
+"Hostage3"	"Hostage"	"Male hostage."
+"Hostage4"	"Hostage"	"Male hostage."
+"Hostage5"	"Hostage"	"Female hostage."
