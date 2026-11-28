@@ -1,0 +1,15 @@
+//--------------------------------------------------
+// Shell Text for Planning Mode Intel Phase Widget
+//--------------------------------------------------
+"INTEL"
+"PEOPLE"
+"ORGANIZATIONS"
+"NEWSWIRE"
+"MISC"
+"MAIN MENU"
+"SAVE PLAN"
+"LOAD PLAN"
+"Gather additional intelligence. Select a category and entry to learn more."
+""
+"Would you like to use a default plan?"
+"CATEGORIES"
