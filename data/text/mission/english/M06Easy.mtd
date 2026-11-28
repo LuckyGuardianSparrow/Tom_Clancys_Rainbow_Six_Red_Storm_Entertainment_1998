@@ -1,0 +1,57 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+4	// Number of landmarks
+
+0	"Bomb #1"			"Ammonium nitrate/fuel oil explosive with radio trigger."
+1	"Bomb #2"			"Ammonium nitrate/fuel oil explosive with radio trigger."
+2	"Bomb #3"			"Ammonium nitrate/fuel oil explosive with radio trigger."
+3	"Detonator"		"Detonates all bombs. Prevent terrorists from reaching this."
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+30	// Number of terrorists
+"Outside Patrol1"	"Terrorist"	"On top of bridge entrance."
+"Outside Patrol2"	"Terrorist"	"In middle tower."
+"Outside Patrol3"	"Terrorist"	"Exiting tower and pacing."
+"Outside Patrol4"	"Terrorist"	"Pacing near water."
+"Upperlevel Patrol1"	"Terrorist"	"Upper level hallway patrol."
+"Upperlevel Patrol2"	"Terrorist"	"Upper level hallway patrol."
+"Upperlevel Patrol3"	"Terrorist"	"Upper level catwalk patrol."
+"Generator Patrol1"	"Terrorist"	"Generator patrol."
+"Stairwell Guard1"	"Terrorist"	"Stairwell guard."
+"Stairwell Guard2"	"Terrorist"	"Stairwell guard."
+"Stairwell Guard3"	"Terrorist"	"Stairwell guard."
+"Stairwell Guard4"	"Terrorist"	"Stairwell guard."
+"Generator Guard1"	"Terrorist"	"Generator guard."
+"Generator Guard2"	"Terrorist"	"Upper level generator guard."
+"Generator Guard3"	"Terrorist"	"Generator guard."
+"Generator Guard4"	"Terrorist"	"Generator guard."
+"Tunnel Guard1"		"Terrorist"	"Tunnel guard."
+"Tunnel Guard2"		"Terrorist"	"Tunnel guard."
+"Tunnel Guard3"		"Terrorist"	"Tunnel guard."
+"Tunnel Guard4"		"Terrorist"	"Tunnel guard."
+"Bomb2 Patrol1"		"Terrorist"	"Bomb patrol."
+"Bomb2 Patrol2"		"Terrorist"	"Bomb patrol."
+"Bomb2 Patrol3"		"Terrorist"	"Bomb patrol."
+"Bomb2 Patrol4"		"Terrorist"	"Bomb patrol."
+"Bomb2 Patrol5"		"Terrorist"	"Bomb patrol."
+"Bomb3 Guard1"		"Terrorist"	"Bomb guard."
+"Bomb3 Guard2"		"Terrorist"	"Bomb guard."
+"Bomb3 Guard3"		"Terrorist"	"Bomb guard."
+"Bomb3 Guard4"		"Terrorist"	"Bomb guard."
+"Head Honcho"		"Terrorist"	"Leader."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+1	// Number of hostages
+"Informant"		"Roland Kunst"	"Hiding in electrical room."
+
