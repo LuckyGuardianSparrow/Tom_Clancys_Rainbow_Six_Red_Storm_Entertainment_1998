@@ -1,0 +1,92 @@
+killhouse_multiple.map
+M00
+m00_rc_double_room_2.mis
+4
+"TeamMember0" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"		3
+
+"TeamMember1" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember2" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv ai 0 2 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember3" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv ai 0 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m00_rc_double_room_2.mis"
+
+1
+
+0
+4
+leader member member member 33054.2 32787 32724.2
+0
+"Blitz Clear" 
+9
+MoveTo 33054.2 32787 32724.2 0
+MoveTo 33054.2 32787 32947.6 0
+MoveTo 32877.1 32787 32947 1
+MoveTo 32777.1 32787 32947 1
+MoveTo 32699.8 32787 32958.1 0
+MoveTo 32468.8 32787 32850.2 0
+MoveTo 32477 32787 32597.1 1
+MoveTo 32477 32787 32497.1 1
+MoveTo 32451.8 32787 32342.4 0
+
