@@ -1,0 +1,12 @@
+"demolitions_area.mis"
+
+1
+
+0
+1
+leader "assault.kit"
+32894.7 32353 32500.7
+39
+"Safety Advance" "Leave Hostages"
+1
+WaitFor 1
