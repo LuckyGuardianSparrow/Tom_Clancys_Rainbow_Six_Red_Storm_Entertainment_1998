@@ -1,0 +1,19 @@
+9			// Position of name text in localization file
+"mp5nas_inv.bmp"	// Inventory widget bitmap file name
+30					// Rounds Per Magazine
+800					// Maximum Rate of Fire
+"C_sbmp5s.wav"		// Single shot sound file name
+"C_sbmp53.wav"		// Three shot sound file name
+"C_sbmp5b.wav"		// Burst sound file name
+"C_sbmp5r.wav"		// Shot end sound file name
+"C_SBMAG1.wav"		// Magazine change sound file name
+"C_SBMSHL.WAV"		// shell clink sound file name
+subgun				// Animate using subgun animations
+"mp5.sob"			// File name of the weapon model
+-2.5 -47.5 9			// the position of the gun tip - for muzzle flash
+"9mm"				// type of ammo
+1.0					// General accuracy of weapon
+1.5					// Accuracy change for each round fired
+1.0					// Reticule time constant multiplier
+0.3					// Muzzle flash multiplier
+1.0					// Zoom multiplier
