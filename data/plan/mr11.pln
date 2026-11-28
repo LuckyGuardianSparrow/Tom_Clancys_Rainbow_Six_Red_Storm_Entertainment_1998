@@ -1,0 +1,108 @@
+m11.map
+M11
+m11.mis
+4
+"TeamMember0" "RESERVE1" 45 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember1" "RESERVE2" 46 Reservef.bmp RsrvRecn.rsv ai 2 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"elec.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember2" "RESERVE3" 47 Reservef.bmp RsrvRecn.rsv ai 1 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"elec.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember3" "RESERVE4" 48 Reservef.bmp RsrvRecn.rsv ai 3 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"elec.eq"        1
+"hbsensor.eq"        1
+
+"m11.mis"
+
+4
+
+0
+1
+leader 38796.3 32387 33155.9
+191
+"Deliberate Engage" 
+1
+MoveTo 38796.3 32387 33155.9 0
+
+1
+1
+leader 38787 32387 33446.8
+189
+"Deliberate Engage" 
+1
+MoveTo 38787 32387 33446.8 0
+
+2
+1
+leader 38804.3 32387 33822.6
+187
+"Deliberate Engage" 
+1
+MoveTo 38804.3 32387 33822.6 0
+
+3
+1
+leader 38785.3 32387 34098.8
+186
+"Deliberate Engage" 
+1
+MoveTo 38785.3 32387 34098.8 0
+
