@@ -1,0 +1,10 @@
+//--------------------------------------
+// Button Text for Practice Menu Widget
+//--------------------------------------
+"LOAD MISSION"
+"OPTIONS"
+"CANCEL"
+"OK"
+"PRACTICE"
+"CAMPAIGNS"
+"MISSIONS"
