@@ -1,0 +1,26 @@
+//------------------------------
+// Briefing Data for Mission ??
+//------------------------------
+
+10				// position of name and time-stamp in localization file
+3				// number of mission-specific pictures
+"b10_1.bmp"			// mission-specific pictures
+"b10_2.bmp"
+"b10_3.bmp"
+"m10.mis"			// objective text
+3				// number of briefs
+// mission orders
+"" 				// name of briefer
+""				// picture of briefer
+"mo_b10_0.txt"			// briefer's text
+""				// briefer's audio
+// control advisor
+""	 			// name of briefer
+"na_a01_0.bmp"			// picture of briefer
+"na_b10_0.txt"			// briefer's text
+"na_b10_0.wav"			// briefer's audi
+// first advisor
+"John Clark"
+"jc_a01_0.bmp"
+"jc_b10_0.txt"
+"jc_b10_0.wav"
