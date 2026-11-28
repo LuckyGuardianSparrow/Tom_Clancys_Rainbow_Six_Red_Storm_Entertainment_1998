@@ -1,0 +1,174 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m15.map"		// Map file name
+"M15"			// Map directory
+"Athlete's Village"	// Name of mission
+M15.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware near clipping plane
+6000.0f			// Hardware far clipping plane
+10.0f			// Software near clipping plane
+6000.0f			// Software far clipping plane
+1				// Fog is on
+45 45 55		// RGB for fog
+500.0f			// Fog start
+6000.0f			// Fog end
+60 60 60		// Ambient lighting color value
+45 45 55		// Background color (should match fog, if on)
+
+// Clouds information
+0					// Clouds are on?
+"e2_cld2.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+End
+FogRooms			// List of rooms in which fog should be drawn
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0 	// Difficulty Settings Exists
+
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+31							// Number of spawn points
+
+// Spawn points
+27967.7 33467 33968.7
+28457.4 33467 35003.7
+29414.9 33467 34938.2
+30242.9 33467 36551
+31601.6 33467 36473.3
+32145.8 33467 33717.4
+30760.5 33467 33625.4
+31155.3 33467 33251.9
+32902.6 33467 35674.6
+34823.6 33467 35689.7
+36088 33467 36110.1
+35312.1 33467 36451.9
+35921.1 33467 34337.8
+34434 33467 32718.7
+34336.6 33467 35390.4
+36721 33467 31411.4
+35201.3 33467 30999.9
+35087.8 33467 30298
+35179.1 33467 29179.4
+38279 33467 30851.1
+38294.1 33467 29883.6
+36270.6 33467 28460.7
+37207.3 33467 28375.6
+37349.1 33467 28736.1
+30870.1 33467 27668.6
+29566.3 33467 28329.5
+29632.1 33467 27346.9
+30347.5 33467 27046.3
+30970.2 33467 29620.4
+31175.8 33467 30622.9
+31463.5 33467 28710.5
+
+// Team information
+
+// Side One: Base
+37620.3 33467 29542.4
+37237.1 33467 28623.8
+
+// Side Two: Base
+27981.8 33467 33948.8
+29423.2 33467 34162.3
+
+
+
+
