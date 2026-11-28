@@ -1,0 +1,15 @@
+// Multiplayer game basics: Name and description
+VC_AGT_RR_NAME
+VC_AGT_RR_DESCRIPTION
+
+// Victory conditions
+1							  // Additional victory conditions are applied
+"ReconRegroupVicCond.txt" // Additional victory condition filename
+
+// Side Specific Rules
+1						// Sides are allowed
+1						// Start randomly
+0						// Do not create hostages
+	
+// Mission Limitations
+1						// All missions are valid
