@@ -1,0 +1,64 @@
+//-- Conditions for success --
+//----------------------------
+//-- Rescue informant or kill all terrorists
+
+// Condition 0: Rescue the informant
+SPECIFIC_HUMAN_CONDITION
+DESCRIPTION VC_M06_RESCUE_INFORMANT
+  GOAL_TYPE PRIMARY_GOAL
+  ACTOR	Informant
+  HAS_REACHED_EXTRACTION_ZONE 1
+  RESULT PARTIAL_SUCCESS
+
+// Condition 1: Bomb 1
+OBJECT_CONDITION 
+  DESCRIPTION VC_M03_PREVENT_BOMB_DETONATION
+  OBJECT Bomb1
+  GOAL_TYPE PRIMARY_GOAL
+  RESULT PARTIAL_SUCCESS
+
+// Condition 2: Bomb 2
+OBJECT_CONDITION 
+  DESCRIPTION VC_M03_PREVENT_BOMB_DETONATION
+  OBJECT Bomb2
+  GOAL_TYPE PRIMARY_GOAL
+  RESULT PARTIAL_SUCCESS
+
+// Condition 3: Bomb 3
+OBJECT_CONDITION 
+  DESCRIPTION VC_M03_PREVENT_BOMB_DETONATION
+  OBJECT Bomb3
+  GOAL_TYPE PRIMARY_GOAL
+  RESULT PARTIAL_SUCCESS
+
+// Condition 4: Kill all the terrorists
+HUMAN_CLASS_CONDITION TERRORISTS
+  HAS_BEEN_KILLED 1
+  NUMBER ALL
+  RESULT NO_RESULT
+COMPLETES 4 0
+COMPLETES 4 1
+COMPLETES 4 2
+COMPLETES 4 3
+
+
+//-- Conditions for failure --
+//----------------------------
+//-- Informant killed or bombs detonated.
+//----------------------------
+
+// Condition 5: Informant killed
+SPECIFIC_HUMAN_CONDITION
+  ACTOR	Informant
+  HAS_BEEN_KILLED 1
+  RESULT FAILURE
+
+// Condition 6: Bomb switch flipped
+OBJECT_CONDITION
+  OBJECT "Switch"
+  RESULT NO_RESULT
+TRIGGERS 6 1
+TRIGGERS 6 2
+TRIGGERS 6 3
+
+
