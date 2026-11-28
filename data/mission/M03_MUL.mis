@@ -1,0 +1,214 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m3.map"		// Map file name
+"M03"			// Map directory
+"Oil Rig"		// Name of mission
+M03.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+20000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+20000.0f		// Software Far clipping plane
+1				// Fog is on
+12 12 12		// RGB for fog
+500.0f			// Fog start
+9000.0f			// Fog end
+18 18 18		// Ambient lighting color value
+12 12 12		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"m03_clouds_01.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	200
+	201
+	202
+	203
+	204
+	205
+	206
+	210
+	211
+	220
+	221
+	222
+	223
+	224
+	225
+	226
+	227
+End
+FogRooms			// List of rooms in which fog should be drawn
+	200
+	201
+	202
+	203
+	204
+	205
+	206
+	210
+	211
+	220
+	221
+	222
+	223
+	224
+	225
+	226
+	227
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+3500.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+5500.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+10			// Time since last mission
+
+16			// Number of filtered kits
+0
+1
+2
+3
+4
+5
+6
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0		// Has Difficulty Settings
+
+ //---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1			// This is an adversarial mission
+
+// Teamless information
+
+// Spawn points
+39			// Number of spawn points
+34528.1 35267 33543.7
+31266 35367 29596
+32216.5 34567 29720.3
+30088.7 34567 29637.5
+32289.8 34567 30135.2
+33305 34567 30391.8
+33372.4 34567 33539.4
+34202.4 34567 34898.4
+35133 34567 34897.1
+34979.6 34567 35667.7
+34536.1 34567 36255.7
+33202.5 34567 35549.3
+31908.7 34567 34711.7
+31703.5 34567 35174.3
+30257 33767 35673.7
+31632 33767 35306.9
+31867.7 33767 34756.1
+32493.7 33767 33420.6
+32195.8 33767 32926.5
+30861.3 33767 33119.2
+31053.4 33767 32282.3
+31335 33767 30964.7
+30106.4 33767 30109.6
+32673.3 33767 31023.2
+34864.5 33767 34263
+33560.1 33767 35346.1
+33711.8 33767 35140.6
+35314.2 33767 35750.1
+35308.6 33767 35916.5
+34442.3 33327 35978.3
+34707.8 32687 35296.5
+35560.2 32047 35041.9
+35308.4 31407 35357
+35017.1 30767 35496.1
+30018.7 32047 30276.5
+30304.3 31407 30500
+30625.2 30767 30263.7
+31009.7 32687 30540.8
+30059.2 33327 30689.1
+
+// Team information
+
+// Side One: Base
+30091.5 33767 30599.5
+30300.6 33767 29739.5
+
+// Side Two: Base
+35363.6 33767 35176
+35533 33767 35713.9
