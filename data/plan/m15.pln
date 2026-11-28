@@ -1,0 +1,154 @@
+m15.map
+M15
+m15.mis
+8
+"TeamMember0" "Arnavisca, Santiago" 0 arnavisf.bmp Arnavisc.act ai 1 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember1" "Bogart, Daniel" 2 bogartf.bmp Bogart.act ai 1 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember2" "Burke, Andrew" 3 burkef.bmp Burke.act ai 1 2 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember3" "Chavez, Ding" 4 chavezf.bmp Chavez.act ai 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember4" "Filatov, Genedy" 6 filatovf.bmp Filatov.act ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember5" "Haider, Karl" 7 haiderf.bmp Haider.act ai 0 2 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+2
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+
+"TeamMember6" "DuBarry, Alain" 5 dubarryf.bmp DuBarry.act ai 0 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"elec.eq"        1
+
+"TeamMember7" "Lofquist, Annika" 9 lofquisf.bmp Lofquist.act ai 1 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"elec.eq"        1
+
+"m15.mis"
+
+2
+
+0
+4
+leader member member member 32679 32577 28613.3
+2
+"Deliberate Engage" 
+1
+MoveTo 32679 32577 28613.3 0
+
+1
+4
+leader member member member 32833.6 32577 28564
+1
+"Deliberate Engage" 
+1
+MoveTo 32833.6 32577 28564 0
+
