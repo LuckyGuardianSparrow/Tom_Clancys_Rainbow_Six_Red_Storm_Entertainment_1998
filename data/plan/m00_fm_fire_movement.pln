@@ -1,0 +1,32 @@
+citystreet.map
+M00
+m00_fm_fire_movement.mis
+1
+"TeamMember0" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"          1
+"extraprimary.eq"        5
+"extrasecondary.eq"	 3
+
+"m00_fm_fire_movement.mis"
+
+1
+
+0
+1
+leader 32814.4 32777 30917.2
+0
+"Deliberate Engage" 
+
+
