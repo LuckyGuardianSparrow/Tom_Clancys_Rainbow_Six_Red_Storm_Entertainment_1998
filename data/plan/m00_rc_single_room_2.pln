@@ -1,0 +1,56 @@
+killhouse_single.map
+M00
+m00_rc_single_room_2.mis
+2
+"TeamMember0" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"		3
+
+"TeamMember1"  "RESERVE" 23 Reservef.bmp RsrvRecn.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m00_rc_single_room_2.mis"
+
+1
+
+0
+2
+leader member 33044.7 32787 32639
+0
+"Blitz Clear" 
+6
+MoveTo 33044.7 32787 32639 0
+MoveTo 33047 32787 32904.1 0
+MoveTo 32877 32787 32937 1
+MoveTo 32777 32787 32937 1
+MoveTo 32611.4 32787 32950 0
+MoveTo 32632.6 32787 32582.4 0
+
+
