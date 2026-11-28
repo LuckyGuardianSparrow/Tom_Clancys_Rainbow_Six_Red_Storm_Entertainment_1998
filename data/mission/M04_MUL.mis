@@ -1,0 +1,162 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m04.map"		// Map file name
+"M04"			// Map directory
+"Hacienda"		// Name of mission
+M04.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+20000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+20000.0f		// Software Far clipping plane
+1				// Fog is on
+45 45 55		// RGB for fog
+500.0f			// Fog start
+6000.0f			// Fog end
+60 60 60		// Ambient lighting color value
+45 45 55		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"M04_clouds_02.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	25
+	200
+End
+FogRooms			// List of rooms in which fog should be drawn
+	25
+	200
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+16
+17
+18
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0			// Difficulty Settings Exist
+
+ //---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+17							// Number of spawn points
+
+// Spawn points
+32401.9 32067 32070
+32093.4 32067 32402.7
+32088.8 32067 32900.6
+31087.8 32067 32185.9
+32108.7 32697 33489.7
+32296.4 32697 33496.6
+33276.5 32697 34273.8
+33141.7 32697 33598.4
+33657.4 32697 33593.7
+33445.6 32667 31943.8
+33197.1 32697 31075.8
+32901.7 32697 31477
+32381.6 32697 31900.4
+31627.8 33177 31882.1
+32348.6 33177 33498.5
+31913.7 33177 34416.1
+32089.6 33177 30973.9
+
+// Team information
+
+// Side One: Base
+38659.4 31665 44990	
+37872.5 31665 46011.5
+
+// Side Two: Base
+32132 32067 32168.3
+32385.1 32067 31613
