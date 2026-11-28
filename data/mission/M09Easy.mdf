@@ -1,0 +1,316 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM9Easy.txt	// Victory Conditions file name
+
+8			// Number of landmarks
+
+// Insertion Zone
+0
+28138.3 32707 34269.5
+0
+
+// Extraction Zone
+1
+27436.3 32707 34264
+0
+
+// Lobby
+2			// Unique number id
+30418.7 32767 31318.3	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Balcony
+3			// Unique number id
+30324.4 33247 31000.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Gates
+4			// Unique number id
+31689.5 33247 32932.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Upper press room
+5			// Unique number id
+32849.1 33247 31101.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Lower press room
+6			// Unique number id
+32826.7 32827 30954.6	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Loading dock
+7			// Unique number id
+34798.1 32707 31352.4	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Specific Action Objects
+0			// Number of action objects
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+9				// Number of Terrorists
+
+// Hostage Guard
+"HostageGuard"
+MTER_E3.ter
+M9T1_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+32169.1 33247 30121.5 84	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 0				// Ready Contingency Plan
+Alert 4				// Alert Contingency Plan
+	"EliminateThreat" "Hostage1Actor"
+	"EliminateThreat" "Hostage2Actor"
+	"EliminateThreat" "Hostage3Actor"
+	"InvestigateDisturbance"
+
+// Outside Vault Guard
+"OutsideVaultGuard"
+MTER_V3.ter
+M9T4_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+33770.8 33247 30283.3 213	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 0				// Ready Contingency Plan
+Alert 5				// Alert Contingency Plan
+	"PatrolPath" "Once" 2
+		33744.7 33257 30005.2
+		32150.6 33257 29939
+	"EliminateThreat" "Hostage1Actor"
+	"EliminateThreat" "Hostage2Actor"
+	"EliminateThreat" "Hostage3Actor"
+	"InvestigateDisturbance"
+
+// Patrolling the downstairs machinery room
+"MachineryPatrol"
+MTER_V1.ter
+M9T1_AK47.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32826.5 32827 31154.8 113	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Loop" 7
+	33702.3 32837 32221.6
+	33733.5 32837 29669.4
+	34134.5 32837 29669.7
+	32137.9 32837 29737.1
+	32134.2 32837 31482.8
+	32156.4 32837 32294.5
+	33587.9 32837 32264.5
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Front room GuardA
+"FrontGuardA"
+MTER_R2.ter
+M9T4_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+29662.5 32767 31752.5 44	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Front room GuardB
+"FrontGuardB"
+MTER_R2.ter
+M9T4_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+29662.5 32767 30881.5 89	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Second Floor GuardA
+"SecondFloorGuardA"
+MTER_V2.ter
+M9T1_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+31970 33247 32347 94		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Lobby Guard
+"LobbyGuard"
+MTER_V2.ter
+M9T4_AK47.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+31298 32827 32332.9 159
+31730.1 32827 31318.9 191
+31294 32827 30246.5 222
+Bored
+31730.1 32827 31318.9 191	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Loading Dock Guard
+"LoadingDockGuard"
+MTER_V2.ter
+M9T4_AK47.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+35381.5 32827 30275.3 239
+34752.7 32827 30305 1
+34116.1 32827 30485.8 38
+Bored
+34752.7 32827 30305 1		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Gate Guard
+"GateGuard"
+MTER_E1.ter
+M9T4_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+33072.1 33247 33025.3 184	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 1000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+3				// Number of Hostages
+
+// Hostage1 MaleVIP
+"Hostage1"
+MHOST_2.hst
+M9_H1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+31862.9 33247 30119.6 75	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+BecomeCaptive
+
+// Hostage2 MaleVIP
+"Hostage2"
+MHOST_2.hst
+M9_H2.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+31862.7 33247 29840.3 63	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+BecomeCaptive
+
+// Hostage3 FemaleVIP
+"Hostage3"
+FHOST_2.hst
+M9_H3.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+31862.5 33247 29984 67		// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+BecomeCaptive
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1				// Number of insertion zones
+27606.3 32707 34932.2		// Insertion Zone corners
+28697 32707 33651.5		// Insertion Zone corners
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// Extraction Zone Defined
+0			// Extraction Zone Required for Game End
+26893 32707 33129.6		// Extraction Zone corners
+28409.3 32707 35636.1		// Extraction Zone corners
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
