@@ -1,0 +1,167 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m06.map"			// Map file name
+"M06"				// Map directory
+"Dam"				// Name of mission
+M06.pln				// Default plan file name
+test0.brf			// Briefing file name
+test0.dbf			// Debriefing file name
+"default.bmp"			// Mission picture file name
+
+// Renderer options
+10.0f				// Hardware Near clipping plane
+60000.0f			// Hardware Far clipping plane
+10.0f				// Software Near clipping plane
+60000.0f			// Software Far clipping plane
+1					// Fog is on
+35 45 65			// RGB for fog
+2000.0f				// Fog start
+20000.0f			// Fog end
+20 20 40				// Ambient lighting color value
+0 0 0				// Background color (should match fog, if on)
+
+// Clouds information
+1				// Clouds are on?
+"06_clouds2.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms			// List of rooms in which clouds should be drawn
+	200
+End
+FogRooms			// List of rooms in which fog should be drawn
+	200
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0 	// Difficulty Settings Exists
+
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+24							// Number of spawn points
+
+// Spawn points
+48203.5 31337 26868.3
+48714.7 30827 29087.4
+48737.8 30827 31456.4
+48984.2 30827 34046.9
+48453.6 30827 36351.5
+48075.8 30827 38943.3
+47512.1 29887 39785.9
+47771.1 29807 39338.4
+47873.3 29807 37539.2
+48534.4 29807 35845.7
+48586.9 29887 35032.5
+48660.7 29807 34566.9
+48419.1 29807 32790.5
+48379.1 29807 30912.3
+48556.3 29887 30092.1
+48613.6 29807 29639.8
+47822.7 29807 28005.2
+47358.8 29807 26224.8
+52959.6 29807 29354
+52915 29807 36345.6
+47690.1 32207 34485
+48710.7 33367 33915.4
+46126.7 33847 22534.6
+46141.7 33847 42133
+
+// Team information
+
+// Side One: Base
+49593.2 29807 27895.3
+48778.6 29807 27392 
+
+// Side Two: Base
+48780.1 29807 38298.3 
+49483   29807 37477.8 
