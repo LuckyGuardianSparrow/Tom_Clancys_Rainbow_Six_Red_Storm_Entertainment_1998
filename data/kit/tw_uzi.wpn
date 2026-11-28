@@ -1,0 +1,19 @@
+0			// Position of name text in localization file
+"NONE"			// Inventory widget bitmap file name
+25				// Rounds Per Magazine
+500				// Maximum Rate of Fire
+"C_SBUZIS.wav"	// Single shot sound file name
+"C_SBUZI3.wav"	// Three shot sound file name
+"C_SBUZIB.wav"	// Burst sound file name
+"C_SBUZIR.wav"	// Shot end sound file name
+"C_SBMAG1.wav"	// Magazine change sound file name
+"C_PSSHL.wav"	// shell clink sound file name
+pistol			// Animate using pistol animations
+"uzi.sob"		// File name of the weapon model
+0 -30 6			// the position of the gun tip - for muzzle flash
+"9mm"			// type of ammo
+2.0				// General accuracy of weapon
+1.5				// Accuracy change for each round fired
+0.9				// Reticule time constant multiplier
+0.35				// Muzzle flash multiplier
+2.0				// Zoom multiplier
