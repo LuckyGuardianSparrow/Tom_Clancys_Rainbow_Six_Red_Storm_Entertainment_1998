@@ -1,0 +1,26 @@
+// This file contains the categories of stats that will be displayed
+// after completing a mission.
+// The first number is how many lines of text need to be read in.
+12
+"OBJECTIVES"
+"SECONDARY OBJECTIVE"
+"TOTAL TIME"
+"TEAM MEMBERS K.I.A."
+"ROUNDS FIRED"
+"HIT PERCENTAGE"
+"TERRORISTS KILLED"
+"STATUS"
+"ROUNDS FIRED"
+"HIT PERCENTAGE"
+"TERRORISTS KILLED"
+"" // Was notes:
+// Shell text other than titles of stats
+"MISSION SUCCESS"
+"MISSION FAILED"
+"TEAM RESULTS"
+"INDIVIDUAL RESULTS"
+" COMPLETED"
+" INCOMPLETE"
+"MAIN MENU"
+"CONTINUE"
+"COMMUNICATIONS"
