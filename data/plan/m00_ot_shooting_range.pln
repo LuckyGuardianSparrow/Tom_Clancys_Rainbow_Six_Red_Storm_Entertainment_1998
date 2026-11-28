@@ -1,0 +1,34 @@
+range.map
+M00
+m00_ot_shooting_range.mis
+1
+"TeamMember0" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"extraprimary.eq"        5
+"extrasecondary.eq"        3
+
+"m00_ot_shooting_range.mis"
+
+1
+
+0
+1
+leader 30829 32777 32757.4
+66
+"Deliberate Engage" 
+2
+MoveTo 30829 32777 32757.4 0
+MoveTo 31043.1 32777 32742.4 0
+
