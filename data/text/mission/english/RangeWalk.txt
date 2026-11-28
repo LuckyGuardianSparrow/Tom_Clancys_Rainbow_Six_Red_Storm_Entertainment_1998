@@ -1,0 +1,1 @@
+As you move toward the target your crosshairs get larger.
