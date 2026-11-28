@@ -1,0 +1,19 @@
+8			// Position of name text in localization file
+"m16_inv.bmp"	// Inventory widget bitmap file name
+30				// Rounds Per Magazine
+700				// Maximum Rate of Fire
+"C_lg762s.wav"	// Single shot sound file name
+"C_lg7623.wav"	// Three shot sound file name
+"C_lg762b.wav"	// Burst sound file name
+"C_lg762r.wav"	// Shot end sound file name
+"C_SBMAG1.wav"	// Magazine change sound file name
+"C_SBMSHL.WAV"	// shell clink sound file name
+subgun			// Animate using subgun animations
+"m16.sob"		// File name of the weapon model
+0 -74 9.6			// the position of the gun tip - for muzzle flash
+"5.56"			// type of ammo
+0.1				// General accuracy of weapon
+0.0				// Accuracy change for each round fired
+2.0				// Reticule time constant multiplier
+0.5				// Muzzle flash multiplier
+0.1				// Zoom multiplier
