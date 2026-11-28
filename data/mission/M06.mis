@@ -1,0 +1,89 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m06.map"			// Map file name
+"M06"				// Map directory
+"M06 Operation Blue Sky"	// Name of mission
+M06.pln				// Default plan file name
+test0.brf			// Briefing file name
+test0.dbf			// Debriefing file name
+"default.bmp"			// Mission picture file name
+
+// Renderer options
+10.0f				// Hardware Near clipping plane
+60000.0f			// Hardware Far clipping plane
+10.0f				// Software Near clipping plane
+60000.0f			// Software Far clipping plane
+1				// Fog is on
+35 45 65			// RGB for fog
+2000.0f				// Fog start
+20000.0f			// Fog end
+20 20 35			// Ambient lighting color value
+0 0 0				// Background color (should match fog, if on)
+
+// Clouds information
+1				// Clouds are on?
+"06_clouds2.bmp"		// Cloud texture name
+0.3f				// Clouds texture multiplier
+0.3f				// Clouds speed multiplier
+OutdoorRooms			// List of rooms in which clouds should be drawn
+	200
+End
+FogRooms			// List of rooms in which fog should be drawn
+	200
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+1					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+2			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+2			// number of operatives to activate this mission
+"Beckenbauer, Lars"
+"Sweeney, Kevin"
+0			// number of operatives that become unavailable this mission
+
+1 	// Difficulty Settings Exists
+M06Easy.mdf
+M06Med.mdf
+M06Hard.mdf
