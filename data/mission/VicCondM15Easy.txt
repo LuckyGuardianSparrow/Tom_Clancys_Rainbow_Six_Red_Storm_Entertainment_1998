@@ -1,0 +1,95 @@
+//-- Success Conditions --
+//------------------------
+//-- Disarm virus capsules and get to extraction zone
+//------------------------
+
+// Condition 0: Security System
+OBJECT_CONDITION
+	OBJECT	"Computer"
+	GOAL_TYPE PRIMARY_GOAL
+	RESULT NO_RESULT
+
+
+// Condition 1: Bomb B after before computer
+OBJECT_CONDITION
+	DESCRIPTION VC_M15_DISARM_VIRUS_CAPSULE
+ 	OBJECT "Bomb B"
+	IS_TIMED 1
+	TIME_LIMIT 30.0
+	GOAL_TYPE PRIMARY_GOAL
+	RESULT SUCCESS
+
+// Condition 2: Bomb B Manipulated before Computer
+OBJECT_CONDITION
+	DESCRIPTION VC_M15_DISARM_VIRUS_CAPSULE
+ 	OBJECT "Bomb B"
+	GOAL_TYPE NOT_GOAL
+	RESULT FAILURE
+
+// The computer allows for the deactivation of the bombs.
+PREDECESSOR 0 1
+
+// When the computer is manipulated it disables the failure conditions for manipulating
+// the bombs.
+DISABLES 0 2
+
+
+//-- Failure Conditions --
+//------------------------
+//-- Alarms sound, all team members killed, virus released
+//------------------------
+
+// Condition 3: Alarm
+OBJECT_CONDITION
+	DESCRIPTION	VC_M15_TRIGGER_ALARM_1
+	OBJECT	Alarm1
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 3 1
+TRIGGERS 3 2
+
+// Condition 4: Alarm
+OBJECT_CONDITION
+	DESCRIPTION	VC_M15_TRIGGER_ALARM_2
+	OBJECT	Alarm2
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 4 1
+TRIGGERS 4 2
+
+// Condition 5: Alarm
+OBJECT_CONDITION
+	DESCRIPTION	VC_M15_TRIGGER_ALARM_3
+	OBJECT	Alarm3
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 5 1
+TRIGGERS 5 2
+
+// Condition 6: Alarm
+OBJECT_CONDITION
+	DESCRIPTION	VC_M15_TRIGGER_ALARM_4
+	OBJECT	Alarm4
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 6 1
+TRIGGERS 6 2
+
+// Condition 7: Alarm
+OBJECT_CONDITION
+	DESCRIPTION	VC_M15_TRIGGER_ALARM_5
+	OBJECT	Alarm5
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 7 1
+TRIGGERS 7 2
+
+// Condition 8: Alarm
+OBJECT_CONDITION
+   	DESCRIPTION	VC_M15_TRIGGER_ALARM_6
+	OBJECT	Alarm6
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+TRIGGERS 8 1
+TRIGGERS 8 2
+
