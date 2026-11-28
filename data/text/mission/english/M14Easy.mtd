@@ -1,0 +1,48 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+5	// Number of landmarks
+
+0	"Insertion Area"		"Inserted by inflatable boat.  Return here when your mission is complete."
+1	"Ladder To Roof"		"Ladder to roof of main research building.  Alternate entry point."
+2	"Front Door"		"Front door of main research building.  May be guarded."
+3	"Radio Room"		"All communications in and out have been cut off."
+4	"Barracks"			"Crew barracks. Possible choke point."
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+14	// Number of terrorists
+"Terrorist1"		"Terrorist"		"No intel."
+"Terrorist2"		"Terrorist"		"No intel."
+"Terrorist3"		"Terrorist"		"No intel."
+"Terrorist4"		"Terrorist"		"No intel."
+"Terrorist6"		"Terrorist"		"No intel."
+"Terrorist7"		"Terrorist"		"No intel."
+"Terrorist8"		"Terrorist"		"No intel."
+"Terrorist9"		"Terrorist"		"No intel."
+"Terrorist10"		"Terrorist"		"No intel."
+"Terrorist12"		"Terrorist"		"No intel."
+"Terrorist15"		"Terrorist"		"No intel."
+"runner1"		"Terrorist"		"No intel."
+"runner2"		"Terrorist"		"No intel."
+"runner3"		"Terrorist"		"No intel."
+
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+1	// Number of hostages
+"Hostage1"	"Anne Lang"		"Although she is pretending to be a hostage she is actually in league with the terrorists."
+
+
+
+
+
+
