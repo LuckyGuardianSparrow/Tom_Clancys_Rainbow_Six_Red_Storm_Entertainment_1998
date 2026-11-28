@@ -1,0 +1,31 @@
+// -------------------------------
+//      Models File
+// -------------------------------
+
+22					// number of models
+//------------------------------------------------------------------------------
+// Model Directory		
+// # of LODS    LOD1, LOD2 ...
+//------------------------------------------------------------------------------
+"team_hrt"	3	"grey_light_a"	"grey_light_b"	"grey_light_c"
+"team_hrt"	3	"grey_medium_a"	"grey_medium_b"	"grey_medium_c"	
+"team_hrt"	3	"grey_breach_a"	"grey_breach_b"	"grey_breach_c"
+"team_camo"	3	"camo_light_a"	"camo_light_b"	"camo_light_c"
+"team_camo"	3	"camo_medium_a"	"camo_medium_b"	"camo_medium_c"
+"team_camo"	3	"camo_heavy_a"	"camo_heavy_b"	"camo_heavy_c"
+"team_bio" 	3	"hrt_bio_a"	"hrt_bio_b"	"hrt_bio_c"
+"team_hrt"	3	"black_light_a"	"black_light_b" "black_light_c"	
+"team_hrt"	3	"black_medium_a" "black_medium_b" "black_medium_c"	
+"team_hrt"	3	"black_breach_a" "black_breach_b" "black_breach_c"	
+"team_hrt"	3	"street_light_a" "street_light_b" "street_light_c"	
+"team_hrt"	3	"street_medium_a" "street_medium_b" "street_medium_c"	
+"team_hrt"	3	"street_breach_a" "street_breach_b" "street_breach_c"	
+"team_camo"	3	"wood_light_a"	"wood_light_b"	"wood_light_c"	
+"team_camo"	3	"wood_medium_a"	"wood_medium_b"	"wood_medium_c"	
+"team_camo"	3	"wood_heavy_a"	"wood_heavy_b"	"wood_heavy_c"	
+"team_camo"	3	"desert_light_a"  "desert_light_b"  "desert_light_c"	
+"team_camo"	3	"desert_medium_a" "desert_medium_b" "desert_medium_c"	
+"team_camo"	3	"desert_heavy_a"  "desert_heavy_b"  "desert_heavy_c"	
+"team_hrt"	3	"blue_light_a"	"blue_light_b"	"blue_light_c"
+"team_hrt"	3	"blue_medium_a"	"blue_medium_b"	"blue_medium_c"
+"team_hrt"	3	"blue_breach_a" "blue_breach_b"	"blue_breach_c"
