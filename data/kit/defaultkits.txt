@@ -1,0 +1,12 @@
+//-----------------------------
+// Default Kits Listing
+//-----------------------------
+5				// number of default kits
+//-------------------------------------
+//	Type		Filename
+//-------------------------------------
+	"Recon"		"dk_recon.kit"
+	"Assault"	"dk_assault.kit"
+	"Demolitions"	"dk_demo.kit"
+	"Electronics"	"dk_elec.kit"
+	"Command"	"dk_command.kit"
