@@ -1,0 +1,19 @@
+12			// Position of name text in localization file
+"benelli12_inv.bmp"		// Inventory widget bitmap file name
+8						// Rounds Per Magazine
+1						// Maximum Rate of Fire
+"C_shsemi.wav"			// Single shot sound file name
+"NONE"					// Three shot sound file name
+"NONE"					// Burst sound file name
+"NONE"					// Shot end sound file name
+"C_SHMAGP.wav"			// Magazine change sound file name
+"NONE"					// shell clink sound file name
+shotgun					// Animate using subgun animations
+"shotgun.sob"			// File name of the weapon model
+-1 -71 10				// the position of the gun tip - for muzzle flash
+"shotgun"				// type of ammo
+1.0						// General accuracy of weapon
+6.0						// Accuracy change for each round fired
+2.0						// Reticule time constant multiplier
+0.5						// Muzzle flash multiplier
+1.0						// Zoom multiplier
