@@ -1,0 +1,31 @@
+// -------------------------------
+//      Uniforms File
+// -------------------------------
+
+"uniforms.txt"				// filename of localized header text
+22					// number of uniforms
+//------------------------------------------------------------------------------
+// Description Filename	Picture Filename	Weapon Filename	
+//------------------------------------------------------------------------------
+"un_hrtlite.txt"	"hrt_lite.bmp"		"light_hrt.eq"	
+"un_hrtmed.txt"		"hrt_med.bmp"		"medium_hrt.eq"		
+"un_hrtheavy.txt"	"hrt_heavy.bmp"		"heavy_hrt.eq"	
+"un_camolite.txt"	"camo_lite.bmp"		"light_camo.eq"	
+"un_camomed.txt"	"camo_med.bmp"		"medium_camo.eq"		
+"un_camoheavy.txt"	"camo_heavy.bmp"	"heavy_camo.eq"		
+"un_biosuit.txt"	"bio_suit.bmp"		"bio_suit.eq"
+"un_blacklite.txt"	"black_light.bmp"	"light_black.eq"
+"un_blackmed.txt"	"black_medium.bmp"	"medium_black.eq"		
+"un_blackheavy.txt"	"black_heavy.bmp"	"heavy_black.eq"
+"un_streetlite.txt"	"street_light.bmp"	"light_street.eq"
+"un_streetmed.txt"	"street_medium.bmp"	"medium_street.eq"		
+"un_streetheavy.txt"	"street_breach.bmp"	"heavy_street.eq"
+"un_woodlite.txt"	"wood_light.bmp"	"light_wood.eq"
+"un_woodmed.txt"	"wood_medium.bmp"	"medium_wood.eq"		
+"un_woodheavy.txt"	"wood_heavy.bmp"	"heavy_wood.eq"	
+"un_desertlight.txt"	"desert_light.bmp"	"light_desert.eq"
+"un_desertmed.txt"	"desert_medium.bmp"	"medium_desert.eq"
+"un_desertheavy.txt"	"desert_heavy.bmp"	"heavy_desert.eq"
+"un_bluelite.txt"	"blue_light.bmp"	"light_blue.eq"
+"un_bluemed.txt"	"blue_medium.bmp"	"medium_blue.eq"
+"un_blueheavy.txt"	"blue_heavy.bmp"	"heavy_blue.eq"
