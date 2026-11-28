@@ -1,0 +1,11 @@
+//------------------------------------------
+// Shell Text for Single Player Menu Widget
+//------------------------------------------
+"LOAD TUTORIAL"
+"OPTIONS"
+"MAIN MENU"
+"TRAINING"
+"SKILL SETS"
+"COURSES"
+
+
