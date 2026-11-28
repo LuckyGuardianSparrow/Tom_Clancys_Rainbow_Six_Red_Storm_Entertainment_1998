@@ -1,0 +1,12 @@
+//----------------------------------------
+// Shell Text for Saved Games Menu Widget
+//----------------------------------------
+"LOAD GAME"
+"DELETE GAME"
+"VIEW STATS"
+"OPTIONS"
+"CANCEL"
+"OK"
+"SAVED GAMES"
+"CAMPAIGNS"
+"MISSIONS"
