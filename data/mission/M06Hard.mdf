@@ -1,0 +1,883 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM6Hard.txt		// Victory Conditions file name
+
+4				// Number of landmarks
+
+// Bomb 1 Landmark
+0			// Unique number id
+48753.3 30827 32098.8	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Bomb 2 Landmark
+1			// Unique number id
+52413 29807 36346	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Bomb 3 Landmark
+2			// Unique number id
+47862.6 28607 26020.6	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Bomb Switch Landmark
+3			// Unique number id
+50341.5 29807 32447.4	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+
+// Specific Action Objects
+4				// Number of action objects
+
+"Disarm Bomb"			// Type of objective
+"Bomb1"				// Actor name
+"50galdrum_bomb.mso"		// Actor Filename
+48753.3 30827 32098.8		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Disarm Bomb"			// Type of objective
+"Bomb2"				// Actor name
+"50galdrum_bomb.mso"		// Actor Filename
+52413 29807 36346	 	// Location
+90				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Disarm Bomb"			// Type of objective
+"Bomb3"				// Actor name
+"50galdrum_bomb.mso"		// Actor Filename
+47860.0 28607 26020.6	 	// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Switch"			// Type of objective
+"Switch"			// Actor name
+"damswitch.mso"			// Actor Filename
+50369.0 29957 32447.4	 	// Location
+-90				// Rotation about Y axis.
+0				// Number of dependants.
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+30				// Number of Terrorists
+
+// T1 Guard on top of bridge entrance
+"Outside Patrol1"
+MTER_V1.ter
+M6T1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+46575.9 34197 23283.3 60	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	46575.9 34197 23283.3
+	46657.4 34197 23758.5
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T2 Guard in middle tower
+"Outside Patrol2"
+MTER_E2.ter
+M6T1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47613.5 34217 32948.1 60	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 6
+	47613.5 34217 32948.1
+	47472.5 34217 32944.1
+	47328.7 34217 32871.4
+	47328.5 34217 32654.7
+	47473   34217 32568.1
+	47589.3 34217 32572.3
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T3 Guard exiting tower and pacing
+"Outside Patrol3"
+MTER_V2.ter
+M6T3_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+46791 33937 27661.5 60		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 14
+	46791   33937 27661.5
+	46855.4 33937 27798.6
+	46870.5 33937 27785.3
+	46966.4 33917 27756.9
+	47095.3 33857 27714.1
+	47440.6 33857 28701.1
+	47891.2 33857 30298.1
+	47852.2 33857 32716.3
+	47707.7 33917 32764.1
+	48127.9 33857 32853.2
+	48382.4 33857 32737.9
+	48362   33857 30341.9
+	47535.8 33857 27387.3
+	47155.5 33857 26561
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T4 Guard pacing near water
+"Outside Patrol4"
+MTER_E2.ter
+M6T1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47032.6 33377 40861.2 60	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 6
+	47032.6 33377 40861.2
+	48668.2 33377 36024.6
+	48832.1 33377 33420.1
+	48670.3 33377 30160.8
+	48242.9 33377 28217.6
+	47970.9 33377 27383.8
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T5 Upperlevel hallway patrol1
+"Upperlevel Patrol1"
+MTER_V1.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47720.8 32207 32843.5 129	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 8
+	46620.1 32217 26424.6
+	47744.9 32217 30516.7
+	47697 	32217 30577
+	47697   32217 30677
+	47715.1 32217 35147.6
+	47635.8 32217 35242.8
+	47618.2 32217 35341.2
+	46488.5 32217 39655.4
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T6 Upperlevel hallway patrol2
+"Upperlevel Patrol2"
+MTER_E1.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+46516.5 32207 39628.3 111	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 6
+	47990   32217 35182.1
+	47677.6 32217 35198.4
+	47635.8 32217 35242.8
+	47618.2 32217 35341.2
+	46449.9 32217 39689.2
+	46664.9 32217 39786
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T7 Upperlevel catwalk patrol3
+"Upperlevel Patrol3"
+MTER_E2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47781.7 32207 35914 24		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 3
+	49853.9 32417 36091.4
+	47835.2 32217 35563.5
+	47074.2 32217 38336.4
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T8 Generator patrol1
+"Generator Patrol1"
+MTER_V2.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47956.6 30827 31047.3 32	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 23
+	48567.4 30837 27310.3
+	48364.7 30837 27542.3
+	47452   30837 27747.7
+	47995.1 30837 29727.1
+	48021   30837 29823.7
+	48096.4 30837 29979.5
+	48067   30837 30617
+	48067   30837 30717
+	48043   30837 31123.2
+	49119.9 30837 31142.6
+	49454.7 30837 31458.7
+	49507.1 30837 31949.2
+	49381   30837 32268.9
+	49120.8 30837 32471.7
+	48163.1 30837 32475.7
+	48147   30837 34487
+	48147   30837 34587
+	48153.3 30837 34764.8
+	47986.2 30837 35365.1
+	47960.3 30837 35461.7
+	47061.8 30837 39124
+	47036   30837 39220.6
+	46888   30837 39686.2
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T9 Stairwell guard1 
+"Stairwell Guard1"
+MTER_E2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+49420 29807 30149.2 162		// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T10 Stairwell guard2 
+"Stairwell Guard2"
+MTER_V2.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+48512.5 30467 34952.5 41	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T11 Stairwell guard3
+"Stairwell Guard3"
+MTER_V3.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+48219.8 32507 29682.9 6		// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T12 Stairwell guard4 
+"Stairwell Guard4"
+MTER_E3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47879.7 30827 29929.5 34	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T13 Generator guard1 
+"Generator Guard1"
+MTER_V3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+48257.8 29807 37781.3 77	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T14 Generator guard2 upperlevel
+"Generator Guard2"
+MTER_V1.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47632.3 30827 36011.7 100	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T15 Generator guard3 
+"Generator Guard3"
+MTER_E2.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+49106.7 31337 31955 15		// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T16 Generator guard4
+"Generator Guard4"
+MTER_V1.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+48178.5 30827 32931.6 77	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T17 Tunnel guard1
+"Tunnel Guard1"
+MTER_E3.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+50922.2 29807 32081.7 68	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T18 Tunnel guard2 
+"Tunnel Guard2"
+MTER_E2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+50647.6 29807 31440.1 88	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T19 Tunnel guard3 
+"Tunnel Guard3"
+MTER_E3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+50930.9 29807 29795.4 135	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T20 Tunnel guard4 
+"Tunnel Guard4"
+MTER_V2.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+51587 28607 33828.6 189		// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T21 Bomb2 patrol1
+"Bomb2 Patrol1"
+MTER_E2.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+50923.3 29807 36986.8 130	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 24
+	49142.2 29817 38648.9
+	49296.7 29817 38146
+	49591.9 29817 38020.3
+	49612.7 29817 38026.8
+	49709.3 29817 38052.7
+	49735.8 29817 38040
+	49914.6 29817 38015.3
+	50087.3 29817 37944.5
+	50228.4 29817 37732.3
+	50345.7 29817 37586.1
+	50630.8 29817 37475.1 
+	50837.1 29817 37363.2
+	50924.3 29817 37141.2
+	50936.1 29817 36913.4
+	50897   29817 36687
+	50897   29817 36587
+	50904.8 29817 36323.1
+	51287   29817 36337
+	51387   29817 36337
+	51429.5 29817 36336.8
+	51932.6 29817 36336.8
+	51950.2 29817 36481.5
+	52081.7 29817 36603.5
+	52250.3 29817 36609.5
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T22 Bomb2 patrol2
+"Bomb2 Patrol2"
+MTER_E3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+52772.7 29807 36376.2 173	// Default Start / icon location
+"Blitz Advance"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"PatrolPath" "Track" 20
+	52467.8 29817 36353.3
+	52348.8 29817 36580.7
+	52065.1 29817 36591.3
+	51909.3 29817 36346.6
+	51387   29817 36337
+	51287   29817 36337
+	50904.8	29817 36334.9
+	50897   29817 36087
+	50897   29817 35987
+	50881.9 29817 35746.3
+	50714.6 29817 35046
+	50592.1 29817 34451.6
+	50617   29817 33717
+	50617   29817 33617
+	50635.3 29817 33292.2
+	50612.8 29817 32761.1
+	50427   29817 32767
+	50327   29817 32767
+	50250.8 29817 32762.6
+	50312.4 29817 32388.1
+
+
+// T23 Bomb2 patrol3
+"Bomb2 Patrol3"
+MTER_V2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+52810.1 29807 36859.6 165	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 13
+	51414.4 29817 36466.3
+	51452.6 29817 36677.5
+	51605.6 29817 36940.9
+	51960.4 29817 37099.7
+	52407.3 29817 37102.2
+	52782.5 29817 36924.5
+	52969.7 29817 36545.1
+	52960.5 29817 36090.3
+	52769.6 29817 35732.8
+	52388.4 29817 35568.8
+	51950.3 29817 35571.7
+	51566.9 29817 35758.1
+	51401.2 29817 36128.8
+
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T24 Bomb2 patrol4
+"Bomb2 Patrol4"
+MTER_V2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+51264.5 29807 34981.4 197	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 11
+	52186   29817 34660.3
+	52197.6 29817 34948.2
+	51797   29817 34947
+	51697   29817 34947
+	51645   29817 34941.6
+	51303.8 29817 34988.4
+	50731.3 29817 35144.9
+	50880.8 29817 35728.2
+	50897   29817 35987
+	50897   29817 36087
+	50898.6 29817 36176.1
+
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T25 Bomb2 patrol5
+"Bomb2 Patrol5"
+MTER_V2.ter
+M6T1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+51974.3 29207 32157.1 127	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 18
+	51927.6 29817 31068.1
+	51987   29817 31217
+	51987   29757 31317
+	51994.6 29517 31542.9
+	51979.2 29217 32172.4
+	52373.1 29217 32164.4
+	52544.2 29217 32251.7
+	52567   29217 32307
+	52567   29217 32407
+	52579.3 29217 32461.3
+	52567   29817 34217
+	52567   29817 34317
+	52568.2 29817 34282.8
+	52492   29817 34429.1
+	52223.9 29817 34515.8
+	52187   29817 35437
+	52187   29817 35537
+	52184.5 29817 35492.1
+
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T26 Bomb3 guard1 random
+"Bomb3 Guard1"
+MTER_V3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+48746 28607 28250.7 143
+48494.8 28607 27296 250
+Bored
+48746 28607 28250.7 143		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"PatrolPath" "Track" 34
+	48660.8 28617 27768
+	48757.4 28617 27742.1
+	48898.1 28617 27735.1
+	49094.4 28617 27876
+	49327.3 28617 28332.3
+	49687.1 28617 28678.1
+	50067   28617 28757
+	50167   28617 28757
+	50122.8 28617 28748.9
+	50354.1 28617 28832.4
+	50507.7 28617 29155.9
+	50497   28617 29577
+	50497   28647 29677
+	50497   29157 30177
+	50497   29217 30277
+	50497   29217 30277
+	50622.1 29217 30635.6
+	50631.7 29817 31387.5
+	50779.5 29817 31481.3
+	50757   29817 31487
+	50857   29817 31487
+	51238.5 29817 31487.8
+	51247   29817 31737
+	51247   29817 31837
+	51235.5 29817 32085.8
+	50760.8 29817 32084.4
+	50624.6 29817 32251.8
+	50617   29817 32227
+	50617   29817 32327
+	50628   29817 32745.9
+	50427   29817 32767
+	50327   29817 32767
+	50241   29817 32746.5
+	50259.7 29817 32407.5
+
+
+// T27 Bomb3 guard2
+"Bomb3 Guard2"
+MTER_E2.ter
+M6T3_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47372.5 28427 27069 50		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T28 Bomb3 guard3
+"Bomb3 Guard3"
+MTER_E3.ter
+M6T1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+47912.5 28427 28920.7 224	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T29 Bomb3 guard4 random
+"Bomb3 Guard4"
+MTER_V3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+4				// Count of random start locations
+48000.6 28607 26127.1 5
+47524.5 28607 26488.3 23
+48353.5 28687 28805.7 116
+48016.6 28607 28461 99
+Bored
+48494.8 28607 27296 250		// Default Start / icon location
+"Blitz Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// T30 Main Bad Guy!!! 
+"Head Honcho"
+MTER_E3.ter
+M6T3_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+49921.8 29807 32646.7 197	// Default Start / icon location
+"Blitz Engage"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+1			// Number of Hostages
+
+// Informant hiding in electrical room
+"Informant"
+MHOST_2.hst
+M6_H1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+50236 32407 35035.4 237		// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1				// Number of insertion zones
+47715.7 33857 20045.7		// Insertion zone corners
+48128.4 33857 19551.2		// Insertion zone corners
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// No Extraction Zone
+0			// Not required for success
+47715.7 33857 20045.7	// Zone corners
+48128.4 33857 19551.2	// Zone corners
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
