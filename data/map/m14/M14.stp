@@ -1,0 +1,149 @@
+00_rough_cinderblock_1.bmp	ASP
+01_stairs_cement_front.bmp	CON
+01_stairs_cement_top.bmp	CON
+07_metal_grey_frame.bmp	THN
+07_spotlight.bmp	THN
+09_panel_production_2.bmp	THN
+10_cabinet_radioroom_01.bmp	THN
+10_countertop_radioroom_01.bmp	CON
+10_instrument_rack_01.bmp	THN
+10_plstc_panel_01.bmp	DRY
+10_plstc_panel_vent_01.bmp	DRY
+11_front_door.bmp	WOD
+11_lbrs2.bmp	THN
+12_bpls1.bmp	THN
+12_fbrc1.bmp	FAB
+12_ofwl1.bmp	THN
+13_brickwall.bmp	ASP
+13_cargonet.bmp	NULL
+13_corr_wall_1.bmp	THN
+13_dark_muck.bmp	SND
+13_ext_wall_2.bmp	THN
+13_ferns4.bmp	BRU
+13_fluo_tube.bmp	CON
+13_fluo_tube_hood.bmp	THN
+13_garceil.bmp	THN
+13_gaurd_house_roof.bmp	THN
+13_glass.bmp	CON
+13_grass1.bmp	GRS
+13_int_wall.bmp	THN
+13_jungle.bmp	NULL
+13_jungle_top.bmp	NULL
+13_kitchen_floor_tile2_shine.bmp	CON
+13_leaf_wall2.bmp	NULL
+13_lower_wall_moss.bmp	ASP
+13_map_sa.bmp	FAB
+13_map_world.bmp	FAB
+13_mud_with_grass1.bmp	BRU
+13_office_drop_panel.bmp	DRY
+13_office_drop_panel_vent.bmp	DRY
+13_office_panel.bmp	DRY
+13_office_panel_blue.bmp	DRY
+13_office_panel_yellow.bmp	DRY
+13_railing_1.bmp	THK
+13_road.bmp	BRU
+13_tree_lower_parallax.bmp	NUL
+13_tree_mid_parallax.bmp	NUL
+13_tree_top_parallax.bmp	NUL
+13_treeline_3moonlight.bmp	NUL
+13_treeline_thick_1.bmp	NUL
+13_water_amazonbmp.bmp	WAT
+13wood_post.bmp	WOD
+15_breaker_box.bmp	THK
+15_firebox_01.bmp	THN
+15_fridge_door_01.bmp	THN
+15_fridge_door_02.bmp	THN
+15_greenglass_01bmp.bmp	CON
+15_microwave_front_02.bmp	THN
+15_painted_crate_ends.bmp	WOD
+15_painted_crate_sides.bmp	WOD
+15_painted_crate_top.bmp	WOD
+15_pegboard_01.bmp	WOD
+15_pipe_main_1.bmp	THK
+15_shelf_steel_01.bmp	THK
+15_stucko_2.bmp	DRY
+15_switchbox_01.bmp	THK
+15_tv_front_base_01.bmp	THN
+"adjuster knob (long arm) 64.bmp"	DRY
+"adjuster knob 1.bmp"	DRY
+bed_mp_s.bmp	FAB
+"black plastic matte.bmp"	DRY
+black.bmp	THN
+bnkpnl.bmp	THN
+brass_32.bmp	THK
+"cardboard box (taped) side.bmp"	FAB
+"cardboard box side.bmp"	FAB
+"cardboard box top.bmp"	FAB
+"cm sides.bmp"	THN
+"cm switches.bmp"	THN
+"coffee maker burner.bmp"	THN
+concrete.bmp	CON
+"congo_lantern(rugged)01.bmp"	THN
+"congo_lantern(rugged)02.bmp"	THN
+"containment canister outside.bmp"	THN
+corr_roof.bmp	THN
+"creme plastic.bmp"	DRY
+"dial box front.bmp"	THN
+"dial box side.bmp"	THN
+"dispose extra.bmp"	DRY
+"dispose opening.bmp"	DRY
+dispose.bmp	DRY
+drawers_bunk_02.bmp	THN
+"eye piece.bmp"	THN
+fireextinguisher.bmp	THN
+fireextinguisherdial.bmp	THN
+gravel.bmp	ASP
+ground3.bmp	ASP
+ground4.bmp	ASP
+halbeam1.bmp	THK
+hanging_light_grill_1.bmp	THN
+hewnrock.bmp	ASP
+hewnrock_transition.bmp	ASP
+i_beam.bmp	THK
+i_beam_s.bmp	THK
+ibeamfrt.bmp	THK
+keypad.bmp	DRY
+"lab stool fabric.bmp"	FAB
+ladderpost.bmp	THK
+ladderrungs.bmp	THK
+lantern_base.bmp	THN
+lightbulb_off.bmp	CON
+linoleum_floor.bmp	CON
+lockwheel.bmp	THN
+magnifier.bmp	THN
+"office countertop2.bmp"	CON
+panel_bunk_blue_01.bmp	THN
+panel_metal_bunk_01.bmp	THN
+panel_metal_bunk_02.bmp	THN
+porceline.bmp	CON
+rrties.bmp	WOD
+rusty_steal.bmp	THK
+"slide trey side.bmp"	THK
+"slide trey.bmp"	THK
+smallwood.bmp	WOD
+"stainless steel.bmp"	THK
+table_folding_brace_01.bmp	THN
+table_folding_legs_01.bmp	THN
+table_folding_side_01.bmp	THN
+table_folding_top_01.bmp	WOD
+"toilet back.bmp"	CON
+"toilet bowl.bmp"	CON
+tower.bmp	THK
+trailor_wall.bmp	THN
+undrbunk.bmp	FAB
+"wastemgt  backdrop.bmp"	THN
+"wastemgt extra.bmp"	THN
+"wastemgt front.bmp"	THN
+"wastemgt glass.bmp"	CON
+wastemgtside.bmp	THN
+wastemgtsink.bmp	THN
+wood_paneling_64.bmp	WOD
+"wood_paneling_with rails.bmp"	WOD
+wood_pnl_crown.bmp	WOD
+wood1.bmp	WOD
+zodiac_floor.bmp	WOD
+zodiac_motor_cowl.bmp	THN
+zodiac_motor_cowl_front.bmp	THN
+zodiac_raft.bmp	DRY
+zodiac_throttle.bmp	THN
+end
