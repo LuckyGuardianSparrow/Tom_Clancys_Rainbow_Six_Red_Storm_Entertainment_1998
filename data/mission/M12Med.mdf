@@ -1,0 +1,303 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM12Med.txt		// Victory Conditions file name
+
+11				// Number of landmarks
+
+// Computer Location
+0			// Unique number id
+29823.4 32017 31087.9	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Security Station Location
+1			// Unique number id
+33325.5 31397 33527.9	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Zone
+2			// Unique number id
+33745.7 33307 32463.4	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Elevator Shaft
+3			// Unique number id
+32440.3 32687 31962.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Main Lobby
+4			// Unique number id
+31002.5 31297 32089.2	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+5			// Unique number id
+33622.2 31877 34039.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+6			// Unique number id
+33637.8 31877 30748	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+7			// Unique number id
+31518.7 31877 30760.6	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+8			// Unique number id
+33622.2 31297 34039.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+9			// Unique number id
+33637.8 31297 30748	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Camera
+10			// Unique number id
+31518.7 31297 30760.6	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Specific Action Objects
+3				// Number of action objects
+
+"Access Computer"		// Type of objective
+"computer"			// Actor name
+"computer.mso"			// Actor Filename
+29823.4 32017 31087.9 		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Deactivate Security"		// Type of objective
+"security_console"		// Actor name
+"videopanel.mso"		// Actor Filename
+33325.5 31397 33527.9	 	// Location
+0				// Rotation about Y axis.
+6				// Number of dependants.
+	tplateteam_04	tplateteam_06	tplateteam_14
+	tplateteam_46	tplateteam_44	tplateteam_54
+
+
+"Switch"			// Type of objective
+"alarm"				// Actor name
+"m15_alarm.mso"			// Actor Filename
+33547.5 35307 32616.5 		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+3				// Number of Terrorists
+
+//  Downstairs Guard 1
+"Guard1"
+MTER_V2.ter
+M12G1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32292.6 31297 32724.2  188	// Default Start / icon location
+"Deliberate Advance"		// Starting SOP
+2				// Number of plan steps
+"PatrolPath" "Once" 34
+	32292.6 31297 32724.2
+	31657   31297 32677
+	31557   31297 32677
+	31478   31297 32730.4
+	31504.8 31297 34058.6
+	31557   31297 34027
+	31657   31297 34027
+	32177   31297 34027
+	32277   31297 34027
+	32777   31297 34027
+	32877   31297 34027
+	33377   31297 34027
+	33477   31297 34027
+	33591.2 31297 33998.3
+	33577   31297 33627
+	33577   31297 33527
+	33577   31297 33027
+	33577   31297 32927
+	33577   31297 32427
+	33577   31297 32327
+	33577   31297 31827
+	33577   31297 31727
+	33577   31297 31227
+	33577   31297 31127
+	33598.7 31297 30806.7
+	33477   31297 30827
+	33377   31297 30827
+	32877   31297 30827
+	32777   31297 30827
+	32277   31297 30827
+	32177   31297 30827
+	31677   31297 30827
+	31577   31297 30827
+	31476.8 31297 30800.4
+"PatrolPath" "Loop" 33
+	31657   31297 32677
+	31557   31297 32677
+	31478   31297 32730.4
+	31504.8 31297 34058.6
+	31557   31297 34027
+	31657   31297 34027
+	32177   31297 34027
+	32277   31297 34027
+	32777   31297 34027
+	32877   31297 34027
+	33377   31297 34027
+	33477   31297 34027
+	33591.2 31297 33998.3
+	33577   31297 33627
+	33577   31297 33527
+	33577   31297 33027
+	33577   31297 32927
+	33577   31297 32427
+	33577   31297 32327
+	33577   31297 31827
+	33577   31297 31727
+	33577   31297 31227
+	33577   31297 31127
+	33598.7 31297 30806.7
+	33477   31297 30827
+	33377   31297 30827
+	32877   31297 30827
+	32777   31297 30827
+	32277   31297 30827
+	32177   31297 30827
+	31677   31297 30827
+	31577   31297 30827
+	31476.8 31297 30800.4
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+	
+
+//  Upstairs Guard 2
+"Guard2"
+MTER_V2.ter
+M12G1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+29802.2 31877 32741.6  1	// Default Start / icon location
+"Deliberate Advance"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 19
+	29802.2 31877 32741.6
+	29819   31877 33390
+	30078.5 31877 33756.8
+	31511.2 31877 34209.7
+	31535   31877 33995.1
+	31557   31877 34027
+	31657   31877 34027
+	32177   31877 34027
+	32277   31877 34027
+	32777   31877 34027
+	32877   31877 34027
+	33377   31877 34027
+	33477   31877 34027
+	33570.9 31877 34004.9
+	33577   31877 33627
+	33577   31877 33527
+	33577   31877 33027
+	33577   31877 32927
+	33570.9 31877 32654.4
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+	
+
+//  Upstairs Guard 3
+"Guard3"
+MTER_V2.ter
+M12G1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+31519.6 31877 34264.7  128	 // Default Start / icon location
+"Deliberate Advance"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 3
+	31509.8 31867 31794.1
+	31491.0 31867 32613.6
+	31474.0 31867 33894.7
+Ready 1				// Ready Contingency Plan
+"PatrolPath" "Loop" 25
+	31504.1 31877 31555.2
+	31457   31877 31467
+	31457   31877 31367
+	31505.4 31877 30829
+	31577   31877 30827
+	31677   31877 30827
+	32177   31877 30827
+	32277   31877 30827
+	32777   31877 30827
+	32877   31877 30827
+	33377   31877 30827
+	33477   31877 30827
+	33567.7 31877 30825.8
+	33577   31877 31127
+	33577   31877 31227
+	33577   31877 31727
+	33577   31877 31827
+	33577   31877 32327
+	33577   31877 32427
+	33576   31877 32640.4
+	33477   31877 32677
+	33377   31877 32677
+	31657   31877 32677
+	31557   31877 32677
+	31502.6 31877 32689
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1			// Number of insertion zones
+33368.3 33307 32819.2	// Zone Corner
+34121.1 33307 32031.8	// Zone Corner
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// No Extraction Zone
+1			// Extraction Zone Required for Success
+33368.3 33307 32819.2	// Zone Corner
+34121.1 33307 32031.8	// Zone Corner
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
