@@ -1,0 +1,13 @@
+//----------------------------------
+// Intelligence Data for Mission 8
+//----------------------------------
+
+// ---------------------- format ------------------------------------------
+// # of items ( order is people, organizations, newswire, misc.
+// position of header name in localization file ... description ... bitmap
+// ------------------------------------------------------------------------
+
+0	// number of people entries
+0	// number of organization entries
+0	// number of newswire entries
+0	// number of misc entries
