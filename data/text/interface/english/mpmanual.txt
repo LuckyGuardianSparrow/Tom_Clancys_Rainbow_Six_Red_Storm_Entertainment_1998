@@ -1,0 +1,8 @@
+//-----------------------------------------------
+// Shell Text for Multiplayer Manual Join Widget
+//-----------------------------------------------
+"CANCEL"
+"OK"
+"MANUAL JOIN"
+"HOST"
+"PORT"
