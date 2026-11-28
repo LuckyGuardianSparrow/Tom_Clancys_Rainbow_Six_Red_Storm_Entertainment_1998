@@ -1,0 +1,30 @@
+//-- Success Conditions --
+//------------------------
+//-- Get hostage to extraction zone
+//------------------------
+
+//  Condition 0:  Get hostage to extraction zone
+HUMAN_CLASS_CONDITION
+  DESCRIPTION	VC_M13_EXTRACT_HENDRICKSON
+  GOAL_TYPE PRIMARY_GOAL
+  HAS_REACHED_EXTRACTION_ZONE 1
+  HOSTAGES
+  NUMBER 1
+  RESULT SUCCESS
+
+
+//-- Failure Conditions --
+//------------------------
+//-- If the hostage is killed, then mission over
+//------------------------
+
+//  Condition 1:  Hostage is killed
+SPECIFIC_HUMAN_CONDITION
+  DESCRIPTION	VC_M13_HENDRICKSON_KILLED
+  ACTOR	Hostage
+  HAS_BEEN_KILLED 1
+  RESULT FAILURE
+
+
+
+
