@@ -1,0 +1,142 @@
+AMBIENT_LOOPS
+  l_imech.wav
+    62 55
+    63 55
+    61 55
+    53 55
+    57 55
+    51 55
+    54 50
+    49 55
+    50 55
+    55 55
+    52 55
+    25 90
+    41 70
+    27 60
+    28 60
+    29 60
+    35 60
+    31 60
+    37 60
+    33 60
+    26 80
+    30 60
+    34 70
+    36 60
+    40 60
+    42 60
+    43 60
+    44 60
+    32 60
+    24 100
+    58 55
+    46 60
+    38 60
+    39 60
+    45 60
+    201 45
+    204 40
+    203 40
+    64 55
+    205 40
+    206 40
+    202 30
+    216 30
+    215 30
+    200 45
+  l_mdiesl.wav
+    25 70
+    41 35
+    27 30
+    28 30
+    26 50
+    34 35
+    24 100
+  l_mhum.wav
+    27 50
+    28 50
+    29 60
+    35 80
+    34 60
+    42 50
+  l_ihum.wav
+    44 65
+  l_eolwnd.wav
+    204 70
+    203 70
+    205 70
+    206 70
+    202 70
+    216 70
+    215 70
+    200 70
+AMBIENT_SPOT_SOUNDS
+  62 2 2
+    l_mbeep.wav 25 25
+  50 63 10
+    a_polcht.wav 40 50
+  204 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  203 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  64 10 20
+    a_polcht.wav 30 30
+    a_ambcht.wav 30 30
+  205 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  206 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  202 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  216 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  215 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+  200 1 2
+    a_gustg1.wav 40 60
+    a_gustg2.wav 40 60
+    a_gustm1.wav 40 60
+    a_gustm2.wav 40 60
+    a_gull1.wav 20 30
+    a_gull2.wav 20 30
+AMBIENT_3D_SOUNDS
+  1  l_mlgac.wav  33597.1  33353.4  27947.8  40
+  0
+  300  3000
+end
