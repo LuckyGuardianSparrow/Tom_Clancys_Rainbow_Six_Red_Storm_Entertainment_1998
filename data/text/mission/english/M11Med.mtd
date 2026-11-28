@@ -1,0 +1,40 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+10	// Number of landmarks
+
+0	"Bedroom"			"Anne Lang's Bedroom."
+1	"Telephone"			"Downstairs telephone."
+2	"Teleplone"			"Upstairs telephone."
+3	"Security Console"	"Security console in the garage."
+4	"Insertion Zone"		"Start your plans here."
+5	"Extraction Zone"		"Return all teams to this area."
+6	"Door"			"Monitored by security system."
+7	"Door"			"Monitored by security system."
+8	"Door"			"Monitored by security system."
+9	"Door"			"Monitored by security system."
+
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+6	// Number of terrorists
+"FrontGuard"	"Security Guard"	"Patrolling front yard."
+"FrontGuard2"	"Security Guard"	"Patrolling driveway."
+"BackGuard"		"Security Guard"	"Patrolling backyard."
+"PatrolGuard1"	"Security Guard"	"Patrolling first floor."
+"PatrolGuard2"	"Security Guard"	"Patrolling second floor."
+"Anne Lang"		"Anne Lang"		"Getting ready for bed."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of hostages
+
+
