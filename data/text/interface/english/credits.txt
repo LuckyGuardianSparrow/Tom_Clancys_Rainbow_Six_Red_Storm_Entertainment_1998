@@ -1,0 +1,21 @@
+//------------------------------------
+// Localized text for Credits Screens
+//------------------------------------
+// First credits screen
+"PRODUCER"
+"ENGINEERING"
+"QA LEAD"
+"ART"
+"PRESS ANY KEY TO CONTINUE"
+// Second credits screen
+"PRODUCER2"
+"ENGINEERING2"
+"QA LEAD2"
+"ART2"
+"PRESS ANY KEY TO CONTINUE2"
+// Third credits screen
+"PRODUCER3"
+"ENGINEERING3"
+"QA LEAD3"
+"ART3"
+"PRESS ANY KEY TO EXIT"
