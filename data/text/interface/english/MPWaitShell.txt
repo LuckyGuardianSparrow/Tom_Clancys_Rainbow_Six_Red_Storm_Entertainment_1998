@@ -1,0 +1,3 @@
+// TEXT for multiplayer Wait widget
+"COMMUNICATIONS"
+"EXIT"
