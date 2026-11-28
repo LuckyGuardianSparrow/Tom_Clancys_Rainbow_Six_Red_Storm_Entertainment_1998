@@ -1,0 +1,14 @@
+AMBIENT_LOOPS
+	l_elturb.wav
+		1 50
+AMBIENT_SPOT_SOUNDS
+	1 10
+		l_vheli.wav		5 20
+		c_excar.wav		5 15
+		c_exmdch.wav	5 15
+		c_grfrag.wav	5 15
+		c_lg556b.wav	10 15
+		c_sbmp5b.wav	10 15
+		explo3.wav		5 15
+		
+end
