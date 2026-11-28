@@ -1,0 +1,18 @@
+//----------------------------------
+// Intelligence Data for Mission 02
+//----------------------------------
+
+// ---------------------- format ------------------------------------------
+// # of items ( order is people, organizations, newswire, misc.
+// position of header name in localization file ... description ... bitmap
+// ------------------------------------------------------------------------
+
+2	// number of entries
+4	"m2_p1.txt"	"m2_p1.bmp"
+5	"m2_p2.txt"	"m2_p2.bmp"
+1	// number of entries
+6	"m2_o1.txt"	"m2_o1.bmp"
+1	// number of entries
+7	"m2_n1.txt"	"m2_n1.bmp"
+1	// number of entries
+8	"m2_m1.txt"	"m2_m1.bmp"
