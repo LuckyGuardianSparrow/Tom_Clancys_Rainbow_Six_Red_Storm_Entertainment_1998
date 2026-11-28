@@ -1,0 +1,122 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m3.map"		// Map file name
+"M03"			// Map directory
+"M03 Operation Angel Wire"		// Name of mission
+M03.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+20000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+20000.0f		// Software Far clipping plane
+1				// Fog is on
+12 12 12		// RGB for fog
+500.0f			// Fog start
+9000.0f			// Fog end
+18 18 18		// Ambient lighting color value
+12 12 12		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"m03_clouds_01.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	200
+	201
+	202
+	203
+	204
+	205
+	206
+	210
+	211
+	220
+	221
+	222
+	223
+	224
+	225
+	226
+	227
+End
+FogRooms			// List of rooms in which fog should be drawn
+	200
+	201
+	202
+	203
+	204
+	205
+	206
+	210
+	211
+	220
+	221
+	222
+	223
+	224
+	225
+	226
+	227
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+3500.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+5500.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+10			// Time since last mission
+
+16			// Number of filtered kits
+0
+1
+2
+3
+4
+5
+6
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+1			// number of operatives to activate this mission
+"Morris, Gerald"
+0			// number of operatives that become unavailable this mission
+
+1 	// Difficulty Settings Exists
+M03Easy.mdf
+M03Med.mdf
+M03Hard.mdf
+
