@@ -1,0 +1,14 @@
+//-------------------------------------
+// Shell Text for Campaign Menu Widget
+//-------------------------------------
+"NEW CAMPAIGN"
+"DELETE CAMPAIGN"
+"LOAD MISSION"
+"VIEW STATS"
+"OPTIONS"
+"CANCEL"
+"OK"
+"CAMPAIGN"
+"CAMPAIGNS"
+"MISSIONS"
+"Are you sure you wish to delete this campaign?"
