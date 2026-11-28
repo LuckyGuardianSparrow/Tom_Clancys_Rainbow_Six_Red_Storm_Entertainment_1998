@@ -1,0 +1,7 @@
+//------------------------------------
+// Text for the error which you get
+// if Rainbow Six could not detect
+// any sound device on your machine.
+//------------------------------------
+"RAINBOW SIX ERROR"
+"Can't create a DirectSound device; try rebooting your machine or reinstalling Rainbow Six."
