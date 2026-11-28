@@ -1,0 +1,10 @@
+//---------------------------------------------
+// Shell Text for Recorded Mission Menu Widget
+//---------------------------------------------
+"LOAD MOVIE"
+"OPTIONS"
+"CANCEL"
+"OK"
+"RECORDED MISSIONS"
+"CAMPAIGNS"
+"MISSIONS"
