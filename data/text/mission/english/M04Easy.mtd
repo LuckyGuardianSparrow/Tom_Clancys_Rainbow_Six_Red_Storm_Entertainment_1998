@@ -1,0 +1,43 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+8	// Number of landmarks
+0	"Insertion Zone"	"Start your plans here."
+1	"Extraction Zone"	"Return all hostages to this area."
+2	"Courtyard"		"Potential killing zone. Watch fire from the balconies."
+3	"Bedroom"		"Ramon Calderon is most likely to be in this room."
+4	"Stairs"		"These stairs lead to Ramon Calderon's bedroom."
+5	"Stairs"		"These stairs lead to the basement where the hostages are being held."
+6	"Kitchen"		"Guards are known to loiter in this room."
+7	"Living Room"	"Guards are known to loiter in this room."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+12	// Number of terrorists
+"HostageGuard"	"Guard"		"Guarding hostages."
+"CellarPatrol"	"Guard"		"Patrolling the cellar."
+"FrontPatrol"	"Guard"		"Patrolling the front of the building."
+"BackPatrol"	"Guard"		"Patrolling the back of the building."
+"Room20Guard"	"Guard"		"Guard."
+"Room22Guard"	"Guard"		"Guard."
+"Room21Guard"	"Guard"		"Guard."
+"Guard3A"	"Guard"		"Resting in a back room."
+"Guard1A"	"Guard"		"Resting in a back room."
+"CloseRoofPatrol"	"Guard"	"Patrolling the roof."
+"FarRoofPatrol"	"Guard"		"Patrolling the roof."
+"DrugLord"	"Ramon Calderon"	"The drug lord."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+2	// Number of hostages
+"Construction1"	"Worker"		"Captive construction worker."
+"Construction2"	"Worker"		"Captive construction worker."
+
