@@ -1,0 +1,19 @@
+0			// Position of name text in localization file
+"NONE"			// Inventory widget bitmap file name
+30				// Rounds Per Magazine
+500				// Maximum Rate of Fire
+"C_LGAKS.wav"	// Single shot sound file name
+"C_LGAK3.wav"	// Three shot sound file name
+"C_LGAKB.wav"	// Burst sound file name
+"C_LGAKR.wav"	// Shot end sound file name
+"C_SBMAG1.wav"	// Magazine change sound file name
+"C_SBMSHL.WAV"	// shell clink sound file name
+subgun			// Animate using pistol animations
+"ak47.sob"		// File name of the weapon model
+0 -65 7.7			// the position of the gun tip - for muzzle flash
+"7.62sov"			// type of ammo
+1.0				// General accuracy of weapon
+1.5				// Accuracy change for each round fired
+2.0				// Reticule time constant multiplier
+0.65			// Muzzle flash multiplier
+1.0				// Zoom multiplier
