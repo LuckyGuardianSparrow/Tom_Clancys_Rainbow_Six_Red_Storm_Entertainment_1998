@@ -1,0 +1,21 @@
+//--------------------------------------------------
+// Shell Text for Planning Mode Intel Phase Widget
+//--------------------------------------------------
+"TEAM ASSIGNMENT"
+"MAIN MENU"
+"SAVE PLAN"
+"LOAD PLAN"
+"BLUE"
+"RED"
+"GREEN"
+"GOLD"
+"MISSION ROSTER"
+"ASSIGN"
+"BLUE"
+"RED"
+"GREEN"
+"GOLD"
+"Assign each team member to a fire team. Select a team member and click on a colored arrow to assign them to a fire team. Click 'Promote' to change the order of team members within a fire team."
+"You cannot continue until every team member on the roster is assigned to a fire team. Click on a colored arrow to add the selected team member to a fire team."
+"ADD"
+"MISSION ROSTER"
