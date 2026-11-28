@@ -1,0 +1,17 @@
+//----------------------------------
+// Intelligence Data for Mission 09
+//----------------------------------
+
+// ---------------------- format ------------------------------------------
+// # of items ( order is people, organizations, newswire, misc.
+// position of header name in localization file ... description ... bitmap
+// ------------------------------------------------------------------------
+
+0	// number of people entries
+0	// number of organization entries
+2	// number of newswire entries
+25	"m9_n1.txt"	"m9_n1.bmp"
+26	"m9_n2.txt"	"m9_n2.bmp"
+2	// number of misc entries
+27	"m9_m1.txt"	"m9_m1.bmp"
+28	"m9_m2.txt"	"m9_m2.bmp"
