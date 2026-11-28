@@ -1,0 +1,175 @@
+m05.map
+M05
+m05.mis
+8
+"TeamMember0" "Arnavisca, Santiago" 0 arnavisf.bmp Arnavisc.act ai 1 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember1" "Bogart, Daniel" 2 bogartf.bmp Bogart.act ai 2 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember2" "Burke, Andrew" 3 burkef.bmp Burke.act ai 2 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember3" "Chavez, Ding" 4 chavezf.bmp Chavez.act avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember4" "Haider, Karl" 7 haiderf.bmp Haider.act ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember5" "Hanley, Timothy" 8 hanleyf.bmp Hanley.act ai 3 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember6" "Raymond, Renee" 15 raymondf.bmp Raymond.act ai 3 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember7" "Walther, Jorg" 17 waltherf.bmp Walther.act ai 1 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m05.mis"
+
+4
+
+0
+2
+leader member 35593.6 32857 32125.7
+255
+"Deliberate Engage" 
+1
+MoveTo 35593.6 32857 32125.7 0
+
+1
+2
+leader member 27044.3 32857 33816.5
+53
+"Blitz Engage" 
+1
+MoveTo 27044.3 32857 33816.5 0
+
+2
+2
+leader member 35280 32857 31969.4
+189
+"Deliberate Engage" 
+1
+MoveTo 35280 32857 31969.4 0
+
+3
+2
+leader member 35486.3 32857 31838.2
+5
+"Deliberate Engage" 
+1
+MoveTo 35486.3 32857 31838.2 0
