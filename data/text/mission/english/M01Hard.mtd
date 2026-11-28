@@ -1,0 +1,48 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+7	// Number of landmarks
+
+0	"Front Door"	"The main doors are barricaded. No entry."
+1	"Foyer"		"Multiple balconies make this room a death trap."
+2	"Balcony"	"The trellises leading up to this balcony can be climbed."
+3	"Fire Escape"	"This fire escape provides an alternate entry to the second floor."
+4	"Fire Escape"	"This fire escape provides an alternate entry to the third floor."
+5	"Insertion Zone"	"Start your plans here."
+6	"Extraction Zone"	"Return all hostages to this area."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+17	// Number of terrorists
+"Seeker1"	"Terrorist"		"Searching for Ambassador. Armed with AK-47. Dangerous."
+"Seeker2"	"Terrorist"		"Searching for Ambassador Armed with AK-47. Dangerous."
+"StaffGuard"	"Terrorist"		"Guarding personal aide."
+"StaffGuard2"	"Terrorist"		"Guarding side hallway."
+"StaffPatrol"	"Terrorist"		"Covering."
+"FrontGuard"	"Terrorist"		"Guarding the front door."
+"Balcony1"	"Terrorist"		"Patrolling foyer."
+"Balcony2"	"Terrorist"		"Patrolling foyer."
+"BackGuard"	"Terrorist"		"Guarding the back door."
+"Patrol1A"	"Terrorist"		"Patrolling the first floor."
+"Patrol2A"	"Terrorist"		"Patrolling the second floor."
+"Patrol2B"	"Terrorist"		"Patrolling the second floor."
+"Patrol3A"	"Terrorist"		"Patrolling the third floor."
+"Fire Escape"	"Terrorist"		"Guarding 2nd floor fire escape."
+"TV Room"	"Terrorist"		"Guarding 2nd floor balcony."
+"Back2"		"Terrorist"		"Guarding ground floor side entrance."
+"PatrolMix"	"Terrorist"		"Patrols both upstairs and downstairs. Dangerous."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+2	// Number of hostages
+"Ambassador"	"Ambassador"		"Hiding nearby. If discovered by terrorists, he will be executed. Get to him quickly."
+"Staff"		"Personal Aide"		"Guarded closely. Use extreme caution."
+
