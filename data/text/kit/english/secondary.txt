@@ -1,0 +1,10 @@
+//-------------------------------------------------
+// Header text for secondary weapons in kit screen
+//-------------------------------------------------
+6				// number of items
+"Beretta 9mm 92FS"
+"Beretta9mm 92FS-SD"
+"HK .40 USP"
+"HK .40 USP-SD"
+"HK .45 MARK23"
+"HK .45 MARK-SD"
