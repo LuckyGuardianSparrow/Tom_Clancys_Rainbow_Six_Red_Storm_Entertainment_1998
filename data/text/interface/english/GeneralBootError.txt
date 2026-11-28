@@ -1,0 +1,7 @@
+//------------------------------------
+// Text for the error which you get
+// if there was a general error on
+// booting Rainbow Six.
+//------------------------------------
+"RAINBOW SIX ERROR"
+"Could not launch due to an internal error; try rebooting your machine or reinstalling Rainbow Six."
