@@ -1,0 +1,19 @@
+// -------------------------------
+//     Special Items File
+// -------------------------------
+
+"special.txt"				// filename of localized header text
+10					// number of items
+//---------------------------------------------------------------------------------------------------
+// Name			Picture Filename	# of frames	Weapon Filename		Quantity
+//---------------------------------------------------------------------------------------------------
+"ex_emptykit.txt"	"none.bmp"		1		"none.eq"			0
+"ex_demokit.txt"	"demolitions_kit.bmp"	1		"demo.eq"			1
+"ex_eleckit.txt"	"electronics_kit.bmp"	1		"elec.eq"			1
+"ex_lockkit.txt"	"lockpick_kit.bmp"	1		"lock.eq"			1
+"ex_frag.txt"		"grenade.bmp"		1		"frag.eq"			3
+"ex_flash.txt"		"flashbang.bmp"		1		"flashbng.eq"			3
+"ex_breach.txt"		"door_charge.bmp"	1		"largebreach.eq"		1
+"ex_primmags.txt"	"primary_clip.bmp"	6		"extraprimary.eq"		3
+"ex_secmags.txt"	"secondary_clip.bmp"	6		"extrasecondary.eq"		1
+"ex_hbsensor.txt"	"hbsensor_kit.bmp"	1		"hbsensor.eq"			1
