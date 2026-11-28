@@ -1,0 +1,10 @@
+AMBIENT_LOOPS
+	Exterior.wav
+		1 10
+		
+
+AMBIENT_SPOT_SOUNDS
+	1 10 20
+		a_crikt.wav 5 10
+
+end
