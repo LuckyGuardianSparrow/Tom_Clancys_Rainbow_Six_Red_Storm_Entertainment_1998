@@ -1,0 +1,19 @@
+17			// Position of name text in localization file
+"beretta_inv.bmp"	// Inventory widget bitmap file name
+15					// Rounds Per Magazine
+1					// Maximum Rate of Fire
+"C_ps9mm.wav"		// Single shot sound file name
+"NONE"				// Three shot sound file name
+"NONE"				// Burst sound file name
+"NONE"				// Shot end sound file name
+"C_PSMAG1.wav"		// Magazine change sound file name
+"C_PSSHL.wav"		// shell clink sound file name
+pistol				// Animate using pistol animations
+"beretta.sob"		// File name of the weapon model
+0 -27.5 7.5				// the position of the gun tip - for muzzle flash
+"9mm"				// type of ammo
+3.0					// General accuracy of weapon
+3.0					// Accuracy change for each round fired
+0.5					// Reticule time constant multiplier
+0.2				// Muzzle flash multiplier
+2.9					// Zoom multiplier
