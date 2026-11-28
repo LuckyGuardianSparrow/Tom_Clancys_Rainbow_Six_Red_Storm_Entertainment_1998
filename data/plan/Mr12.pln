@@ -1,0 +1,256 @@
+M12.map
+M12
+m12.mis
+8
+"TeamMember0" "RESERVE1" 45 Reservef.bmp RsrvRecn.rsv ai 0 0 0 
+"TEAM MEMBER"
+"Black Light-Benelli M1 Tactical 12-Guage"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_shotgun.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember1" "RESERVE2" 46 Reservef.bmp RsrvRecn.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember2" "RESERVE3" 47 Reservef.bmp RsrvRecn.rsv ai 1 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember3" "RESERVE4" 48 Reservef.bmp RsrvRecn.rsv ai 1 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember4" "RESERVE5" 49 Reservef.bmp RsrvRecn.rsv ai 2 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember5" "RESERVE6" 50 Reservef.bmp RsrvRecn.rsv ai 2 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember6" "RESERVE7" 51 Reservef.bmp RsrvRecn.rsv ai 3 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember7" "RESERVE8" 52 Reservef.bmp RsrvRecn.rsv ai 3 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"m12.mis"
+
+4
+
+0
+2
+leader member 33491.6 33307 32695.1
+193
+"Deliberate Engage" 
+1
+MoveTo 33491.6 33307 32695.1 0
+
+1
+2
+leader member 33933.4 33307 32695.1
+25
+"Blitz Clear" 
+30
+MoveTo 33933.4 33307 32695.1 0
+MoveTo 34607 33307 33641 1
+MoveTo 34607 33027 33741 1
+MoveTo 32935.2 33047 34121.1 0
+ChangeSOP "Blitz Advance" 
+UseInventoryItem "Breaching Charge"
+MoveTo 32467 33027 33723.3 1
+MoveTo 31997 33047 32597 1
+MoveTo 31997 32987 32497 1
+MoveTo 31997 32747 32267 1
+MoveTo 31997 32687 32167 1
+MoveTo 31997 32687 32167 0
+MoveTo 32030.7 32687 32017 1
+MoveTo 32791 32687 31927 1
+MoveTo 32891 31877 31927 1
+MoveTo 33202.3 31877 31997.4 0
+WaitFor 0
+MoveTo 32891 31877 31927 1
+MoveTo 32791 32687 31927 1
+MoveTo 32017 32687 32030.8 1
+MoveTo 31997 32687 32167 1
+MoveTo 31997 32747 32267 1
+MoveTo 31997 32987 32497 1
+MoveTo 31997 33047 32597 1
+MoveTo 32276.5 33047 32942.2 0
+MoveTo 32480.7 33027 33737 1
+MoveTo 34607 33027 33741 1
+MoveTo 34607 33307 33641 1
+MoveTo 34607 33307 33641 0
+MoveTo 33896.1 33307 32433.3 0
+
+2
+2
+leader member 33471.2 33307 32214.7
+155
+"Deliberate Engage" 
+52
+MoveTo 33471.2 33307 32214.7 0
+MoveTo 32777 33307 31343 1
+MoveTo 32777 33027 31243 1
+MoveTo 32777 33027 31243 0
+MoveTo 32226.5 33047 31347 0
+MoveTo 32447 33027 32020.8 1
+MoveTo 32381.4 33047 32759.5 0
+MoveTo 31997 33047 32597 1
+MoveTo 31997 32987 32497 1
+MoveTo 31997 32747 32267 1
+MoveTo 31997 32687 32167 1
+MoveTo 31997 32687 32167 0
+MoveTo 32030.7 32687 32017 1
+MoveTo 32178.6 32687 31953.5 0
+MoveTo 32437 32687 32030.8 1
+MoveTo 32448.8 32687.2 32315.1 0
+ChangeSOP "Deliberate Advance" 
+MoveTo 32480.7 32687 32017 1
+MoveTo 32791 32687 31927 1
+MoveTo 32891 31877 31927 1
+MoveTo 32884.8 31877.2 32133.1 0
+MoveTo 32930.7 31877 32017 1
+MoveTo 33217.7 31877 31927.2 0
+MoveTo 32841 31877 32007 1
+MoveTo 32120.5 31877 31922 0
+MoveTo 32350.7 31877.1 32027 1
+MoveTo 32567 31877.1 32013.3 1
+MoveTo 32563 31877 31927 1
+MoveTo 32463 31297 31927 1
+MoveTo 32468.1 31297.2 32326.6 0
+WaitFor 0
+MoveTo 32463 31297 31927 1
+MoveTo 32563 31877 31927 1
+MoveTo 32563 31877 31927 0
+MoveTo 32790.7 31877.1 32013.9 1
+MoveTo 32891 31877 31927 1
+MoveTo 32791 32687 31927 1
+MoveTo 32791 32687 31927 0
+MoveTo 32017 32687 32030.8 1
+MoveTo 31997 32687 32167 1
+MoveTo 31997 32747 32267 1
+MoveTo 31997 32987 32497 1
+MoveTo 31997 33047 32597 1
+MoveTo 31997 33047 32597 0
+MoveTo 32127 33047 32603.3 1
+MoveTo 32447 33027 32443.3 1
+MoveTo 32433.2 33027 32007 1
+MoveTo 32176.9 33047 31267.1 0
+MoveTo 32777 33027 31243 1
+MoveTo 32777 33307 31343 1
+MoveTo 32777 33307 31343 0
+MoveTo 33705.5 33307 32172.9 0
+
+3
+2
+leader member 33561.9 33307 32433
+206
+"Deliberate Engage" 
+1
+MoveTo 33561.9 33307 32433 0
+
