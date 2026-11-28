@@ -1,0 +1,15 @@
+//-------------------------------------
+// Shell Text for Planning Mode Widget
+//-------------------------------------
+// Meta Buttons
+"*SAVE PLAN"
+"*LOAD PLAN"
+"*OPTIONS"
+"*EXECUTE"
+// Mode Buttons
+"*MISSION"
+"*PLAN"
+"*TEAM"
+"*EQUIPMENT"
+"*INTEL"
+"*PLAYER"
