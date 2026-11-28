@@ -1,0 +1,34 @@
+demolitions_area.map
+M00
+m00_ot_demolitions.mis
+1
+"TeamMember0" "RESERVE" 23 Reservef.bmp RsrvRecn.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Breach-Benelli M1 Tactical 12-Guage"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_shotgun.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"        1
+"largebreach.eq"      1
+"frag.eq"	      3
+
+"m00_ot_demolitions.mis"
+
+1
+
+0
+1
+leader 33465 32777 32244.8
+191
+"Deliberate Engage" 
+2
+MoveTo 33465 32777 32244.8 0
+MoveTo 33233.5 32777 32244.8 0
+
