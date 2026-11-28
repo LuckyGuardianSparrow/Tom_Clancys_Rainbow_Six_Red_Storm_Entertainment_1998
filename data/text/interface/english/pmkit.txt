@@ -1,0 +1,15 @@
+//--------------------------------------------------
+// Shell Text for Planning Mode Kit Phase Widget
+//--------------------------------------------------
+"KIT SELECTION"
+"UNIFORM"
+"PRIMARY"
+"SECONDARY"
+"SLOT ONE"
+"SLOT TWO"
+"MAIN MENU"
+"SAVE PLAN"
+"LOAD PLAN"
+"Choose each team member's equipment for this mission. Select a team member to see their current kit. Change their kit by clicking the arrows on the equipment above."
+"ASSIGN TO ALL"
+"MISSION ROSTER"
