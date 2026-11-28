@@ -1,0 +1,520 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM3Easy.txt	// Victory Conditions file name
+
+//---------------------------------------------------------
+//-- Landmarks --------------------------------------------
+//---------------------------------------------------------
+
+6			// Number of landmarks
+
+// Rig bomb 1 Landmark
+0			// Unique number id
+30717.6 34567 30304.5	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Rig bomb 2 Landmark
+1			// Unique number id
+35072.0 33767 30730.1	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Switch
+2			// Unique number id
+32137.4 34577 35102.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Main Open Deck
+3			// Unique number id
+31645.2 34577 32787.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Zone
+4			// Unique number id
+31998.6 35277 31035.4	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Stairs
+5			// Unique number id
+32204 33777 29662.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Specific Action Objects
+3			// Number of action objects
+
+"Disarm Bomb"	// Type of objective
+"rigbomb"			// Actor name
+"rigbomb.mso"		// Actor Filename
+30717.6 34567 30304.5 	// Location
+0			// Rotation about Y axis.
+0			// Number of dependants
+
+"Disarm Bomb"	// Type of objective
+"rigbomb2"			// Actor name
+"rigbomb.mso"		// Actor Filename
+35072 33767 30730.1 	// Location
+0			// Rotation about Y axis.
+0			// Number of dependants
+
+"Switch"	// Type of objective
+"switch1"			// Actor name
+"rigswitch.mso"		// Actor Filename
+32127.4 34716.5 34667.0 // Location
+0			// Rotation about Y axis.
+0			// Number of dependants.
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+10				// Number of Terrorists
+
+// - Terrorist - 1 -////////////////////////////////////////
+"Deck1PatrolA"
+MTER_V2.ter
+M3T1_uzi.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+1				// Count of random start locations
+34815.4 33777 34415.8 127
+
+Bored
+
+33349.7 33777 34306.8 127 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Loop" 74
+34815.4 33777 34415.8
+33910.6 33777 34411.8 
+33639.5 33777 34384.7 
+33667 33777 34347 
+
+33567 33777 34347 
+33401.5 33777 34320.2 
+33333.4 33777 34218 
+33308.4 33777 34051.6 
+33347 33777 34097 
+33347 33777 33997 
+33329.8 33777 33829.3 
+33347 33777 32897 
+33347 33777 32797 
+33339.9 33777 31771
+ 
+33347 33777 31697 
+33347 33777 31597 
+33329.9 33777 31574.4 
+33294.9 33777 31487.1 
+33141.8 33777 31432.5 
+32968.3 33777 31417.6 
+31867 33777 31397 
+31767 33777 31397 
+30909.5 33777 31412.4 
+31767 33777 31397 
+
+31867 33777 31397 
+32964.3 33777 31399 
+33187.6 33777 31405.2 
+33346.3 33777 31466.2 
+33387.6 33777 31596 
+33347 33777 31597 
+33347 33777 31697 
+33395.6 33777 31789.1 
+33347 33777 32797 
+33347 33777 32897 
+
+33395.9 33777 33934 
+33347 33777 33997 
+33347 33777 34097 
+33403.7 33777 34066.8 
+33395 33777 34176.7 
+33369.7 33777 34244.9 
+33293.3 33777 34307.1 
+33207.2 33777 34328 
+33147 33777 34347 
+33047 33777 34347 
+
+33076.9 33777 34340.6 
+32446.3 33777 34400.8 
+32293.4 33777 34333.7 
+32216.2 33777 34228.6 
+32182.2 33777 34110.5 
+32197 33777 34097 
+32197 33777 33997 
+32173.3 33777 33953.2 
+32095.6 33777 33838.7 
+31914.8 33777 33813.8
+ 
+31622.7 33777 33804.1 
+31200.3 33777 33811.4 
+30844.6 33777 33830.3 
+32055.7 33777 33807.6 
+32156.8 33777 33895.3 
+32194.5 33777 33973 
+32197 33777 33997 
+32197 33777 34097 
+32200.2 33777 34130 
+32249.7 33777 34279.6
+ 
+32410.9 33777 34379.9 
+32692.3 33777 34394.7 
+33047 33777 34347 
+33147 33777 34347 
+33183.1 33777 34324.9 
+33567 33777 34347 
+33667 33777 34347 
+33720.6 33777 34414.1 
+34257.6 33777 34433.2 
+34964.3 33777 34425.3 
+
+
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP" "Blitz Engage"
+"InvestigateDisturbance"
+
+// - Terrorist - 2 -////////////////////////////////////////
+"Deck1PatrolB"
+MTER_R1.ter
+M3T2_uzi.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+34472.1 33777 31563.9 127 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+34472.1 33777 31563.9
+34484.5 33777 30016.8 
+
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+
+Alert 2			// Alert Contingency Plan
+"ChangeSOP" "Blitz Engage"
+"InvestigateDisturbance"
+
+// - Terrorist - 4 -////////////////////////////////////////
+"Deck1GuardA"
+MTER_R2.ter
+M3T1_uzi.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+35435.8 33767 30826.4 124 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 0				// Ready Contingency Plan
+
+Alert 1			// Alert Contingency Plan
+"InvestigateDisturbance"
+
+// - Terrorist - 6 -////////////////////////////////////////
+"SwitchGuardA"
+MTER_V1.ter
+M3T2_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+31166.1 34567 34167 191 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 2				// Ready Contingency Plan
+"ChangeSOP" "Blitz Engage"
+"PatrolPath" "Once" 6
+31166.1 34567 34167
+31463.4 34567 34300.4
+31570.3 34567 35338.3
+31738.9 34567 35546.7
+31904.9 34567 35539.3
+31863.1 34567 35306.9
+
+Alert 1			// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// - Terrorist - 8 -////////////////////////////////////////
+"SwitchGuardC"
+MTER_R1.ter
+M3T1_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+32576.2 34567 33922.7 146		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 2
+"ChangeSOP" "Blitz Engage"
+"PatrolPath" "Once" 4
+32576.2 34567 33922.7 
+32358.1 34567 33946.8 
+32335.6 34567 34320.9 
+32511.1 34567 34820.7 
+
+Alert 1			// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// - Terrorist - 10 -////////////////////////////////////////
+"SwitchRunnerB"
+// runs for the switch
+MTER_R3.ter
+M3T1_9mm.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+31598.8 34567 30508.3 27		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 0
+
+Alert 6			// Alert Contingency Plan
+
+"ChangeSOP" "Blitz Advance"
+
+"PatrolPath" "Once" 21
+31594 34577 30578.1
+31681.6 34577 30752.4 
+31717 34577 30867 
+32167 34577 31097 
+32167 34577 31197 
+31867 34577 31397 
+31767 34577 31397 
+30969.8 34577 31396.4 
+30767 34577 31597 
+30767 34577 31697 
+30768.9 34577 32001.6 
+31982.1 34577 33743.6 
+32197 34577 33997 
+32197 34577 34097 
+32197.4 34577 34222.1 
+32423.8 34577 34440.4 
+32497 34577 34617 
+32497 34577 34717 
+32268.9 34577 35002.9 
+32120.9 34577 35009.4 
+32135.1 34567.0 34709.0
+
+"UseEnvironmentObject"	"switch1"
+
+"PatrolPath" "Once" 1
+32120.9 34577 35009.4 
+
+"ChangeSOP" "Deliberate Engage"
+"InvestigateDisturbance"
+
+
+// - Terrorist - 12 -////////////////////////////////////////
+"Deck2GuardA"
+MTER_V1.ter
+M3T2_uzi.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+
+Bored
+
+31117.5 34567 29390.6 121		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 	4		// Ready Contingency Plan
+"ChangeSOP" "Blitz Advance"
+"PatrolPath" "Once" 4
+31117.5 34567 29390.6 
+30899.8 34567 29396 
+30895.4 34567 29540.8 
+31228.6 34567 29564.4
+
+"ChangeSOP" "Deliberate Engage"
+"InvestigateDisturbance"
+
+Alert 2
+"ChangeSOP" "Blitz Engage"
+"InvestigateDisturbance"
+
+// - Terrorist - 14 -////////////////////////////////////////
+"Deck2GuardC"
+MTER_R2.ter
+M3T2_uzi.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+
+Bored
+
+32401.5 34567 31248.5 2		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000	
+
+Ready 0
+
+Alert 	4		// Ready Contingency Plan
+"ChangeSOP" "Blitz Advance"
+"PatrolPath" "Once" 4
+32401.5 34567 31248.5 
+32202.3 34567 31212.3 
+32215.1 34567 31021 
+32417.3 34567 31032.4 
+
+"ChangeSOP" "Deliberate Engage"
+"InvestigateDisturbance"
+
+
+// - Terrorist - 17 -////////////////////////////////////////
+"HostagePatroller"
+MTER_R2.ter
+M3T1_uzi.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+30880.7 33777 32497 1 	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Track" 3
+30764.3 33777 31898.3
+30880.7 33777 32497
+32874.4 33777 32561.7
+
+Ready 0
+
+Alert 	2		// Alert Contingency Plan
+"ChangeSOP" "Blitz Engage"
+"InvestigateDisturbance"
+
+
+// - Terrorist - 19 -////////////////////////////////////////
+"Catwalk2"
+MTER_R2.ter
+M3T1_uzi.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+34893.2 33337 34927 1 	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Loop" 13
+31233.1 33337 30754.9
+31360.7 33337 30287
+34287 33337 30300.8
+34412.3 33337 30767.8
+34907 33337 30920.8
+34893.2 33337 34927
+34393.5 33337 35102.2
+34233.2 33337 35547
+31347 33337 35533.3
+31249.6 33337 35064.5
+30727 33337 34913.3
+30740.7 33337 30907
+30990.1 33337 30831.4
+
+Ready 0			// Ready Contingency Plan
+
+Alert 	2		// Alert Contingency Plan
+"ChangeSOP" "Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostages
+
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+2
+
+30453.2 30777 30328
+30808.8 30777 30200.1
+
+34789.7 30777 35617.6
+35185.2 30777 35451.1
+
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// Extraction Zone Defined
+0			// Extraction Zone Required for Game End
+31528.9 35277 31419.1		// Extraction zone corners
+32477.2 35277 30644.6		// Extraction zone corners
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
