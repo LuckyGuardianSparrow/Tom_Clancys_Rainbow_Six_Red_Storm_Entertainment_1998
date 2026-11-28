@@ -1,0 +1,1093 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM16.txt		// Victory Conditions file name
+
+10			// Number of landmarks
+
+// South insertion zone
+0
+17228.9 30767 32790.2
+0
+
+// West insertion zone
+1
+30748.1 30767 46500
+0
+
+// East insertion zone
+2
+30748.1 30767 19088.6
+0
+
+// East security checkpoint
+3
+36719.5 30167 28266.3
+0
+
+// South security checkpoint
+4
+32678.6 30167 32787.4
+0
+
+// West security checkpoint
+5
+36689.8 30167 37281.9
+0
+
+// Central core
+6
+38649.1 31067 32768.1
+0
+
+// Second level entrance
+7
+42507.8 32267 32625.4
+0
+
+// Main security
+8
+41992 31067 32686.6
+0
+
+// Lab entrance
+9
+45962.9 31067 32658.1
+1
+
+
+// Specific Action Objects
+1				// Number of action objects
+
+"Switch"			// Type of objective
+"finalswitch"			// Actor name
+"finalswitch.mso"		// Actor Filename
+47692.8 31077 33234.3    	// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+29				// Number of Terrorists
+
+// Room 81 Ambush 1
+"81Ambush1"
+MTER_V2.ter
+M16GTS1_MP5.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+42398.4 31067 33181.1 140	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 81 Ambush 2
+"81Ambush2"
+MTER_V2.ter
+M16GTS1_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+42055.2 31067 33207 126		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 81 Ambush 3
+"81Ambush3"
+MTER_V2.ter
+M16GTS1_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+41433.8 31067 33196.6 125	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 81 Ambush 4
+"81Ambush4"
+MTER_V2.ter
+M16GTS2_M16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+42445.4 31507 32429.7 195	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 81 Ambush 5
+"81Ambush5"
+MTER_V2.ter
+M16GTS2_M16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+41552.4 31507 32238.1 1		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 100 Patrol 1
+"100Patrol1"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+45973.1 31667 31874.7 249	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	44567.7 31667 31857.4
+	47350.7 31667 31848.5
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 100 Patrol 2
+"100Patrol2"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+45975 31667 32600 255		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	45983.2 31667 32016.4
+	45970 31667 33285.1
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 100 Patrol 3
+"100Patrol3"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+45981.2 31667 33484.4 126	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	44545.8 31667 33476.8
+	47385.5 31667 33484.4
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 70 Outer Catwalk Patrol
+"70OuterCatwalkPatrol"
+MTER_V2.ter
+M16GTS2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+34093.8 31367 33089.1 65	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 6
+	39743.8 31367 35957.3
+	35996.7 31367 35943.2
+	34071.5 31367 34022.9
+	34110.5 31367 31465.4
+	36041.3 31367 29567.7
+	39196.8 31367 29545.8
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 70 Inner Catwalk Patrol
+"70InnerCatwalkPatrol"
+MTER_V2.ter
+M16GTS2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+36804.8 31367 32806.1 63	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 4
+	35241 31367 30754.5 
+	36758.9 31367 32297.6
+	36793.3 31367 33195.3
+	35193 31367 34798.9
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 91 Patrol
+"91Patrol"
+MTER_V2.ter
+M16GTS1_MP5.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+42949.8 32267 32643.7 254	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	41645.3 32267 32616.5 
+	43972 32267 32652
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Upper Entrance Guard
+"UpperEntranceGuard"
+MTER_V2.ter
+M16GTS1_MP5.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+39804.8 32277 32751.8 254	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	39181.1 32277 32755.4
+	40474.6 32277 32724.9
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Lower Entrance Guard
+"LowerEntranceGuard"
+MTER_V2.ter
+M16GTS1_MP5.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+43348 31077 32689.8 254		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	42878.8 31077 32653
+	43854.6 31077 32675.7
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Outer Hall Guard
+"OuterHallGuard"
+MTER_R3.ter
+M16GTS2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+33509.4 30177 32767.4 254	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 15
+	38059.5 30177 36430.3
+	36137 30177 36462
+	36037 30177 36462
+	35749.1 30177 36459.1
+	33568.1 30177 34238.5
+	33522 30177 33957
+	33522 30177 33857
+	33509.4 30177 32767.4
+	33522 30177 31727
+	33522 30177 31627
+	33520.7 30177 31367
+	35633.3 30177 29192.6
+	36037 30177 29122
+	36137 30177 29122
+	38081.7 30177 29118.4
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 5 Ambush 1
+"5Ambush1"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	33093.1 30167 33338.4 128
+	32777.3 30167 33337.6 127
+	32526.7 30167 33337 127
+Bored
+32777.3 30167 33337.6 127	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 5 Ambush 2
+"5Ambush2"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	32536.1 30167 32258.6 253
+	32379.4 30167 32250.6 253
+	32206.5 30167 32241.7 253
+Bored
+32379.4 30167 32250.6 253	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 5 Ambush 3
+"5Ambush3"
+MTER_V2.ter
+M16GTS2_M16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	32330.2 30607 32279.7 9
+	33107.1 30607 32753.4 191
+	32567.6 30607 33269.8 128
+Bored
+33107.1 30607 32753.4 191	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 45 Ambush 1
+"45Ambush1"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	37224.9 30167 37822.4 190
+	37230.1 30167 37610.9 190
+	37234.8 30167 37418.3 190
+Bored
+37230.1 30167 37610.9 190	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 45 Ambush 2
+"45Ambush2"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	36106.4 30167 37500.5 62
+	36113.8 30167 37207.2 62
+	36121.4 30167 36902.5 62
+Bored
+36113.8 30167 37207.2 62	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 45 Ambush 3
+"45Ambush3"
+MTER_V2.ter
+M16GTS2_M16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	37137.2 30607 37738.7 186
+	36719.3 30607 36852.6 255
+	36233.3 30607 37426.9 64
+Bored
+36719.3 30607 36852.6 255	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 25 Ambush 1
+"25Ambush1"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	37243.2 30167 27765.6 190
+	37233.8 30167 28008.3 190
+	37227.8 30167 28162 190
+Bored
+37233.8 30167 28008.3 190	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 25 Ambush 2
+"25Ambush2"
+MTER_V2.ter
+M16GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	36176.1 30167 28668.3 64
+	36172.1 30167 28376.5 64
+	36168.5 30167 28108.9 64
+Bored
+36172.1 30167 28376.5 64	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 25 Ambush 3
+"25Ambush3"
+MTER_V2.ter
+M16GTS2_M16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+	37156.4 30607 27815.1 198
+	36709.1 30607 28684.6 127
+	36291.3 30607 28144.8 62
+Bored
+36709.1 30607 28684.6 127	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+2				// Number of plan steps
+"GuardSpot" 300.0
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Room 1 Guard
+"1Guard"
+MTER_R2.ter
+M16T2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+5				// Count of random start locations
+	24495.7 30767 33965.9 166
+	22746.3 30767 35809.6 138
+	20366.3 30767 35847.5 121
+	18413.6 30767 33323 115
+	20066.3 30767 29845.8 27
+Bored
+21348.4 30667 32989.9 57	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+// Room 21 Guard
+"21Guard"
+MTER_R2.ter
+M16T2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+8				// Count of random start locations
+	27629.1 30767 24632.1 79
+	29524.8 30767 26371.7 116
+	31945.3 30767 26357.7 139
+	33772.1 30767 24617.4 168
+	33790.3 30767 22073.6 207
+	32075.6 30767 20351.3 238
+	29500.3 30767 20322 37
+	27714.4 30767 22110.9 54
+Bored
+30612.2 30667 23379.6 70	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+// Room 41 Guard
+"41Guard"
+MTER_R2.ter
+M16T2_CAR15.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+8				// Count of random start locations
+	27706.5 30767 43531.4 83
+	29496.5 30767 45264.4 104
+	31932.3 30767 45311.7 145
+	33795.6 30767 43482.2 173
+	33821.8 30767 40977.9 208
+	32000.7 30767 39174.8 252
+	29469.4 30767 39230.9 22
+	27739.2 30767 40937.9 45
+Bored
+30632.6 30667 42393.1 54	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"InvestigateDisturbance"
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+// Top hallway patrol
+"TopHallwayPatrol"
+MTER_R2.ter
+M16T2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+27208.8 30777 32840.5 54	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	26065.5 30777 32839
+	28463.9 30777 32870.3
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Middle hallway patorl
+"MiddleHallwayPatrol"
+MTER_R2.ter
+M16T2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+36571.5 30777 42750.7 54	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	36580.9 30777 44121.5
+	36551.6 30777 41304.3
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+// Bottom hallway patorl
+"BottomHallwayPatrol"
+MTER_R2.ter
+M16T2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+36563.8 30777 22813.2 54	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	36586.1 30777 21316.1
+	36561.3 30777 24200.4
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+15				// Number of Hostages
+
+// Bystander1
+"Bystander1"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+36279.4 30167 31443.1 235
+36632.1 30167 32116.6 21
+36204.3 30167 32693.5 220
+36522.8 30167 33389.1 17
+21563.9 30667 31858.7 13
+21489.3 30667 32723.6 243
+20742.2 30667 32832 193
+21165.5 30667 33898.9 15
+22209.5 30770.4 34222.7 58
+23097.3 30837.8 34200.9 66
+23897.3 30824.9 33763.2 90
+23897.3 30824.9 33763.2 90	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander2
+"Bystander2"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+23201.8 30706.5 30898.9 233
+22551.7 30667 30808.4 182
+21942.6 30667 30663.1 182
+21282.8 30667 31068.8 214
+19646.9 31047.4 33130.1 169
+19027.5 31049.7 33014.2 186
+21577.7 30867 36946.6 32
+22613.4 30867 37950 32
+23535.8 30767 38511.2 35
+24167.8 30867 39534.8 29
+24482.9 30867 39785.6 27
+24482.9 30867 39785.6 27	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander3
+"Bystander3"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+21091 30712 35084.1 209
+20338.3 30743.4 34693.2 165
+19799.9 30836.7 34184.2 146
+20049.2 30989.2 33375.8 118
+26950.6 30767 41889.6 103
+26431.9 30767 41345.3 159
+25660.8 30767 40560.1 159
+25016.9 30767 39956.9 162
+28684.6 30847.8 43812.3 97
+28484.6 30865.7 43379.4 153
+28411.3 31023.3 42765.4 127
+28411.3 31023.3 42765.4 127	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander4
+"Bystander4"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+24929.2 30867 40283.2 30
+25523.2 30867 40871.5 31
+26036.2 30867 41361.4 32
+26699.1 30867 42017.9 31
+31276.3 30717.8 44459.7 73
+31679.4 30794 43883.4 126
+32297.1 30797.3 43419.2 89
+32828.2 30797.2 42974.9 92
+32706.4 30689.8 42168 133
+32603.2 30712.7 41337.5 133
+32502.4 30691.1 40526.8 133
+32502.4 30691.1 40526.8 133	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander5
+"Bystander5"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+28730 31077 42342.8 73
+29410.6 31002.1 42747.3 39
+30351.7 30667 43723.9 30
+30581.5 30707.2 44580.1 10
+30926.7 30667 41955.9 241
+30400.8 30667 42802.9 230
+21726.6 30767 28913.5 96
+22133.1 30767 28498.5 96
+22588.6 30767 28033.3 96
+23021.5 30767 27591.5 96
+23513.5 30767 27089.1 96
+23513.5 30767 27089.1 96	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander6
+"Bystander6"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+31840.9 30667 40197.1 178
+31180.7 30667 39811.4 170
+30746.9 30667 40417.2 228
+31062.4 30667 41143.2 17
+25299 30767 25304.9 96
+25740.5 30767 24854.2 96
+26250.9 30767 24352.4 96
+26761.9 30767 23830.7 96
+26817.8 30867 23415.6 224
+26468.3 30867 23772.5 224
+25975.8 30867 24275.5 224
+25975.8 30867 24275.5 224	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander7
+"Bystander7"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+23921.8 30767 26672.3 96
+24422.8 30767 26160.7 96
+24885.4 30767 25714.3 96
+24905.7 30767 25693.5 96
+23581.5 30867 26699.9 224
+23167.4 30867 27086.5 221
+22752.4 30867 27488.9 224
+22195.8 30867 28056.7 224
+21528.6 30867 28738.1 224
+28802.9 30853.2 24827.2 80
+28681.8 30899.9 24276.9 138
+28681.8 30899.9 24276.9 138	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander8
+"Bystander8"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+25482.6 30867 24779.3 224
+25029.4 30867 25242.2 224
+24577.9 30867 25703.3 224
+23973.1 30867 26299.9 224
+31122.4 30710.9 25753.1 61
+31924.3 30767 25539 84
+32374 30840.4 24827.9 111
+31731.8 30782.4 24371.2 167
+30898.3 30667 23697.8 157
+31016.8 30667 22960.4 118
+31193.7 30667 22217.2 118
+31193.7 30667 22217.2 118	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander9
+"Bystander9"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+28500.8 30974.9 23556.7 138
+29038.2 30978.7 23507.9 64
+29673.2 30908.6 23999 34
+30291.6 30721.6 25713.3 16
+32696 30690.4 23047.3 8
+33028.3 30720.3 23359.4 35
+34761.1 30767 22751.1 61
+35410 30767 22783.9 61
+36084.1 30767 22808.9 61
+35953.9 30767 22557.2 190
+35356.7 30767 22532.3 190
+35356.7 30767 22532.3 190	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander10
+"Bystander10"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+30836.9 30667 21381.1 144
+31567 30667 21441.3 56
+32436.5 30699.7 21484.8 52
+32534.4 30710.9 22255.6 5
+30022.9 30575.5 32897.3 191
+29402.3 30730.7 32882.2 191
+29293.6 30857.9 32595 62
+29855.9 30717.3 32594.1 64
+30356.1 30592.2 32593.3 64
+30777 30487 32599.9 63
+31157.3 30391.9 32606 63
+31157.3 30391.9 32606 63	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander11
+"Bystander11"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+34425.8 30767 22550 190
+31666.4 30167 32865.1 193
+31153.9 30292.8 32884 193
+30484.4 30460.1 32908.6 193
+24983.4 30767 32931.3 61
+25183.9 30767 32946.8 60
+25460.1 30767 32968.1 60
+34131.3 30767 43009.4 64
+34521.4 30767 43008.7 64
+34938.9 30767 43007.9 64
+35393.6 30767 43007 64
+35393.6 30767 43007 64	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander12
+"Bystander12"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+31573.5 30287.9 32612.5 63
+25422.3 30767 32629.7 190
+25236.3 30767 32635.8 190
+24940 30767 32628.5 190
+35123.1 30767 42717.6 190
+34621 30767 42701.1 190
+34240.5 30767 42708.5 192
+36634.9 30767 40885.2 128
+36633.6 30663.2 40311.8 128
+36632.3 30520.2 39739.7 128
+36631.2 30394.4 39236.7 128
+36631.2 30394.4 39236.7 128	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander13
+"Bystander13"
+MHOST_2.hst
+M16B1.kit
+0				// Location Known	1==TRUE, 0==FALSE
+
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+35763.8 30767 43006.3 64
+36098.6 30767 43005.7 64
+36049.6 30767 42748.1 190
+35618.4 30767 42733.9 190
+36891.8 30693.4 40032.4 0
+36900.8 30809.2 40495.6 0
+36908.7 30767 40905.4 0
+36092.8 30167 35180.7 69
+36729.1 30167 35095.9 69
+37770 30167 34957.1 69
+38432.2 30167 34868.7 69
+38432.2 30167 34868.7 69	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander14
+"Bystander14"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+11				// Count of random start locations
+36630.1 30260.7 38701.7 128
+36629 30167 38215.4 128
+36900.6 30487.1 39207.5 0
+36903.2 30583.7 39593.8 0
+39012.3 30167 32202.2 136
+38952.3 30167 31594.9 160
+38468 30167 31112.2 160
+38426.6 30167 30400.9 133
+37988.1 30167 31013.8 230
+37126.8 30167 30776.6 181
+36599.6 30167 30913 213
+36599.6 30167 30913 213	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+// Bystander15
+"Bystander15"
+MHOST_2.hst
+M16B2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+10				// Count of random start locations
+38743.7 30167 34292.8 107
+39144.7 30167 33450.5 107
+39101.7 30167 33027.5 136
+39129.5 30167 32582 136
+36168.5 30167 34070.5 241
+35738.3 30167 34938.3 234
+35198.1 30167 34234.9 159
+34580.2 30167 33302.6 147
+34814.3 30167 32337.8 111
+34571.3 30167 31524.7 136
+34571.3 30167 31524.7 136	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+3
+17379.4 30767 32489.5	// Center dome insertion area
+17105.3 30767 33046 	// Center dome insertion area
+31028.4 30767 46383 	// Left dome insertion area
+30435.5 30767 46608.2 	// Left dome insertion area
+31050.9 30767 19187 	// Right dome insertion area
+30465.5 30767 18985.1 	// Right dome insertion area
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+0
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
