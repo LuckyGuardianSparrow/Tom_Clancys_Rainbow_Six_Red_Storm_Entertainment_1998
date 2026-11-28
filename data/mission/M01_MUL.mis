@@ -1,0 +1,167 @@
+ //---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"M01.map"		// Map file name
+"M01"			// Map directory
+"Embassy"	// Name of mission
+"[None]"	// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"M01.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware near clipping plane
+6000.0f			// Hardware far clipping plane
+10.0f			// Software near clipping plane
+6000.0f			// Software far clipping plane
+1				// Fog is on
+55 65 85		// RGB for fog
+600.0f			// Fog start
+6000.0f			// Fog end
+55 55 50		// Ambient lighting color value
+55 65 85		// Background color (should match fog, if on)
+
+// Clouds information
+1			// Clouds are on?
+"01_clouds.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	0
+End
+FogRooms			// List of rooms in which fog should be drawn
+	0
+End
+BackgroundColors	// List of rooms with alternate background colors
+	0	255 255 0
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0				// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0			// Difficulty Settings Exist
+
+ //---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+23							// Number of spawn points
+
+// Spawn points
+32406.2 32167	35074.6
+31278.1 32167	34062.2
+32499.7 32167	30458.5
+30719.5 32167	35664.5
+36010.6 32167	34062.4 
+35778	32167	31264.4 
+34739.5 32267	32814.6 
+34166.2 32267	32176.2 
+34041.2 32267	31492.8 
+32624.1 32267	31345.4 
+32086.5 32267.2 34242.6 
+34009	32267	34222.5 
+33181.1 32927	34210.8
+34068.8 32927	33344 
+34273.4 32927	31148.6
+32619.2 32927	31287.8
+32421.6 33367	32913.5
+33223.5 33367	31453.4
+34187.9 33367	32532.9
+34044.3 33367	34371.6
+33037.6 33367	34121.1
+34004.3 33367	31260.1
+32452.3 33367	31142.3
+
+// Team information
+
+// Side One: Base
+32352.8 32277 31597.4
+32962.2 32277 31191.4
+
+// Side Two: Base
+33450.2 33377 33678
+32999   33377 34357.1
