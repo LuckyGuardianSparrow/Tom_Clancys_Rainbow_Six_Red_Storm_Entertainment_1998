@@ -1,0 +1,7 @@
+//--------------------------------------
+// Localized text for MPQuickMenuWidget
+//--------------------------------------
+"Disconnect"
+"Abort Mission"
+"Return to Game"
+""
