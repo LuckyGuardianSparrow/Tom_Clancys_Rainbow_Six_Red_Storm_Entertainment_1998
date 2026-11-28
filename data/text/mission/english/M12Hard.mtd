@@ -1,0 +1,41 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+11	// Number of landmarks
+
+0	"Computer"			"John Brightling's computer."
+1	"Security Console"	"Security console in the guard station.  Cameras can be disabled from here."
+2	"Extraction Zone"		"Return here to end mission."
+3	"Elevator Shaft"		"Elevator shaft leads down to target zones."
+4	"Sky Lobby"			"Central hub for office complex."
+5	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+6	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+7	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+8	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+9	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+10	"Security Camera"		"Security camera.  Avoid this area until the cameras have been disabled."
+	
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+6	// Number of terrorists
+"Guard1"	"Security Guard"	"Patrolling downstairs."
+"Guard2"	"Security Guard"	"Patrolling upstairs."
+"Guard3"	"Security Guard"	"Patrolling upstairs."
+"Guard4"	"Security Guard"	"No info"
+"Guard5"	"Security Guard"	"No info"
+"Guard6"	"Security Guard"	"No info"
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of hostages
+
+
