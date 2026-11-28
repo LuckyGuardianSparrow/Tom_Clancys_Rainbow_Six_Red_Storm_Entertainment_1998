@@ -1,0 +1,43 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+6	// Number of landmark
+
+1	"Hawker"	"Parked Hawker.  May be used by terrorists to escape.""
+2	"Insertion"	"Insertion Zone.  Begin your plan here."
+3	"Hanger"	"Hawker Hanger."
+4	"Hanger"	"Cessna Hanger."
+5	"Control Tower"		"Terrorist base of operations."
+6	"Control Room"	"Provides an excellent view of the entire airstrip."
+
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+16	// Number of terrorists
+
+"Scientist2"		"Scientist"		"Carrying Virus Samples."
+"ScientistGuard1"	"Guard"			"Scientist Bodyguard."
+"HouseGuardA"		"Guard"			"Control Room Guard."
+"HangerPatrolB"		"Guard"			"Hanger Patrol."
+"OutsidePatrolA"	"Guard"			"Runway Patrol"
+"OutsidePatrolB"	"Guard"			"Rear House Patrol."
+"OutsideGuardA"		"Guard"			"Outside Guard."
+"HangerGuardA"		"Guard"			"Hanger Guard."
+"HangerGuardB"		"Guard"			"Hanger Guard."
+"HangerGuardC"		"Guard"			"Hanger Guard."
+"HangerGuardD"		"Guard"			"Hanger Guard."
+
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of hostages
+
+
