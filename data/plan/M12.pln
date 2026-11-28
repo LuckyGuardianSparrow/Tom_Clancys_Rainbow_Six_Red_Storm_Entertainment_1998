@@ -1,0 +1,57 @@
+M12.map
+M12
+m12.mis
+2
+"TeamMember0" "Maldini, Antonio" 10 maldinif.bmp Maldini.act ai 0 0 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"TeamMember2" "DuBarry, Alain" 5 dubarryf.bmp DuBarry.act avatar 1 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"lock.eq"        1
+"hbsensor.eq"        1
+
+"m12.mis"
+
+2
+
+0
+1
+leader 33467.5 33307 32657.8
+195
+"Deliberate Advance" 
+1
+MoveTo 33467.5 33307 32657.8 0
+
+1
+1
+leader 33980.1 33307 32658.9
+194
+"Deliberate Advance" 
+1
+MoveTo 33980.1 33307 32658.9 0
