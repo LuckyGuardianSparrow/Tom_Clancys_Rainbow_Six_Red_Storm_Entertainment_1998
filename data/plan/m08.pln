@@ -1,0 +1,160 @@
+m8.map
+M08
+m08.mis
+8
+"TeamMember0" "Chavez, Ding" 4 chavezf.bmp Chavez.act ai 0 0 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember1" "Arnavisca, Santiago" 0 arnavisf.bmp Arnavisc.act ai 0 1 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember2" "Bogart, Daniel" 2 bogartf.bmp Bogart.act ai 0 2 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember3" "Burke, Andrew" 3 burkef.bmp Burke.act ai 0 3 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember4" "Walther, Jorg" 17 waltherf.bmp Walther.act ai 1 0 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember5" "Raymond, Renee" 15 raymondf.bmp Raymond.act ai 1 1 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember6" "Noronha, Alejandro" 13 noronhaf.bmp Noronha.act ai 1 2 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember7" "Hanley, Timothy" 8 hanleyf.bmp Hanley.act ai 1 3 0 
+"TEAM MEMBER"
+"Bio Suit-CAR-15"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_car15.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_bio"
+3
+"hrt_bio_a"
+"hrt_bio_b"
+"hrt_bio_c"
+3
+"bio_suit.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m08.mis"
+
+2
+
+0
+4
+leader member member member 40243.9 32777 40087.4
+157
+"Deliberate Engage" 
+1
+MoveTo 40243.9 32777 40087.4 0
+
+1
+4
+leader member member member 39307.4 32777 39992.9
+154
+"Deliberate Engage" 
+1
+MoveTo 39307.4 32777 39992.9 0
+
