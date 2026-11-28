@@ -1,0 +1,44 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+8			// Number of landmarks
+0	"Insertion Zone"		"Start your plans here."
+1	"Extraction Zone"		"Return all hostages to this area."
+2	"Lobby"			"This area appears well guarded. Be careful of shots from the balcony that circles the room."
+3	"Balcony"			"This balcony overlooks the lobby and is a perfect ambush position."
+4	"Gates"			"These gates guard the approaches to the back rooms. These are barred walls, so you can be seen while opening the gates. The gates themselves were unlocked when the building was taken."
+5	"Press Room"		"The floor here is metal grate so you can be seen from below."
+6	"Press Room"		"The ceiling here is metal grate so you can be seen from above."
+7	"Loading Dock"		"A lightly guarded back way into the press room."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+13	// Number of terrorists
+"HostageGuard"		"Terrorist"	"Guarding the hostages."
+"InsideVaultGuard"	"Terrorist"	"Guarding the vault entrance."
+"OutsideVaultGuard"	"Terrorist"	"Guarding the vault entrance."
+"MachineryPatrol"		"Terrorist"	"Patrolling the lower area of the press room."
+"BalconyPatrol"		"Terrorist"	"Patrolling the lobby balcony."
+"FrontGuardA"		"Terrorist"	"Guarding the entrance."
+"FrontGuardB"		"Terrorist"	"Guarding the entrance."
+"SecondFloorGuardA"	"Terrorist"	"Guarding the upper area of the press room."
+"SecondFloorGuardB"	"Terrorist"	"Guarding the upper area of the press room."
+"SecondFloorGuardC"	"Terrorist"	"Guarding the upper area of the press room."
+"LobbyGuard"		"Terrorist"	"Guarding the lobby."
+"LoadingDockGuard"	"Terrorist"	"Guarding the loading dock area."
+"GateGuard"			"Terrorist"	"Guarding the gates leading to the press room."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+3	// Number of hostages
+"Hostage1"	"Hostage"	"Male VIP."
+"Hostage2"	"Hostage"	"Male VIP."
+"Hostage3"	"Hostage"	"Female VIP."
