@@ -1,0 +1,25 @@
+mansion.map
+M02
+m02.mis
+1
+"TeamMember0" "Mafra, Delean" 5 deleanf.bmp Delean.act ai -1 -1 0 
+"TEAM MEMBER"
+"Camo Light-M-16A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_m16.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"m02.mis"
+
+0
+
