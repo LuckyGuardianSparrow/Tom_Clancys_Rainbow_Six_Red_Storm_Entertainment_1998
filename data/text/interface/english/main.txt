@@ -1,0 +1,14 @@
+//---------------------------------
+// Shell Text for Main Menu Widget
+//---------------------------------
+"SINGLE PLAYER"
+"MULTIPLAYER"
+"TRAINING"
+"OPTIONS"
+"CREDITS"
+"QUIT"
+"MAIN MENU"
+"ARE YOU SURE?"
+"ARE YOU REALLY GOING TO RUN LIKE A COWARD?"
+"YES"
+"NO"
