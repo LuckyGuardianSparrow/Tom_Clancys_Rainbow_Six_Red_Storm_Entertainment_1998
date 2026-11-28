@@ -1,0 +1,48 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+6	// Number of landmarks
+
+0	"Bomb #1"		"Ammonium nitrate/fuel oil explosive with radio trigger."
+1	"Bomb #2"		"Ammonium nitrate/fuel oil explosive with radio trigger." 
+2	"Detonator"		"Detonates all bombs. Prevent terrorists from reaching this."
+3	"Main Deck"		"The main deck provides access to most of the rig."
+4	"Extraction Zone"	"Return here when your mission is complete."
+5	"Stairs"		"These stairs lead to the extraction zone."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+19	// Number of terrorists
+"Deck1PatrolA"		"Terrorist"	"Patrolling Deck 1."
+"Deck1PatrolB"		"Terrorist"	"Guarding bomb."
+"Deck2PatrolA"		"Terrorist"	"Guarding bomb."
+"Deck1GuardA"		"Terrorist"	"Guarding bomb."
+"Deck1GuardB"		"Terrorist"	"Guarding bomb."
+"SwitchGuardA"		"Terrorist"	"Guarding Detonator."
+"SwitchGuardB"		"Leader"	"May detonate bomb if threatened. Dangerous."
+"SwitchGuardC"		"Terrorist"	"Guarding Detonator."
+"SwitchRunnerA"		"Leader"	"May detonate bomb if threatened. Dangerous."
+"SwitchRunnerB"		"Leader"	"May detonate bomb if threatened. Dangerous."
+"Deck2PatrolB"		"Terrorist"	"Patrolling Deck 2."
+"Deck2GuardA"		"Terrorist"	"Guarding bomb."
+"Deck2GuardB"		"Terrorist"	"Guarding deck."
+"Deck2GuardC"		"Terrorist"	"Guarding bomb."
+"HostageGuardA"		"Terrorist"	"Patrolling Halls."
+"HostageGuardB"		"Terrorist"	"Patrolling Halls."
+"HostagePatroller"	"Terrorist"	"Patrolling Halls."
+"Catwalk1"		"Terrorist"	"Patrolling catwalks."
+"Catwalk2"		"Terrorist"	"Patrolling catwalks."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+2	// Number of hostages
+"M3H1"	"Oil Worker"		"Guarded closely. Use extreme caution."
+"M3H2"	"Oil Worker"		"Guarded closely. Use extreme caution."
