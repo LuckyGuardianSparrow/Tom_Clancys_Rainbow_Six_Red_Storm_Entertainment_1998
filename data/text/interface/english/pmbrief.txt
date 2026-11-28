@@ -1,0 +1,13 @@
+//--------------------------------------------------
+// Shell Text for Planning Mode Briefing Phase Widget
+//--------------------------------------------------
+"BRIEFING"
+"MISSION ORDERS"
+"CONTROL"
+"COMMANDER"
+"ADVISOR"
+"MAIN MENU"
+"SAVE PLAN"
+"LOAD PLAN"
+"Receive the mission briefing. Click on each of the advisors on the left to receive the full mission briefing."
+"OBJECTIVES:"
