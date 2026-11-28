@@ -1,0 +1,259 @@
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"killhouse_2story.map"	// Map file name
+"M00"			// Map directory
+"TRAINING: Two Story"	// Name of mission
+"m00_ot_two_story.pln"	// Default plan file name
+test0.brf			// Briefing file name
+test0.dbf			// Debriefing file name
+"default.bmp"			// Mission picture file name
+
+// Renderer options
+5.0f				// Hardware Near clipping plane
+10000.0f			// Hardware Far clipping plane
+5.0f				// Software Near clipping plane
+10000.0f			// Software Far clipping plane
+0					// Fog is on
+0 0 0				// RGB for fog
+500.0f				// Fog start
+10000.0f			// Fog end
+30 30 30			// Ambient lighting color value
+20 20 100			// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"00_clouds.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	17
+End
+FogRooms			// List of rooms in which fog should be drawn
+	17
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+1			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+0			// Number of filtered kits
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0			// Difficulty Setting Exist
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCond0KH_2.txt		// Victory Conditions file name
+
+
+0			// Number of landmarks
+
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+6				// Number of Terrorists
+
+// Front Guard
+"FrontGuard1"
+MTER_R2.ter
+M0KST1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32781.8 32777 32405.8 45	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 0				// Alert Contingency Plan
+
+// Patroller 1
+"Patrol1"
+MTER_E2.ter
+M0KST1_AK47.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32168.3 32777 32695.2 47	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Loop" 3
+	32168.3 32777 32695.2
+	33279.3 32777 32651
+	33327.2 32777 32984.6
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 0				// Alert Contingency Plan
+
+// Patroller 2
+"Patrol2"
+MTER_E2.ter
+M0KST1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32208.4 33117 32704.2 31	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 2				// Ready Contingency Plan
+	"PatrolPath" "Once" 2
+		32558.7 33117 32593.7 
+		32343.2 33117 32512.7 
+	"GuardSpot" 10000000
+Alert 2				// Alert Contingency Plan
+	"PatrolPath" "Once" 2
+		32558.7 33117 32593.7 
+		32343.2 33117 32512.7 
+	"GuardSpot" 10000000
+
+// Hostage Guard T1
+"HostageGuard1"
+MTER_R2.ter
+M0KST1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+	32741.4 33117 32316.9 210
+	32727.2 33117 32521.5 160
+Bored
+32062.5 33117 32503.9 87	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"EliminateThreat" "Hostage1Actor"
+
+// Stair Guard T3
+"StairGuardT3"
+MTER_V2.ter
+M0KST1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+33259.1 33117 32610.5 173	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 0				// Alert Contingency Plan
+
+// Room Guard T4
+"RoomGuardT3"
+MTER_V2.ter
+M0KST1_AK47.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32393.3 33117 33071.5 101	// Default Start / icon location
+"Deliberate Engage"	// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+//-------------------------------------------------------------
+//-- Basement Terrorists --------------------------------------
+//-------------------------------------------------------------
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+1				// Number of Hostages
+
+// Hostage1
+"Hostage1"
+MHOST_1.hst
+M1_H2.kit
+0				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+1				// Count of random start locations
+32554.9 33117 32262.5 12
+32099.7 33117 32262.5 40	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1
+31891.3 32777 31871.9
+32239.4 32777 31668.8
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// No Extraction Zone
+0
+33329.5 32777 31875.5
+33555.3 32777 31670.4
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
