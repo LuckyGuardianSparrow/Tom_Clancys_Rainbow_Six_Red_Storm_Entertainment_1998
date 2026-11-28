@@ -1,0 +1,8 @@
+//------------------------
+// Rainbow Six Saved Game
+//------------------------
+"NULL"			// Type of Saved Game
+"camp0000.cmp"		// Campaign Game Saved Under
+0			// Mission Number
+0	  		// Time Into Mission
+"???"  			// Descriptive Text
