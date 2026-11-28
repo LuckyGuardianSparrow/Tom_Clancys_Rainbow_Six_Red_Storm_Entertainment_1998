@@ -1,0 +1,363 @@
+M01.map
+M01
+m01.mis
+8
+"TeamMember0" "RESERVE1" 45 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember1" "RESERVE2" 46 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember2" "RESERVE3" 47 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember3" "RESERVE4" 48 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember4" "RESERVE5" 49 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember5" "RESERVE6" 50 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember6" "RESERVE7" 51 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember7" "RESERVE8" 52 Reservef.bmp RsrvRecn.rsv ai -1 -1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"m01.mis"
+
+4
+
+0
+0
+29457.4 32187 35377.9
+112
+"Blitz Engage" 
+42
+MoveTo 29457.4 32187 35377.9 0
+MoveTo 29987 32207 34053.3 1
+MoveTo 30192.9 32207 33239.9 0
+MoveTo 31740.7 32207 30857 1
+MoveTo 32086.2 32207 30810.2 0
+MoveTo 33309.5 32307 30821.8 0
+WaitFor 0
+MoveTo 33297 32307 30887 1
+MoveTo 33297 32307 30987 1
+MoveTo 33306.1 32307 31430.7 0
+MoveTo 33197 32307 31417 1
+MoveTo 33097 32307 31417 1
+MoveTo 32542.5 32307 31453 0
+MoveTo 32437 32307 31897 1
+MoveTo 32437 32307 31997 1
+MoveTo 32361.7 32307 32358 0
+MoveTo 32616.9 32307 32775.1 0
+MoveTo 33037 32307 32752 1
+MoveTo 33137 32307 32752 1
+MoveTo 33319.9 32307 32696.6 0
+MoveTo 33377 32307 32077 1
+MoveTo 33477 32307 32077 1
+MoveTo 33433.5 32307 32025.6 0
+MoveTo 33687 32307 31977 1
+MoveTo 33687 32307 31877 1
+MoveTo 33716.2 32307 31788 0
+MoveTo 33817 32307 31757 1
+MoveTo 33917 32307 31757 1
+MoveTo 34320.8 32307 31624.6 0
+MoveTo 33917 32307 31757 1
+MoveTo 33817 32307 31757 1
+MoveTo 33287.6 32307 31707 0
+MoveTo 33297 32307 30987 1
+MoveTo 33297 32307 30887 1
+MoveTo 33282.1 32307 30846.5 0
+MoveTo 31727 32207 30870.8 1
+MoveTo 30743.2 32207 31518.3 0
+MoveTo 29953.2 32207 33977 1
+MoveTo 29973.2 32207 34067 1
+MoveTo 29697.9 32187.1 34309.9 0
+MoveTo 29464.3 32187 35981.1 0
+MoveTo 30395.7 32187 36194.8 0
+
+1
+0
+29516.4 32187 34481.8
+58
+"Blitz Engage" 
+35
+MoveTo 29516.4 32187 34481.8 0
+MoveTo 32873.8 32207 34931 0
+MoveTo 34864.4 32207 34910 0
+MoveTo 34707 32207 33823.6 1
+MoveTo 34765.1 32307 32857.5 0
+MoveTo 34612.3 32307 32757.5 0
+WaitFor 0
+MoveTo 34517 32307 32747 1
+MoveTo 34417 32307 32747 1
+MoveTo 34154.8 32307 32815.3 0
+ChangeSOP "Deliberate Engage" 
+MoveTo 34226.9 32307 32140.5 0
+MoveTo 33917 32307 32077 1
+MoveTo 33817 32307 32077 1
+MoveTo 33660.9 32307 32095.4 0
+MoveTo 33477 32307 32077 1
+MoveTo 33377 32307 32077 1
+MoveTo 33257.6 32307 32213.2 0
+MoveTo 33281 32307 32772 0
+MoveTo 33137 32307 32752 1
+MoveTo 33037 32307 32752 1
+MoveTo 32754.1 32307 32784.9 0
+MoveTo 32437 32307 31997 1
+MoveTo 32437 32307 31897 1
+MoveTo 32631.6 32307 31522.4 0
+MoveTo 33097 32307 31417 1
+MoveTo 33197 32307 31417 1
+MoveTo 33315.3 32307 31421.7 0
+MoveTo 33297 32307 30987 1
+MoveTo 33297 32307 30887 1
+MoveTo 33292.9 32307 30838.6 0
+MoveTo 31727 32207 30870.8 1
+MoveTo 29801.5 32196.5 31215.7 0
+MoveTo 29122.5 32187 34617.5 0
+MoveTo 30061.1 32207 36337 0
+
+2
+0
+29483.2 32187 34707.7
+84
+"Blitz Engage" 
+75
+MoveTo 29483.2 32187 34707.7 0
+MoveTo 29999.2 32207 34431.6 0
+MoveTo 33860.2 32207 34935.3 0
+MoveTo 34578.9 32207 34970.7 0
+MoveTo 34599.5 32207 34630.5 0
+MoveTo 34301 32207 34647 1
+MoveTo 34201 32967 34647 1
+MoveTo 34201 32967 34647 0
+MoveTo 33770.1 32967 34659.6 0
+WaitFor 0
+MoveTo 33747 32967 34617 1
+MoveTo 33747 32967 34517 1
+MoveTo 33759.4 32967 33747.6 0
+MoveTo 33747 32967 33647 1
+MoveTo 33747 32967 33547 1
+MoveTo 33818.1 32967 33003.1 0
+MoveTo 34087 32967 32627 1
+MoveTo 34087 32967 32527 1
+MoveTo 33897.6 32967 32223.7 0
+MoveTo 33747 32967 31957 1
+MoveTo 33747 32967 31857 1
+MoveTo 33679.9 32967 31831.3 0
+MoveTo 33537 32967 31757 1
+MoveTo 33537 32967 31657 1
+MoveTo 33128.9 32967 31266.7 0
+ChangeSOP "Deliberate Escort" 
+MoveTo 32867 32967 31327 1
+MoveTo 32767 32967 31327 1
+MoveTo 32433 32967 31336.6 0
+MoveTo 32137 32967 31657 1
+MoveTo 32137 32967 31757 1
+MoveTo 32141.7 32967 31838.8 0
+MoveTo 33714.2 32967 31826.3 0
+MoveTo 33747 32967 31857 1
+MoveTo 33747 32967 31957 1
+MoveTo 34005 32967 32425.2 0
+MoveTo 34087 32967 32527 1
+MoveTo 34087 32967 32627 1
+MoveTo 33790.1 32967 33396.8 0
+MoveTo 33747 32967 33547 1
+MoveTo 33747 32967 33647 1
+MoveTo 33697 32967 33697 1
+MoveTo 33597 32967 33697 1
+MoveTo 33588.4 32967 33700.7 0
+MoveTo 33547 32967 33647 1
+MoveTo 33547 32967 33547 1
+MoveTo 33397 32967 33417 1
+MoveTo 33397 32927 33317 1
+MoveTo 33397 32687 32967 1
+MoveTo 33397 32647 32867 1
+MoveTo 33397 32647 32867 0
+MoveTo 33299.5 32647 32339.4 0
+MoveTo 33217 32647 32277 1
+MoveTo 33117 32607 32277 1
+MoveTo 33026.8 32547 32152 1
+MoveTo 32927.3 32487 32162 1
+MoveTo 32709.9 32347 32271.3 1
+MoveTo 32624.1 32307 32322.7 1
+MoveTo 32624.1 32307 32322.7 0
+ChangeSOP "Blitz Escort" 
+MoveTo 32437 32307 31997 1
+MoveTo 32437 32307 31897 1
+MoveTo 32653.8 32307 31526.7 0
+MoveTo 33097 32307 31417 1
+MoveTo 33197 32307 31417 1
+MoveTo 33297.5 32307 31392.8 0
+MoveTo 33297 32307 30987 1
+MoveTo 33297 32307 30887 1
+MoveTo 33209.7 32287 30893.5 0
+MoveTo 31727 32207 30870.8 1
+MoveTo 29979 32207 31292.6 0
+MoveTo 29797 32196.1 31420.8 1
+MoveTo 29337.8 32187 32813.4 0
+MoveTo 29441.4 32187 35533.3 0
+MoveTo 30543.6 32187 36011.4 0
+
+3
+0
+29483.7 32187 35032.1
+99
+"Blitz Engage" 
+39
+MoveTo 29483.7 32187 35032.1 0
+MoveTo 29830.7 32207 34617 1
+MoveTo 29810.7 32197.3 34527 1
+MoveTo 30181.4 32207 34390.6 0
+MoveTo 32219.2 32207 34808.9 0
+MoveTo 33284.8 32307 34638.6 0
+WaitFor 0
+MoveTo 33307 32307 34617 1
+MoveTo 33307 32307 34517 1
+MoveTo 33197 32307 34077 1
+MoveTo 33097 32307 34077 1
+MoveTo 32498.8 32392.4 34023.2 0
+ChangeSOP "Deliberate Engage" 
+MoveTo 32437 32307 33607 1
+MoveTo 32437 32307 33507 1
+MoveTo 32405.4 32307 32819.8 0
+MoveTo 32437 32307 31997 1
+MoveTo 32437 32307 31897 1
+MoveTo 32419.8 32307 31637.9 0
+MoveTo 33097 32307 31417 1
+MoveTo 33197 32307 31417 1
+MoveTo 33253.4 32307 31463 0
+MoveTo 33390.7 32307 31687 1
+MoveTo 33578.7 32307 31748.2 0
+MoveTo 33817 32307 31757 1
+MoveTo 33917 32307 31757 1
+MoveTo 34129.4 32307 31524.6 0
+MoveTo 33917 32307 31757 1
+MoveTo 33817 32307 31757 1
+MoveTo 33369.2 32307 31720.1 0
+MoveTo 33297 32307 30987 1
+MoveTo 33297 32307 30887 1
+MoveTo 33267.9 32307 30825.7 0
+MoveTo 31727 32207 30870.8 1
+MoveTo 30697.4 32207 31106 0
+MoveTo 30228.4 32207 33933.7 0
+MoveTo 29754.3 32192.2 34388.9 0
+MoveTo 29602.3 32187 35795 0
+MoveTo 30399 32187 35769.6 0
+
