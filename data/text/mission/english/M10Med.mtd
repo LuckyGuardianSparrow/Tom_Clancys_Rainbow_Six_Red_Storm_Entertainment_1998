@@ -1,0 +1,50 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+8	// Number of landmarks
+
+0	"Extraction Zone"	"Return all hostages to this area."
+1	"Ladder"		"The only route into the engine room."
+2	"Engine Room"	"The noise from the ship's powerful diesel engines may make it heard to hear threats."
+3	"Forward Hold"	"The leader of the terrorists is barracaded here with the detonator for the bombs.  Avoid."
+4	"Bridge"		"An excellent observation point.  Approach with caution."
+5	"Insertion Zone"	"Start your plans here"
+6	"Insertion Zone"	"Start your plans here"
+7	"Choke Point"	"This companionway to the lower decks is easy to defend."
+	
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+19	// Number of terrorists
+"Guard1L3"		"Terrorist"		"No info."
+"Guard2L3"		"Terrorist"		"No info."
+"Guard1L2"		"Terrorist"		"No info."
+"Guard2L2"		"Terrorist"		"No info."
+"Guard6L2"		"Terrorist"		"No info."
+"Guard3L2"		"Terrorist"		"No info."
+"Guard6L4"		"Terrorist"		"No info."
+"Guard7L4"		"Terrorist"		"No info."
+"Guard8L4"		"Terrorist"		"No info."
+"Guard9L4"		"Terrorist"		"No info."
+"Guard10L4"		"Terrorist"		"No info."
+"Guard3L4"		"Terrorist"		"No info."
+"Guard4L4"		"Terrorist"		"No info."
+"Guard5L4"		"Terrorist"		"No info."
+"Guard11L4"		"Terrorist"		"No info."
+"Guard12L4"		"Terrorist"		"No info."
+"Guard1L4"		"Terrorist"		"No info."
+"Guard2L4"		"Terrorist"		"No info."
+"Guard1L5"		"Terrorist"		"No info."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+1	// Number of hostages
+"Winston"	"Catherine Winston"		"Primary objective.  Rescue at all costs."
