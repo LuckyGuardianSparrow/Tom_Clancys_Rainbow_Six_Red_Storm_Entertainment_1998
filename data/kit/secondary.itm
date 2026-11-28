@@ -1,0 +1,15 @@
+// -------------------------------
+//     Secondary Weapons File
+// -------------------------------
+
+"secondary.txt"				// filename of localized header text
+6					// number of weapons
+//------------------------------------------------------------------------------------------------------
+// Description Filename	Picture Filename	Weapon Filename		# of Magazines
+//------------------------------------------------------------------------------------------------------
+"sw_9mm.txt"		"beretta9mm.bmp"	"sw_9mm.wpn"			3
+"sw_9mmsd.txt"		"beretta9mm_silenced.bmp"	"sw_9mmsd.wpn"			3
+"sw_40.txt"		"40.bmp"		"sw_40.wpn"			3
+"sw_40sd.txt"		"40_silenced.bmp"	"sw_40sd.wpn"			3
+"sw_45.txt"		"USP45.bmp"		"sw_45.wpn"			3
+"sw_45sd.txt"		"USP45_silenced.bmp"	"sw_45sd.wpn"			3
