@@ -1,0 +1,33 @@
+mansion.map
+M02
+m02.mis
+1
+"TeamMember0" "Mafra, Delean" 5 deleanf.bmp Delean.act avatar 0 0 0 
+"TEAM MEMBER"
+"Camo Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"m02.mis"
+
+1
+
+0
+1
+leader 41646.3 32117 35452.7
+173
+"Deliberate Engage" 
+1
+MoveTo 41646.3 32117 35452.7 0
+
