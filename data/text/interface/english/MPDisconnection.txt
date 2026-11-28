@@ -1,0 +1,6 @@
+""
+"OK"
+"The connection to the game server was lost"
+"You have been ejected by the Server Operator"
+"The server requires a more recent version of the map"
+"The server requires a map not installed on this system"
