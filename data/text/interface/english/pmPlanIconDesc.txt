@@ -1,0 +1,64 @@
+// Legend Icon descriptions. Title first, then description.
+
+"Stairway Up"
+"Click here to send your team up one level."
+
+"Stairway Down"
+"Click here to send your team down one level."
+
+"Ladder Up"
+"Click here to send your team up one level."
+
+"Ladder Down"
+"Click here to send your team down one level."
+
+"Locked Door"
+"Locks can be picked by any team member.  To open a locked door quickly, use a breaching charge or shotgun."
+
+"Unlocked Door"
+"Unlocked doors take only a few moments to open."
+
+"Window"
+"Windows may provide excellent sniping opportunities."
+
+"Waypoint"
+"Teams change their rules of engagement at waypoints."
+
+"Action Waypoint"
+"A waypoint where a special action is to be performed."
+
+"Go Code & Action"
+"A waypoint where a special action is triggered by a go code."
+
+"Go Code Waypoint"
+"A waypoint where the team holds position waiting for a go code."
+
+"Possible Hostage"
+"A hostage may be nearby."
+
+"Known Hostage"
+"A hostage will be found at this location."
+
+"Hostage Objective"
+"A hostage who is necessary to complete your mission will be found at this location."
+
+"Possible Terrorist"
+"A terrorist may be nearby."
+
+"Known Terrorist"
+"A terrorist will be found at this location."
+
+"Terrorist Objective"
+"A terrorist who is necessary to complete your mission will be found at this location."
+
+"Landmark"
+"Information about an important feature in the space."
+
+"Objective"
+"An object which is necessary to complete your mission will be found at this location."
+
+"Insertion Zone"
+"Your teams may start anywhere in this rectangle."
+
+"Extraction Zone"
+"Withdraw to this position after you've completed your objectives."
