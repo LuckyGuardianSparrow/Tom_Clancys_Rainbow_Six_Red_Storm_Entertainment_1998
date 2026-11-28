@@ -1,0 +1,89 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m14.map"		// Map file name
+"M14"			// Map directory
+"M14 Operation Black Star"		// Name of mission
+M14.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+12000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+12000.0f		// Software Far clipping plane
+1				// Fog is on
+10 10 14		// RGB for fog
+8000.0f			// Fog start
+10000.0f		// Fog end
+25 25 31		// Ambient lighting color value
+10 10 14		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"14_clouds.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+0.5f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	1
+End
+FogRooms			// List of rooms in which fog should be drawn
+	1
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+0
+1
+2
+6
+7
+8
+9
+10
+11
+12
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+1			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+1 	// Difficulty Settings Exists
+M14Easy.mdf
+M14Med.mdf
+M14Hard.mdf
+
+
