@@ -1,0 +1,5 @@
+A flashbang is a grenade that, upon detonation,
+gives off a bright flash, a loud noise, and lots of
+smoke. It is intended to startle or stun the occupants
+of a room, making it easier for an entry team to
+secure the room.
