@@ -1,0 +1,12 @@
+//-------------------------------------------------------
+// Dictates folder names for supported language versions
+//-------------------------------------------------------
+
+5				// Number of supported language versions
+"English"			// English
+"French"			// French
+"German"			// German
+"Spanish"			// Spanish
+"Portuguese"			// Portuguese
+"Portuguese"			// Portuguese
+
