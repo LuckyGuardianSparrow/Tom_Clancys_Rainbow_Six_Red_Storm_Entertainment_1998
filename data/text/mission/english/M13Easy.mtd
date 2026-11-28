@@ -1,0 +1,40 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+4	// Number of landmarks
+
+0	"Road block"		"Hendrickson's motorcade will be stopped here."
+1	"Construction site"	"Danger point. Global security agents may use this site for an ambush."
+2	"Overpass"			"Danger point. Global security agents may use this site for an ambush."
+3	"Construction site"	"Danger point. Global security agents may use this site for an ambush."
+	
+
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+11	// Number of terrorists
+"Driver11"			"Terrorist"		"No info."
+"Passenger11"		"Terrorist"		"No info."
+"Driver21"			"Terrorist"		"No info."
+"Passenger21"		"Terrorist"		"No info."
+"RGuard1"			"Terrorist"		"No info."
+"RGuard2"			"Terrorist"		"No info."
+"RGuard4"			"Terrorist"		"No info."
+"OverpassGuard1"	"Terrorist"		"No info."
+"OverpassGuard3"	"Terrorist"		"No info."
+"ExtractionGuard3"	"Terrorist"		"No info."
+"ExtractionGuard4"	"Terrorist"		"No info."
+
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+1	// Number of hostages
+"Hostage"	"Hostage"		"Hostage"
