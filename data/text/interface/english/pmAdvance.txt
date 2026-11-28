@@ -1,0 +1,5 @@
+// File contains text for diaplaying in dialog box when user tries
+// to advance in pm screens when they are not completely set up.
+"You cannot continue until you add at least one team member to the roster. Click the 'Add' button to add the selected team member to the roster."
+"You cannot continue until each active fire team has a plan with at least one point. Select a team and click on the map in the insertion zone to begin their plan."
+"You cannot continue until every person on the roster is assigned to a fire team. Click on a colored arrow to add the selected team member to a fire team."
