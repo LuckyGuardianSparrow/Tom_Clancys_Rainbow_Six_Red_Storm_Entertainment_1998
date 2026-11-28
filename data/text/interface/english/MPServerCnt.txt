@@ -1,0 +1,5 @@
+// Text for Server Control widget.
+"LOCK SERVER"
+"USE PASSWORD"
+"EJECT PLAYER"
+"BACK"
