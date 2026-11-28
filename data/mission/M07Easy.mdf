@@ -1,0 +1,437 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM7Easy.txt	// Victory Conditions file name
+
+11			// Number of landmarks
+
+// Biohazard Room
+0			// Unique number id
+35866.5 32817 34591.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Research Area
+1			// Unique number id
+35869.3 32877 32481.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Loading Dock
+2			// Unique number id
+34208.4 32877 30970.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// HMV
+3			// Unique number id
+35272.5 32777 28951.2	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Trailer One
+4			// Unique number id
+32180.5 32867 34192.6	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Trailer Two
+5			// Unique number id
+30925.8 32867 31547.2	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Front Entrance
+6			// Unique number id
+33197.3 32787 32556.9	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Insertion Zone
+7			// Unique number id
+29660.5 32777 36208.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Secured Zone
+8			// Unique number id
+32509.4 32777 31577.1	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Secured Zone
+9			// Unique number id
+36053.2 32777 29970.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Front Gate
+10			// Unique number id
+33400.2 32777 28415.2	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+12				// Number of Terrorists
+
+
+// Patroling first building interior
+// Walks outside and guards spot when hears something.
+"Building1Patrol1"
+MTER_V3.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+32966.5 32857 33733.8 191	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track"	2
+	32966.5 32857 33733.8
+	32420.6 32857 33732.0
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 2
+	32150.4 32857 33842.9
+	32151.1 32767 33367.3
+"GuardSpot"	1000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Guarding second building interior
+// Random guardspots in bathroom, On hearing moves into common area.
+"Building2Guard3"
+MTER_V3.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+31011.8 32857 32078.4 175
+30282.7 32857 31517.6 221
+29511.6 32857 31684.5 47
+
+Bored
+29511.6 32857 31684.5 47	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 2				// Ready Contingency Plan
+"PatrolPath" "Once" 5
+	30303.1 32867 31725.9
+	30327 32867 31737
+	30427 32867 31737
+	30744.8 32867 31717.8
+	30770.5 32867 31039.6
+"GuardSpot" 10000000
+Alert 0				// Alert Contingency Plan
+
+
+
+
+
+// Guarding main building side entrance
+// On hearing move out to hmv
+"BuildingMainGuard3"
+MTER_V3.ter
+M7GTS1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+33976.5 32877 31687.8 0		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track"	2
+	33975.8 32867 31502.6
+	34042.2 32867 31080.0
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath" "Once" 4
+	34190.4 32867 30830.1
+	34133.5 32867 30550.0
+	33747.3 32767 29969.5
+	33669.2 32767 29994.8
+"GuardSpot"	10000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Guarding main building side entrance
+"BuildingMainGuard4"
+MTER_V2.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+34750.6 32867 31360.2 162	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 2				// Ready Contingency Plan
+"PatrolPath" "Once" 5
+	34247.0 32877 30797.0
+	34247.0 32877 30697.0
+	34203.4 32877 30564.7
+	34823.9 32777 30511.8
+	34316.5 32777 30014.9
+"GuardSpot"	1000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Main entrance to hot zone
+// Random Room Locations
+"BuildingMainGuard5"
+MTER_V3.ter
+M7GTS1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+34432.5 32877 32791.2 0		// Room 16
+34131 32867 32892.8 132		// Room 17
+
+Bored
+34131 32867 32892.8 132		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+
+// Hot zone guard
+"BuildingMainGuard7"
+MTER_V3.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+34868.3 32867 33482.7 130	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Hallway guard
+"BuildingMainGuard8"
+MTER_V2.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+34966.2 32877 31492.9 25	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Hide and escape
+"runner"
+MTER_R3.ter
+M7GTS1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Ready
+34462.6 32877 33373.2 95	// Default Start / icon location
+"Blitz Advance"			// Starting SOP
+3				// Number of plan steps
+"GuardSpot"	45.0
+"PatrolPath"	"Once"	7
+	34827.9 32867 33143.2
+	34807.2 32867 32641.8
+	34646.0 32867 32410.7
+	34580.9 32867 31354.7
+	34302.4 32867 30562.3
+	34673.2 32767 28887.2
+	34981.6 32767 28781.0
+"GuardSpot"	1000000.0
+Ready 0				// Ready Contingency Plan	
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Guy that shoot out glass.
+"BuildingMainGuard11"
+MTER_V2.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+36166.3 32877 32122.4 191	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Room 37 Guard
+"BuildingMainGuard13"
+MTER_R3.ter
+M7GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+35709.2 32867 32887.9 94
+35485.3 32867 33080.5 88
+
+Bored
+35794.2 32867 33004.1 99	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Biohazard Guard With Randomize guard spots
+"BuildingMainGuard14"
+MTER_V3.ter
+M7GTS3_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+35683.8 32807 34922.9 112
+35716.5 32867 35550.3 120
+
+Bored
+35936.2 32807 34057.6 116	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot" 10000000
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Biohazard Patrol Guard
+"BuildingMainPatrol16"
+MTER_V3.ter
+M7GTS3_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored
+35067.6 32867 35725 125		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track"	4
+	34950 32867 35952.5.0
+	35067.6 32867 35725.0
+	35050.2 32867 35441.4
+	35006.0 32867 34148.2
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+	
+
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+1			// Number of Vehicles
+
+plane		// Type of vehicle ( yes a plane )
+1		// Number of planes that share this path
+"hmv"		m10_hmv.vcl
+
+0		// Number of cars that spawn characters.
+
+1		// Number of actors to engulf
+"runner"  	// Names of actors to engulf
+
+0.0		// Time delay for car moving.
+
+35003.5 32767 28975.2 194
+"Deliberate Engage" 
+1
+"PatrolPath"	"Once"	7
+	35003.5 32767 28975.2
+	34006.1 32767 28934.8
+	33634.0 32767 28709.2
+	33467.4 32767 28433.8
+	33410.1 32767 27598.4
+	33410.6 32767 23247.6
+	33398.2 32767 21389.3
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1
+30083.1		32777		36528.2
+29325		32777		35822
+
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+0
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
