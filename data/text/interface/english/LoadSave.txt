@@ -1,0 +1,5 @@
+// Contains text for plan load save dialog.
+"LOAD"
+"SAVE"
+"DELETE"
+"BACK"
