@@ -1,0 +1,5 @@
+"Failure"
+"OK"
+"Connection to the server could not be established"
+"The Server could not be started. Check Server Settings for possible conflicts with other programs."
+"This feature is not yet implemented"
