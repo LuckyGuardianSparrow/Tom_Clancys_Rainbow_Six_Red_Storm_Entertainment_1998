@@ -1,0 +1,347 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM11Med.txt	// Victory Conditions file name
+
+//---------------------------------------------------------
+//-- Landmarks --------------------------------------------
+//---------------------------------------------------------
+
+10			// Number of landmarks
+
+// Anne Lang's Room
+0			// Unique number id
+32066.6 33277 30571.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// First Floor Phone
+1			// Unique number id
+31483.7 32822 32847.4	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Second Floor Phone
+2			// Unique number id
+32350.3 33357 32145.7	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security Console
+3			// Unique number id
+31875 32880 33488.5	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Insertion Zone
+4			// Unique number id
+38798 32377 33603.9	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Zone
+5			// Unique number id
+38740.4 32377 31865.1	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security System on Door
+6			// Unique number id
+31819.9 32777 32667.4	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security System on Door
+7			// Unique number id
+31710.2 32777 33408	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security System on Door
+8			// Unique number id
+30670 32777 33291.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Security System on Door
+9			// Unique number id
+30764.6 32777 31193.4	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+
+
+// Specific Action Objects
+3			// Number of action objects
+
+"Plant Bug"			// Type of objective
+"phone_bugged2"			// Actor name
+"phone_bugged.mso"		// Actor Filename
+32350.3 33357 32145.7 		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Plant Bug"			// Type of objective
+"phone_bugged"			// Actor name
+"phone_bugged.mso"		// Actor Filename
+31483.7 32822 32847.4 		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+"Deactivate Security"		// Type of objective
+"security_console"		// Actor name
+"security_console.mso"		// Actor Filename
+31875 32880 33488.5 		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+6				// Number of Terrorists
+
+// Outside security guard
+// On ready moves to the center of the driveway and guards spot for awhile.  He then moves
+// to guard the front door.
+"FrontGuard"
+MTER_V2.ter
+M11_SG1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+30856.6 32767 34355.7 251	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 11
+	30856.6 32767 34355.7
+	30661.5 32767 35029.5
+	29039.9 32767 35068.7
+	28781.7 32767 34449.7
+	28946.5 32767 33287
+	28981.6 32767 32426.7
+	29442.4 32767 31104.3
+	29896.7 32767 30663.0
+	30211.7 32767 30600.3
+	30396.6 32767 30121.5
+	31340.2 32767 29889.6
+
+Ready 5				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once" 	1
+	29032.9 32767 32695.9
+"GuardSpot"	4.0
+"PatrolPath"	"Once"	4
+	29788.0 32767 32647.9
+	29979.3 32767 32453.4
+	30008.4 32767 31375.8
+	30646.8 32767 31229.3
+"GuardSpot"	10000000.0
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+
+
+// Outside security guard 2
+// On ready moves to the garage opening and guards spot.
+"FrontGuard2"
+MTER_V2.ter
+M11_SG2.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+30957.7 32767 35254.9 251	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 5
+	30957.7 32767 35254.9
+	28974.1 32767 35238.6
+	28468.4 32767 34920.8
+	27960.5 32766.3 34814.8
+	26881.8 32649.9 35366.9
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once"	2
+	30803.1 32767 35199.3
+	31104.7 32767 34445.5
+"GuardSpot"	10000000.0
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+
+// Outside security guard
+// On Ready goes to the center of the backyard and guards spot for a short while. He
+// the moves over to the garage to see anyone coming in and out of the house.
+
+"BackGuard"
+MTER_V2.ter
+M11_SG1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32348.6 32767 34070.8 72	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 9
+	32348.6 32767 34070.8
+	32816.2 32767 33765.7
+	33106.4 32776 31758.4
+	32887.5 32767 31367.6
+	32887.5 32767 31367.6
+	32934.3 32767 31148.1
+	33032.8 32767 30274.1
+	32691.7 32767 30042.4
+	31514.1 32767 29667.9
+
+Ready 5				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once"	1
+	33999.2 32767 32134.8
+"GuardSpot"	4.0
+"PatrolPath"	"Once"	3
+	33146.7 32767 32717.8
+	32977.4 32767 33467.3
+	32301.0 32767 33451.5
+"GuardSpot"	10000000.0
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+
+// First Floor security guard
+"PatrolGuard1"
+MTER_V2.ter
+M11_SG2.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32373.7 32767 32200.6 193	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 16
+	32373.7 32767 32200.6
+	31262.8 32767 32216
+	31253.6 32767 32445
+	31270.2 32767 32184.7
+	31534.1 32767 32198.2
+	31545.1 32767 31116.2
+	31482.8 32767 30877.1
+	31672.1 32767 30698.5
+	32058.1 32767 30794.3
+	32359 32767 30802.1
+	32533.1 32767 31326.5
+	32483.2 32767 31524.3
+	31919.3 32767 31413.5
+	31549.7 32767 31393
+	31554.7 32767 31221.2
+	31211.4 32767 31078.4
+
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+// Second Floor security guard
+"PatrolGuard2"
+MTER_V2.ter
+M11_SG2.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+31526.9 33267 31671.5 253	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 9
+	31526.9 33267 31671.5
+	31498.0 33267 32218.7
+	31261.8 33267 32205.4
+	31261.8 33267 32205.4
+	30968.0 33267 32229.0
+	30959.1 33267 32941.5
+	30959.1 33267 32941.5
+	31009.6 33267 33569.0
+	31105.0 33267 33856.3
+
+Ready 1				// Ready Contingency Plan
+	"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+// Anne Lang // She is a listed as a terrorist to get her to run away.
+"Anne Lang"
+FTER_R1.ter
+M11_H1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32514.8 33267 30659.4 197	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"DoNothing"
+
+Ready 2				// Ready Contingency Plan
+"ChangeSOP"  "Blitz Advance"
+"PatrolPath" "Once" 2
+	31815.6 33267 30771.9
+	31756.6 33267 31277.2
+Alert 2				// Alert Contingency Plan
+"ChangeSOP" "Blitz Advance"
+"PatrolPath" "Once" 4
+	31808.4 33267 30686.4
+	31639.3 33267 30507.1
+	32220.3 33267 30718.4
+	32601.7 33267 30792.6
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1			// Number of insertion zones
+38890.1 32487 32737.6	// Corner of zone
+38727.7 32497 34463.4	// Corner of zone
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// No Extraction Zone
+1			// Extraction Zone Required for Game End
+38566.7 32377 32520.6	// Zone Corner
+38946.6 32397 31205.3	// Zone Corner
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
