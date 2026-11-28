@@ -1,0 +1,19 @@
+16			// Position of name text in localization file
+"usp45silenced_inv.bmp"	// Inventory widget bitmap file name
+12						// Rounds Per Magazine
+1						// Maximum Rate of Fire
+"C_ps45s.wav"			// Single shot sound file name
+"NONE"					// Three shot sound file name
+"NONE"					// Burst sound file name
+"NONE"					// Shot end sound file name
+"C_PSMAG1.wav"			// Magazine change sound file name
+"C_PSSHL.wav"			// shell clink sound file name
+pistol					// Animate using pistol animations
+"usp_silenced.sob"		// File name of the weapon model
+0 -49 7.5				// the position of the gun tip - for muzzle flash
+"0.45"					// type of ammo
+4.0						// General accuracy of weapon
+2.0						// Accuracy change for each round fired
+0.8						// Reticule time constant multiplier
+0.01						// Muzzle flash multiplier
+2.9						// Zoom multiplier
