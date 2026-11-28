@@ -1,0 +1,567 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM13Easy.txt	// Victory Conditions file name
+
+4			// Number of landmarks
+
+// Convoy Choke Point
+0			// Unique number id
+19278 32677 21458.8	// Location
+1			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Combat Area One
+1			// Unique number id
+25384.4 32667 26946.8	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Combat Area Two
+2			// Unique number id
+33674.4 33067 32265.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Extraction Combat Area Three
+3			// Unique number id
+44331.3 32667 34623.7	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+11				// Number of Terrorists
+
+
+//-------------------------------------------------
+//-- Terrorists in front hmv ----------------------
+
+"Driver11"
+MTER_V2.ter
+M13GTS1_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored				// Initial alertness state
+40368.9 32667 33231.8 175
+"Deliberate Engage"
+1
+"InvestigateDisturbance"	// Search out a team member to kill
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+"Passenger11"
+MTER_V2.ter
+M13GTS2_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Alert				// Initial alertness state
+40146.5 32667 33421 156
+"Deliberate Engage"
+1
+"InvestigateDisturbance"	// Search out a team member to kill
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+
+//-------------------------------------------------------------
+//-- Terrorists in the land rover -----------------------------
+
+"Driver21"
+MTER_V2.ter
+M13GTS2_UZI.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Alert				// Initial alertness state
+41070.4 32667 33937.2 15
+"Deliberate Engage"
+1
+"InvestigateDisturbance"	// Search out a team member to kill
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+"Passenger21"
+MTER_V2.ter
+M13GTS1_CAR15.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Alert				// Initial alertness state
+41008.6 32667 33872.3 184
+"Deliberate Engage"
+1
+"InvestigateDisturbance"	// Search out a team member to kill
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+
+
+//------------------------------
+//-- Reinforcement guards
+// When car stops driver takes cover by the light generator.
+"RGuard1"			// Driver of LandC2 vehicle
+MTER_E3.ter
+M13GTS2_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Ready				// Initial alertness state
+25203.1 32667 26537.8 198
+"Deliberate Engage"
+2
+"PatrolPath"	"Once"	2
+	25050.2 32667 26277.2
+	23912.1 32667 25721.5
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// When car stops he runs down the road up the sloping cliff to higher ground.
+"RGuard2"			// Right Front Passenger of LandC2 vehicle
+MTER_V3.ter
+M13GTS1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Ready				// Initial alertness state
+24801.6 32667 26913.6 189
+"Blitz Engage"
+2
+"PatrolPath"	"Once"	5
+	24450.3 32667 26934.7
+	23706.4 32667 26905.2
+	23361.6 32754.9 26498.6
+	21570.6 32880.5 26100.1
+	20601.3 32980.3 25947.3
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// When car stops he runs to the light generator.
+"RGuard4"			// Right Rear Passenger of LandC2 vehicle
+MTER_V3.ter
+M13GTS2_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Ready				// Initial alertness state
+24947.1 32667 27066.5 188
+"Blitz Engage"
+2
+"PatrolPath"	"Once"	3
+	24989.1 32667 27149.8
+	24566.9 32667 26484.7
+	24267.0 32667 25904.5
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+
+
+// Patrol back and forth on the overpass.
+"OverpassGuard1"		// Driver of HMV5 vehicle
+MTER_V3.ter
+M13GTS2_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored				// Initial alertness state
+33666 33067 31577.5 209
+"Deliberate Engage"
+2
+"PatrolPath"	"Track" 3
+	33612.5 33067 31560.4
+	33784.3 33067 32470.4
+	33586.2 33067 33249.4
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+
+
+"OverpassGuard3"		// Driver of HMV6 vehicle
+MTER_V3.ter
+M13GTS2_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored				// Initial alertness state
+33788.4 33067 32884.8 163
+"Deliberate Engage"
+2
+"PatrolPath"	"Once" 2
+	33788.4 33067 32884.8
+	33547.1 33067 32756.3
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 0				// Ready Contingency Plan
+
+
+
+
+
+"ExtractionGuard3"		// Driver of HMV4 vehicle
+MTER_V3.ter
+M13GTS2_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored				// Initial alertness state
+44731.5 32667 35231.7 187
+"Deliberate Engage"
+2
+"PatrolPath"	"Once" 2
+	44529.2 32667 35184.5
+	44488.3 32667 34548.5
+"GuardSpot"	10000000.0
+
+Ready 0				// Alert Contingency Plan
+Alert 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 5
+	44593.5 32667 35478
+	44864.4 32667 35708.9
+	45239.9 32667 35711.2
+	45098 32667 35977.6
+	44829.4 32667 35925.3
+"GuardSpot"	10000000.0
+
+
+
+
+"ExtractionGuard4"		// Passenger of HMV4 vehicle
+MTER_V3.ter
+M13GTS1_UZI.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored				// Initial alertness state
+45261.9 32667 35404.5 73
+"Deliberate Engage"
+1
+"PatrolPath"	"Track"	2
+	43548.0 32667 34884.0
+	41732.2 32667 34477.3
+
+Ready 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+Alert 2				// Ready Contingency Plan
+"PatrolPath"	"Once"	2
+	43082.9 32667 34577.1
+	43546.0 32667 33440.7
+"GuardSpot"	1000000.0
+
+
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+1				// Number of Hostages
+
+"Hostage"			
+MHOST_2.hst
+M13_h1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+0				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start location
+
+40883.9 32667 34115.5 52
+"Deliberate Engage"
+1
+"DoNothing"			// Guard spot for this many milliseconds
+
+
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+6			// Number of Vehicles
+
+//---------------------------------------------------------
+//--- Convoy ----------------------------------------------
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"HMV1"	hmv.vcl
+
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	2		// Number of terrorists to spawn.
+	"Driver11"	"Passenger11"	// Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+0.0		// Time delay for plane takeoff.
+
+40270.4 32667 33341.3 156
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	18
+	39818.3 32667 32882.6
+	38926.4 32667 32330.9
+	38099.9 32667 32116.5
+	30356.6 32561.7 31954.2
+	28271 32662.3 31141.7
+	27991.3 32667 30904.1
+	27727.2 32667 30582.3
+	27065.6 32667 29263.2
+	26015.3 32667 28073.9
+	24577.3 32667 27269.9 
+	21534.7 32667 26749.1
+	20382.1 32667 26282.7
+	19878.5 32667 25703.7
+	19545.2 32667 25104.1
+	19424.8 32667 24001.7
+	19368.1 32667 21912.3
+	19390.5 32667 20938.2
+	19280.8 32667 20760.6
+
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"LandC"	land_cruiser.vcl
+
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	3		// Number of terrorists to spawn.
+	"Driver21"	"Passenger21"	
+	"Hostage" 			 // Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+0.0		// Time delay for plane takeoff.
+
+40937.1 32667 33992.3 159
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	16
+	39818.3 32667 32882.6
+	38926.4 32667 32330.9
+	38099.9 32667 32116.5
+	30356.6 32561.7 31954.2
+	28271 32662.3 31141.7
+	27991.3 32667 30904.1
+	27727.2 32667 30582.3
+	27065.6 32667 29263.2
+	26015.3 32667 28073.9
+	24577.3 32667 27269.9 
+	21534.7 32667 26749.1
+	20382.1 32667 26282.7
+	19878.5 32667 25703.7
+	19545.2 32667 25104.1
+	19424.8 32667 24001.7
+	19319.2 32667 21481.2
+
+
+
+//-----------------------------
+//-- Reinforcements at extraction zone
+
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"HMV4"	hmv.vcl
+
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	2		// Number of terrorists to spawn.
+	"ExtractionGuard3"	"ExtractionGuard4"	// Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+210.0		// Time delay for car moving.
+
+56218.4 32667 45784.3 146
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	5
+	51464.6 32667 36627.7
+	49101.9 32667 34971.0
+	45374.4 32667 34943.6
+	45127.3 32667 35153.0
+	45013.0 32667 35297.1
+
+
+
+//-----------------------------
+//-- Reinforcements at overpass
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"HMV5"	hmv.vcl
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	1		// Number of terrorists to spawn.
+	"OverpassGuard1"	// Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+120.0		// Time delay for car moving.
+
+33678.4 33067 23174 253
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	2
+	33798.2 33067 31052.3
+	33865.4 33067 31181.4
+
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"HMV6"	hmv.vcl
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	1		// Number of terrorists to spawn.
+	"OverpassGuard3"	// Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+140.0		// Time delay for car moving.
+
+34042.9 33067 41303.5 123
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	2
+	34008.8 33067 35203.2
+	33885.7 33067 33721.2
+
+
+//-----------------------------
+//-- Reinforcements at first open area.
+
+car		// Type of vehicle
+1		// Number of car that share this path
+"LandC2"	land_cruiser.vcl
+
+1		// Number of car that spawn characters.
+0		// Vehicle slot number
+	3		// Number of terrorists to spawn.
+	"RGuard2"	"RGuard1"	// Terrorists to spawn.
+	"RGuard4"			// Terrorists to spawn.
+
+"NONE"		// Target vehicle name.
+
+60.0		// Time delay for car moving.
+
+33681.6 33067 24590.8 255
+"Deliberate Engage" 
+1
+"PatrolPath"
+	"Once"
+	14
+	33681.6 33067 24590.8
+	33681.2 33067 29812.5	
+	33511.8 33067 30143.6
+	32954.6 33016.5 30416.1
+	31635.8 32815.9 30818
+	30723.3 32692.1 31027.9
+	28832 32639.9 31266.7
+	28290 32662.2 31118
+	27918.8 32667 30812
+	27383.9 32667 29845.8
+	26969.8 32667 29154.3
+	26081.5 32667 28078.7
+	25848.3 32667 27571
+	25237.2 32667 26953.2
+
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1		       // Number of insertion zones
+
+17696.4 32077 21438.9	// Zone Corner
+18474.9 32087 20424.2   // Zone Corner
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// Extraction Zone Defined
+0			// Extraction Zone Required for Game End
+44884.6 32677 34010.6	// Zone Corner
+45641 32710.5 33333.6	// Zone Corner
+
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
