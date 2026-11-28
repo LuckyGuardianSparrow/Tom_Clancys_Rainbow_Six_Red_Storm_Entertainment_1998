@@ -1,0 +1,19 @@
+//----------------------------------------
+// Shell Text for Multiplayer Menu Widget
+//----------------------------------------
+"JOIN GAME"
+"CREATE GAME"
+"MANUAL JOIN"
+"SERVER INFO"
+"M PLAYER"
+"MAIN MENU"
+"OPTIONS"
+"MULTIPLAYER OPTIONS"
+"CANCEL"
+"JOIN"
+"MULTIPLAYER"
+"HOST"
+"PORT"
+"NAME:"
+"SERVERS"
+"THIS GAME REQUIRES A PASSWORD FOR ENTRY:"
