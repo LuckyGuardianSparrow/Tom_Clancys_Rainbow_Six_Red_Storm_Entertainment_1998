@@ -1,0 +1,82 @@
+//-- Failure Conditions --
+//-- Seen, shot at, or open a outside door with out deactivating the security system.
+//------------------------
+
+// Condition 0
+TERRORIST_CASUALTY_COUNT
+  THRESHOLD ANY
+  KILLED_BY_TEAM 1
+  RESULT FAILURE
+
+// Condition 1
+HUMAN_CLASS_CONDITION TEAM_MEMBERS
+	DESCRIPTION	VC_GEN_DONT_BE_SEEN
+	HAS_BEEN_SEEN 1
+	NUMBER ANY
+	RESULT	FAILURE
+
+// Condition 2
+OBJECT_CONDITION
+	OBJECT	doorknob02_028
+	GOAL_TYPE	NOT_GOAL
+	RESULT		FAILURE
+
+// Condition 3
+OBJECT_CONDITION
+	OBJECT	doorknob01_032
+	GOAL_TYPE	NOT_GOAL
+	RESULT		FAILURE
+
+// Condition 4
+OBJECT_CONDITION
+	OBJECT	doorknob01_003
+	GOAL_TYPE	NOT_GOAL
+	RESULT		FAILURE
+
+// Condition 5
+OBJECT_CONDITION
+	OBJECT	doorknob01_16
+	GOAL_TYPE	NOT_GOAL
+	RESULT		FAILURE
+
+
+
+//-- Success Conditions --
+//-- Disable Security System, bug phone, and get to extraction zone.
+//------------------------
+
+// Condition 6
+OBJECT_CONDITION
+	OBJECT	security_console
+	DESCRIPTION	VC_GEN_DISABLE_CONSOLE
+	GOAL_TYPE	PRIMARY_GOAL
+	RESULT		NO_RESULT
+
+// When the security system is turned off it disables the door failure conditions.
+DISABLES 6 2
+DISABLES 6 3
+DISABLES 6 4
+DISABLES 6 5
+
+
+// Condition 7
+OBJECT_CONDITION
+	OBJECT	phone_bugged
+	DESCRIPTION	VC_M11_BUG_FIRST_PHONE
+	GOAL_TYPE	PRIMARY_GOAL
+	RESULT		PARTIAL_SUCCESS
+
+// Condition 8
+OBJECT_CONDITION
+	OBJECT	phone_bugged2
+	DESCRIPTION	VC_M11_BUG_SECOND_PHONE
+	GOAL_TYPE	PRIMARY_GOAL
+	RESULT		PARTIAL_SUCCESS
+
+// Condition 9
+HUMAN_CLASS_CONDITION TEAM_MEMBERS
+	DESCRIPTION	VC_GEN_REACH_EXTRACTION_ZONE
+	GOAL_TYPE 	PRIMARY_GOAL
+ 	HAS_REACHED_EXTRACTION_ZONE 1
+	NUMBER		ALL
+  	RESULT 		PARTIAL_SUCCESS
