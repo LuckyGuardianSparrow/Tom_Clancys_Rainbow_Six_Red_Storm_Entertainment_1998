@@ -1,0 +1,4 @@
+"Main Menu"
+"Abort Mission"
+"Return to Game"
+""
