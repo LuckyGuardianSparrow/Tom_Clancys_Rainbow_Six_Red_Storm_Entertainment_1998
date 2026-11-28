@@ -1,0 +1,27 @@
+// File contains the list of team actions for the TeamIndicatorWidget.
+// First line must be a number equal to the number of actions which follow.
+// The actual action and the ordering of them must be coordinated with TeamIndicatorWidget.
+23
+""
+"Wait-A"
+"Wait-B"
+"Wait-C"
+"Wait-D"
+"Waiting"
+"No Orders"
+"Advancing"
+"Engaging"
+"Clearing"
+"Escorting"
+"KIA"
+"Panicked"
+"Beserk"
+"Opening"
+"Picking"
+"Breaching"
+"Special"
+"Flashbang"
+"Grenade"
+"*Stuck*"
+"Holding"
+"Stacking"
