@@ -1,0 +1,74 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m11.map"		// Map file name
+"M11"			// Map directory
+"M11 Operation Yellow Knife"		// Name of mission
+M11.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+15000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+15000.0f		// Software Far clipping plane
+1			// Fog is on
+10 10 10		// RGB for fog
+8000.0f			// Fog start
+10000.0f			// Fog end
+20 20 25		// Ambient lighting color value
+10 10 10		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"11_clouds.bmp"		// Cloud texture name
+1.0f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+51
+End
+FogRooms			// List of rooms in which fog should be draw
+51
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+0			// Number of filtered kits
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+2			// number of operatives to activate this mission
+"DuBarry, Alain"
+"Lofquist, Annika"
+0			// number of operatives that become unavailable this mission
+
+1 	// Difficulty Settings Exists
+M11Easy.mdf
+M11Med.mdf
+M11Hard.mdf
+
