@@ -1,0 +1,2 @@
+"Tom Clancy's Rainbow Six"
+"Please insert the Rainbow Six CD in drive " // then the CD drive will be displayed
