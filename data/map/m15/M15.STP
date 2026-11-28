@@ -1,0 +1,121 @@
+00_rough_cinderblock_1.bmp		CON
+00_rough_cinderblock_black.bmp		CON
+00_water_pit_2-1(3).bmp			WAT
+03_metal_grey_01.bmp			MET
+04_pipes_pvc_2.bmp			MET
+10_bulb_lite_red_01.bmp			CON
+10_bulb_lite_red_02.bmp			CON
+10_fluo_green_01.bmp			CON
+10_light_cage_01.bmp			MET
+10_light_cage_02.bmp			MET
+15_black_panel_1_64.bmp			WOD
+15_black_panel_2_64.bmp			WOD
+15_black_panel_3_64.bmp			WOD
+15_braces_ceiling_01.bmp		MET
+15_breaker_box.bmp			MET
+15_chainfence_01.bmp			MET
+15_cone_orange_01.bmp			DRY
+15_corr_ceiling_pnl_01.bmp		MET
+15_crate_old_01.bmp			WOD
+15_drink_machine_32.bmp			MET
+15_drink_machine_front_32.bmp		MET
+15_drink_machine_side_32.bmp		MET
+15_dryer_door_01.bmp			MET
+15_firebox_01.bmp			MET
+15_flat_stove_top.bmp			MET
+15_fluo_tile_01.bmp			CON
+15_fridge_door_01.bmp			MET
+15_fridge_door_02.bmp			MET
+15_greenglass_01bmp.bmp			CON
+15_hot_water_heater_01.bmp		MET
+15_hot_water_heater_02.bmp		MET
+15_jail_bars_1.bmp			MET
+15_laundry_bskt_01.bmp			DRY
+15_light_bulb_white.bmp			CON
+15_light_bulb_white_02.bmp		CON
+15_machine_base_01.bmp			MET
+15_mech_pannel_switchs_1.bmp		MET
+15_metal_grey_01.bmp			MET
+15_microwave_front_02.bmp		MET
+15_painted_crate_ends.bmp		MET
+15_painted_crate_sides.bmp		MET
+15_painted_crate_top.bmp		MET
+15_panel_ring_01.bmp			MET
+15_pegboard_01.bmp			DRY
+15_pipe_main_1.bmp			MET
+15_pipe_tile_crnr_01.bmp		MET
+15_pipe_tile_strt_01.bmp		MET
+15_pipe_tile_xing_01.bmp		MET
+15_pipes_thick_2.bmp			MET	
+15_pipes_thin_1.bmp			MET
+15_pipes_thin_2.bmp			MET
+15_pipes_thin_3.bmp			MET
+"15_piping (strait).bmp"		MET
+15_post_metal_bare_01.bmp		MET
+15_red_01.bmp				MET
+15_rough_cinderblock_1.bmp		CON
+15_rough_cinderblock_black.bmp		CON
+15_rust_panel.bmp			MET
+15_shelf_steel_01.bmp			MET
+15_stove_flat.bmp			MET
+15_switchbox_01.bmp			MET
+15_tv_front_base_01.bmp			MET
+15_wall_area.bmp			MET
+15_wall_area_1.bmp			MET
+15_wall_area_2.bmp			MET
+15_wall_area_3.bmp			MET
+15_wall_area_4.bmp			MET
+15_wall_cinderblock_blue_1.bmp		CON
+15_wall_cinderblock_blue_2.bmp		CON
+15_wall_cinderblock_green_1.bmp		CON
+15_wall_cinderblock_red_1.bmp		CON
+15_wall_cinderblock_white_1.bmp		CON
+15_wall_cinderblock_yellow_1.bmp	CON
+15_wall_hvac.bmp			MET
+15_wall_plaster_1.bmp			CON
+15_washer_controls_base_01.bmp		MET
+15_washer_side_01.bmp			MET
+15_washer_top_01.bmp			MET
+15_wet_floor_barricade_01.bmp		DRY
+15_wet_floor_barricade_02.bmp		DRY
+15_wheel_base_01.bmp			DRY
+15_wheel_front_01.bmp			DRY
+15_wires_base_01.bmp			MET
+15_wires_trans_01.bmp			NUL
+"airfeild doors.bmp"			MET
+"boxed ducts.bmp"			MET
+"cardboard box (taped) side.bmp"	WOD
+"cardboard box side.bmp"		WOD
+"cardboard box top.bmp"			WOD
+concrete.bmp				CON
+"corr ceiling panel.bmp"		MET
+dambloolight01.bmp			CON
+fireextinguisher.bmp			MET
+fireextinguisherdial.bmp		MET
+floor_grill_flat_1.bmp			MET
+fluo_tube.bmp				CON
+fluo_tube_hood.bmp			MET
+"hanger ext wall 2.bmp"			MET
+hvac_panel_01.bmp			MET
+hvac_panel_02.bmp			MET
+hvac_panel_03.bmp			MET
+"i-beam water streaks.bmp"		MET
+i-beam.bmp				MET
+kitch_cbinets1.bmp			WOD
+kitch_cbinets2.bmp			WOD
+"linoleum floor.bmp"			CON
+"office drop panel.bmp"			DRY
+paint_brick_64.bmp			CON
+railing.bmp				MET
+shady_cement_64.bmp			CON
+table_folding_brace_01.bmp		MET
+table_folding_legs_01.bmp		MET
+table_folding_side_01.bmp		MET
+table_folding_top_01.bmp		WOD
+tiles2_64.bmp				CON
+tiles64.bmp				CON
+trim_mtl_rivet_01.bmp			MET
+"underneath catwalk.bmp"		MET
+util_light.bmp				MET
+wood2.bmp				WOD
+END
