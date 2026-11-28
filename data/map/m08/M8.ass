@@ -1,0 +1,37 @@
+AMBIENT_LOOPS
+  l_ihum.wav
+    8 45
+    7 45
+    6 45
+    10 45
+    5 45
+    9 45
+    11 45
+  l_iair.wav
+    13 65
+    12 65
+  l_eairme.wav
+    1 70
+AMBIENT_SPOT_SOUNDS
+  1 2 4
+    a_jbug1.wav 40 60
+    a_jbug2.wav 40 60
+    a_crow.wav 35 45
+    a_hawk.wav 30 40
+    a_gustg1.wav 30 40
+    a_gustg2.wav 30 40
+AMBIENT_3D_SOUNDS
+  1  l_mlgac.wav  46602.2  32833.6  38270.9  50
+  0
+  300  3000
+  2  l_mhum.wav  48818.1  32967  31919.5  100
+  0
+  300  3000
+  3  l_mhum.wav  48816  32967  30517.3  100
+  0
+  300  3000
+  1  a_polcht.wav  47271.5  33410.6  37533.4  30
+  1
+  10  20
+  200  900
+end
