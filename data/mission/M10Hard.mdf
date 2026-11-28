@@ -1,0 +1,689 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM10Hard.txt	// Victory Conditions file name
+
+8			// Number of landmarks
+
+
+0	// extraction
+32778.6 33707 31173.2
+0
+
+1	//ladder leads to hull
+32792.3 33217 33193.8
+0
+
+2	//engine room
+32741.1 32377 32741.8
+0
+
+3	//bomb guy
+32767.5 33257 26354.1
+0
+
+4 	// bridge
+32549.6 34157 27908.9
+0
+
+5 // insertion A
+32102.6 33707 33217.1
+0
+
+6 // insertionB
+33307.8 33707 33235.2
+0
+
+7 //choke point
+32848.2 33257 28487.9
+0
+
+// Specific Action Objects
+1			// Number of action objects
+
+"Switch"			// Type of objective
+"Bomb"				// Actor name
+"M10_bomb.mso"			// Actor Filename
+33546.2 33257 26402.3		// Location
+0				// Rotation about Y axis.
+0				// Number of dependants.
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+22				// Number of Terrorists
+
+// Top Level Patrol Guard
+"Guard1L3"
+FTER_V3.ter
+M10T3_45.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33057.4 34147 27986.8 32	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 2
+	32473.7 34147 27948.6
+	32147.8 34147 27970.9
+"PatrolPath"	"Track"	8
+	32066.8 34147 29238.2
+	32062 34147 29491.3
+	32124.2 34147 29813.1
+	32978.9 34147 29839.5
+	33433.8 34147 29828.5
+	33471.3 34147 29405.7
+	33486.5 34147 29069.9
+	33512.6 34147 27754.1
+Alert 1				// Alert Contingency Plan
+	"InvestigateDisturbance"
+
+
+
+
+
+// Top Level Stair Guard
+"Guard2L3"
+MTER_V3.ter
+M10T1_45.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32767.2 34147 27745.9 125	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 5
+	32589.8 34147 28285.3
+	32622.1 34147 28700.9
+	33000.2 34147 28674.3
+	33063.6 34147 28257.3
+	33050.7 34147 28337.7
+"GuardSpot"	10000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Top Level Radio Guard
+"Guard3L3"
+MTER_V2.ter
+M10T2_45.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32552.2 34147 29042.2 127	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 3
+	32758.4 34147 29342.3
+	32791.8 34147 29583.6
+	32990.1 34147 29982.7
+"GuardSpot"	10000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+
+// Level 2 Rushing Patrol Guard
+"Guard1L2"
+MTER_V3.ter
+M10T1_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33583 33697 27442.7 131		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track" 3
+	33583.0 33697 27442.7
+	33624.0 33697 28910.8
+	33635.7 33697 29498.2
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Advance"
+"PatrolPath"	"Once"	2
+	33627.4 33697 29731.4
+	33301.0 33697 30248.1
+"GuardSpot"	1000000.0
+Alert 0				// Alert Contingency Plan
+
+
+// Level 2 Rushing Patrol Guard
+"Guard2L2"
+MTER_V3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+31941.6 33697 27361.2 196	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track" 2
+	31941.6 33697 27361.2
+	31934.1 33697 29297.1
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Advance"
+"PatrolPath"	"Once"  2
+	31914.1 33697 29925.2
+	32155.5 33697 30262.9
+"GuardSpot"	1000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+// Level 2 Rushing Guard from computer room
+"Guard3L2"
+MTER_V3.ter
+M10T1_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32400.8 33697 29538.1 49	// Default Start / icon location
+"Blitz Advance"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once"	4
+	32760.1 33697 29677.0
+	32750.5 33697 29885.1
+	32435.9 33697 29931.5
+	32436.4 33697 30267.5
+"GuardSpot"	10000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+// Level 2 Backup Guard from computer room
+"Guard4L2"
+MTER_V3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32841.6 33697 29363.6 166	// Default Start / icon location
+"Blitz Advance"			// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 	2
+	32750.6 33697 29660.7
+	32712.9 33697 29936.4
+"GuardSpot"	10000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+// Level 2 Guard Back of Ship
+"Guard5L2"
+MTER_V2.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32740.8 33697 31688.4 210	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 2 Guard Back of Ship
+"Guard6L2"
+MTER_V3.ter
+M10T3_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32574.7 33697 31891.9 97	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+// Level 4 Front Guard
+// Guards stairwell when hears something.
+"Guard6L4"
+MTER_V3.ter
+M10T1_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32876.6 33247 27088.3 237	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once"	2
+	32762.9 33247 27461.6
+	33108.8 33247 27784.4
+"GuardSpot"	1000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Front Guard
+// Guards stairwell when hears something.
+"Guard7L4"
+MTER_R3.ter
+M10T2_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32649.3 33247 27140.5 10	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once"	5
+	32749 33247 27489.1
+	32795.4 33247 27704.7
+	33033.3 33247 27718.5
+	33125.5 33247 28508.7
+	33095.9 33247 28452.9
+"GuardSpot"	1000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Level 4 Front Guard
+// Stays in Sleeping Quarters
+"Guard8L4"
+MTER_R3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33203.9 33247 27266.4 126	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Front Guard
+// Stays in Sleeping Quarters
+"Guard9L4"
+MTER_R3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32306.7 33247 27274.1 125	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 1				// Ready Contingency Plan
+"InvestigateDisturbance"
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Level 4 Bomb Guard
+// Does nothing, just for show
+"Guard10L4"
+MTER_E3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33381 33247 26432.2 128		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+// Level 4 Fixed Defense
+// Breakroom Guard
+"Guard3L4"
+MTER_V3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+4				// Count of random start locations
+31951.1 33247 28014.3 109
+32846.9 33247 27958.4 34
+32416.8 33247 28609.7 16
+32225.8 33247 28365.1 137
+
+
+Bored
+32225.8 33247 28365.1 137	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 0				// Ready Contingency Plan
+
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Fixed Defense
+// Hallway guard three different spots
+"Guard4L4"
+MTER_E3.ter
+M10T1_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+33106.9 33247 30308.9 220
+32424.3 33247 30347.2 96
+32522.6 33247 30738.8 131
+
+Bored
+32717.8 33247 30323.2 122	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 0				// Ready Contingency Plan
+
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Fixed Defense
+// Two middle room and hallway patroler
+"Guard5L4"
+MTER_V3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33599.3 33247 30014.4 134	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track"	5
+	33599.3 33247 30014.4
+	33618.5 33247 29271.6
+	33594.4 33247 29001.5
+	33151.8 33247 28943.8
+	32462.6 33247 28939.7
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Level 4 Fixed Defense
+// Room 27 Guard
+"Guard11L4"
+MTER_V3.ter
+M10T1_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+33393.5 33247 31015.5 224
+33488.7 33247 31282.7 173
+
+Bored
+33488.7 33247 31282.7 173	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Fixed Defense
+// Room 28 Guard
+"Guard12L4"
+MTER_V3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+2				// Count of random start locations
+33372.5 33247 30533.9 229
+33601.6 33247 30601.6 204
+
+Bored
+33601.6 33247 30601.6 204	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+Ready 0				// Ready Contingency Plan
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Level 4 Engine Room Guard
+"Guard1L4"
+MTER_E3.ter
+M10T2_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+33075.8 33207 33204.6 121	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 0				// Ready Contingency Plan
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Level 4 Engine Room Capper
+"Guard2L4"
+MTER_E3.ter
+M10T1_M16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32497.4 33207 33181.2 132	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	10000000.0
+
+Ready 0				// Ready Contingency Plan
+
+Alert 4				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Advance"
+"PatrolPath"	"Once" 9
+	32865.8 33247 33359.8
+	32894 33247 33548.2
+	32789.2 32797 33537
+	32760.6 32797 33304.2
+	32530.7 32797 33408.4
+	31940.4 32797 33478.7
+	31874 32797 31988.1
+	32786.4 32797 31953.6
+	32757.9 32367 33229.2
+"EliminateThreat" "WinstonActor"
+"InvestigateDisturbance"
+
+
+
+// Level 5 Hostage Guard
+"Guard1L5"
+FTER_V3.ter
+M10T3_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+32758.4 32377 33246.1 127	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath"	"Track" 2
+	32758.4 32377 33246.1
+	32773 32377 32526.2
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once" 1
+	32752.6 32797 31946.9
+"GuardSpot"	10000000.0
+Alert 2				// Alert Contingency Plan
+"EliminateThreat" "WinstonActor"
+"InvestigateDisturbance"
+
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+1				// Number of Hostages
+
+// Catherine Winston Hostage
+"Winston"
+MHOST_2.hst
+M10_H1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+33430.4 32377 33435.1 126
+32735.2 32377 33451.3 164
+32061.8 32377 33447 98
+
+33430.4 32377 33435.1 126	// Default Start / icon location
+"Safety Advance"		// Starting SOP
+1				// Number of plan steps
+DoNothing
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+2			// Number of insertion zones
+32999.6 33707 33441.2	// Zone Corner
+33558.0 33707 32967.8	// Zone Corner
+31941.9 33707 33393.1	// Zone Corner
+32303.8 33707 33033.4	// Zone Corner
+
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+1			// Number of insertion zones
+0			// Required for Success
+32048.4 33707 31493.5	// Zone Corner
+33537.9 33707 30839.2	// Zone Corner
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
