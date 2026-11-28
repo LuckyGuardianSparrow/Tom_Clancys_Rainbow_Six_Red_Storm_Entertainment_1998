@@ -1,0 +1,33 @@
+m11.map
+M11
+m11.mis
+1
+"TeamMember0" "Sweeney, Kevin" 16 sweeneyf.bmp Sweeney.act ai 0 0 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"elec.eq"        1
+"hbsensor.eq"        1
+
+"m11.mis"
+
+1
+
+0
+1
+leader 38786.6 32377 33622.9
+188
+"Deliberate Engage" 
+1
+MoveTo 38786.6 32377 33622.9 0
+
