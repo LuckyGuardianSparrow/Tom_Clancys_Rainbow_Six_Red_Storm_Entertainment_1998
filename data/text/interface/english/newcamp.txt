@@ -1,0 +1,17 @@
+//-----------------------------------------
+// Shell Text for New Campaign Menu Widget
+//-----------------------------------------
+"CANCEL"
+"OK"
+"NOVICE"
+"NORMAL"
+"ADVANCED"
+"EXPERT"
+"NOVICE"
+"NORMAL"
+"ADVANCED"
+"EXPERT"
+"NEW CAMPAIGN"
+"NAME:"
+"PLANNING DIFFICULTY"
+"ACTION DIFFICULTY"
