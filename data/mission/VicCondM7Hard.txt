@@ -1,0 +1,40 @@
+//-- Failure Conditions --
+//------------------------
+//-- All team members killed, or terrorist escapes past main gates
+//------------------------
+
+// Condition 0: One or more terrorists escape with virus.
+ACTOR_LOCATION_CONDITION
+  RESULT	FAILURE
+  GOAL_TYPE	NOT_GOAL
+  ACTOR	hmv
+  LOCATION  33410.6 32767 23247.6
+  DISTANCE  200.0	// cm
+
+
+//-- Success Conditions --
+//------------------------
+//-- Kill all terrorists
+ 
+// Condition 1: Kill all the terrorists
+HUMAN_CLASS_CONDITION TERRORISTS
+  DESCRIPTION	VC_GEN_KILL_ALL_TERRORISTS
+  RESULT	SUCCESS
+  GOAL_TYPE	PRIMARY_GOAL
+  HAS_BEEN_KILLED 1
+  NUMBER ALL
+  RESULT SUCCESS
+
+SPECIFIC_HUMAN_CONDITION
+  DESCRIPTION	VC_M07_STOP_RUNNER
+  ACTOR  runner
+  GOAL_TYPE PRIMARY_GOAL
+  HAS_BEEN_KILLED 1
+  RESULT NO_RESULT
+
+SPECIFIC_HUMAN_CONDITION
+  DESCRIPTION	VC_M07_STOP_RUNNER
+  ACTOR  runner2
+  GOAL_TYPE PRIMARY_GOAL
+  HAS_BEEN_KILLED 1
+  RESULT NO_RESULT
