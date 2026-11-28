@@ -1,0 +1,43 @@
+// Localized text for loading bar
+
+31			// number of text items
+
+// Nothing
+""
+
+// Simulation Engine Sequence
+"SimulationEngine::Load() starting"
+"Creating AI Engine"
+"Loading combat model charts"
+"Loading mission"
+"Loading MAP"
+"Creating Mission"
+"Disabling gore"
+"Loading plan file"
+"Assigning sound effects"
+"SimulationEngine::Load() finished."
+"SimulationEngine::Load() FAILED"
+"SimulationEngine::Cleanup complete"
+
+// Scene Building
+"Creating Scene"
+"Building Scene"
+"Building SimScene"
+"Loading Surface Properties"
+"Loading Sound Properties"
+
+// Planning Phase Sequence
+"Creating PMPlanWidget"
+"Loading briefing information"
+"Loading fonts"
+"Loading shell text file"
+"Loading bitmaps"
+"Creating buttons"
+"Creating text boxes"
+"Creating plan map"
+"Creating team lists"
+"Creating DDL"
+"Loading Interface Sounds"
+"Creating dialog boxes"
+
+"LOADING"
