@@ -1,0 +1,40 @@
+deathmatch.mis
+
+4
+
+0
+1
+leader "assault.kit"
+32577.8 33277 33746.5
+69
+"Safety Advance" "Leave Hostages"
+1
+MoveTo 32587 33277 33557
+
+1
+1
+leader "assault.kit"
+33570.2 33617 32248.3
+52
+"Safety Advance" "Leave Hostages"
+1
+MoveTo 33367 33617 32227
+
+2
+1
+leader "assault.kit"
+33438.4 33277 33247
+63
+"Safety Advance" "Leave Hostages"
+1
+MoveTo 33429 33277 32645
+
+3
+1
+leader "assault.kit"
+30978.7 33177 32455.1
+61
+"Safety Advance" "Leave Hostages"
+1
+MoveTo 31106.6 33177 32462.4
+
