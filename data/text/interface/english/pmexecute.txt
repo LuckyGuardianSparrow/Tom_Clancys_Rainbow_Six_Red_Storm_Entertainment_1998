@@ -1,0 +1,23 @@
+//--------------------------------------------------
+// Shell Text for Planning Mode Execute Phase Widget
+//--------------------------------------------------
+"EXECUTE"
+"MAIN MENU"
+"SAVE PLAN"
+"LOAD PLAN"
+"BLUE"
+"RED"
+"GREEN"
+"GOLD"
+"BLUE"
+"RED"
+"GREEN"
+"GOLD"
+"CONTINUE?"
+"Select starting"
+"Team"
+"Choose the team you wish to lead by clicking on them.  Click one more time on the advance arrow to start the mission."
+"WAYPOINTS"
+"GOCODES"
+"MISSION OBJECTIVES"
+"OPERATIVES:"
