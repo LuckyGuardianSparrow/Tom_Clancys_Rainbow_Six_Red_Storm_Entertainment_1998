@@ -1,0 +1,13 @@
+cityStreet.mis
+
+1
+
+0
+1
+leader "assault.kit"
+33366.4 32447 35199.3
+125
+"Safety Advance" "Leave Hostages"
+1
+WaitFor 1
+
