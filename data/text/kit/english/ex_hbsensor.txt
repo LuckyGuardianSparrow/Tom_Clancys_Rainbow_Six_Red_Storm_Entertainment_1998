@@ -1,0 +1,1 @@
+The Heartbeat Sensor is capable of tracking a human heartbeat even through thick layers of concrete.  It works by detecting the characteristic ultra-low-frequency electric field given off by a beating heart.  In passive mode it scans a small full circle around the user; when the trigger is pulled it scans a larger cone straight ahead.
