@@ -1,0 +1,117 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"range.map"			// Map file name
+"M00"				// Map directory
+"TRAINING: Shooting Range II"	// Name of mission
+"m00_fm_shooting_range_2.pln"	// Default plan file name
+test0.brf			// Briefing file name
+test0.dbf			// Debriefing file name
+"default.bmp"			// Mission picture file name
+
+// Renderer options
+5.0f				// Hardware Near clipping plane
+10000.0f			// Hardware Far clipping plane
+5.0f				// Software Near clipping plane
+10000.0f			// Software Far clipping plane
+0					// Fog is on
+0 0 0				// RGB for fog
+500.0f				// Fog start
+10000.0f			// Fog end
+30 30 30			// Ambient lighting color value
+20 20 100			// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"00_clouds.bmp"		// Cloud texture name
+0.5f				// Clouds texture multiplier
+1.0f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	1
+End
+FogRooms			// List of rooms in which fog should be drawn
+	1
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+1			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+0			// Number of filtered kits
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0			//  Difficulty Settings Exist
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCond0.txt		// Victory Conditions file name
+
+
+0			// Number of landmarks
+
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//-------------------------------------------------------------
+//-- Basement Terrorists --------------------------------------
+//-------------------------------------------------------------
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0			// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
