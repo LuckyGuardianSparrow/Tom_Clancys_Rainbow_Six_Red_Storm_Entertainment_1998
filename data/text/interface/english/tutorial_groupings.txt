@@ -1,0 +1,9 @@
+//---------------------------------------
+// Localized text for tutorial groupings
+//---------------------------------------
+4				// Number of groupings 
+"Fire and Movement"	
+"Room Clearing"
+"Hostage Rescue"
+"Open Training"
+
