@@ -1,0 +1,61 @@
+
+//-- Bomb Conditions --
+//-- 
+//------------------------
+
+// Condition 0:	Disarm Bomb
+OBJECT_CONDITION
+	DESCRIPTION VC_M03_PREVENT_BOMB_DETONATION
+	OBJECT	rigbomb
+	GOAL_TYPE	PRIMARY_GOAL
+	RESULT		PARTIAL_SUCCESS
+
+// Condition 1: Disarm Bomb
+OBJECT_CONDITION
+	DESCRIPTION VC_M03_PREVENT_BOMB_DETONATION
+	OBJECT	rigbomb2
+	GOAL_TYPE	PRIMARY_GOAL
+	RESULT		PARTIAL_SUCCESS
+
+// Condition 3: Extract hostages
+HUMAN_CLASS_CONDITION HOSTAGES
+        DESCRIPTION VC_M03_RESCUE_RIG_WORKER	
+        HAS_REACHED_EXTRACTION_ZONE 1
+        NUMBER ALL
+        GOAL_TYPE       PRIMARY_GOAL
+        RESULT          PARTIAL_SUCCESS
+
+// Condition 3: Trigger the bombs
+OBJECT_CONDITION
+	OBJECT	switch1
+	GOAL_TYPE	NOT_GOAL
+	RESULT		NO_RESULT
+
+// Switch triggers bombs
+TRIGGERS 3 0
+TRIGGERS 3 1
+
+// Condition 4: Kill all the terrorists to win
+HUMAN_CLASS_CONDITION TERRORISTS
+  HAS_BEEN_KILLED 1
+  NUMBER ALL
+  GOAL_TYPE NOT_GOAL
+  RESULT NO_RESULT
+
+// Killing all terrorists prevents bomb detonation
+COMPLETES 4 0
+COMPLETES 4 1
+COMPLETES 4 2
+
+// Hostages - if they die,  you loose the mission
+// Condition 5:	Hostage Dies
+SPECIFIC_HUMAN_CONDITION
+  ACTOR	M3H1
+  HAS_BEEN_KILLED 1
+  RESULT FAILURE
+
+// Condition 6: Hostage Dies
+SPECIFIC_HUMAN_CONDITION
+  ACTOR	M3H2
+  HAS_BEEN_KILLED 1
+  RESULT FAILURE
