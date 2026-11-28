@@ -1,0 +1,160 @@
+m14.map
+M14
+m14.mis
+8
+"TeamMember0" "Maldini, Antonio" 10 maldinif.bmp Maldini.act ai 0 2 0 
+"TEAM MEMBER"
+"Camo Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember1" "Sweeney, Kevin" 16 sweeneyf.bmp Sweeney.act ai 0 3 0 
+"TEAM MEMBER"
+"Camo Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember2" "Woo, Tracy" 18 woof.bmp Woo.act ai 1 2 0 
+"TEAM MEMBER"
+"Camo Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember3" "Yacoby, Ayana" 19 yacobyf.bmp Yacoby.act ai 1 3 0 
+"TEAM MEMBER"
+"Camo Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_light_a"
+"camo_light_b"
+"camo_light_c"
+3
+"light_camo.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember4" "Raymond, Renee" 15 raymondf.bmp Raymond.act ai 0 1 0 
+"TEAM MEMBER"
+"Camo Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_medium_a"
+"camo_medium_b"
+"camo_medium_c"
+3
+"medium_camo.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember5" "Walther, Jorg" 17 waltherf.bmp Walther.act ai 0 0 0 
+"TEAM MEMBER"
+"Camo Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_medium_a"
+"camo_medium_b"
+"camo_medium_c"
+3
+"medium_camo.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember6" "Hanley, Timothy" 8 hanleyf.bmp Hanley.act ai 1 0 0 
+"TEAM MEMBER"
+"Camo Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_medium_a"
+"camo_medium_b"
+"camo_medium_c"
+3
+"medium_camo.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember7" "Noronha, Alejandro" 13 noronhaf.bmp Noronha.act ai 1 1 0 
+"TEAM MEMBER"
+"Camo Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"camo_medium_a"
+"camo_medium_b"
+"camo_medium_c"
+3
+"medium_camo.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m14.mis"
+
+2
+
+0
+4
+leader member member member 34379.9 31797 37187.5
+144
+"Deliberate Engage" 
+1
+MoveTo 34379.9 31797 37187.5 0
+
+1
+4
+leader member member member 34373.2 31797 36994.9
+145
+"Deliberate Engage" 
+1
+MoveTo 34373.2 31797 36994.9 0
+
