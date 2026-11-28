@@ -1,0 +1,8 @@
+//------------------------------------
+// Localized text for ShermanGameInfo
+//------------------------------------
+4
+"Version: "
+"Minimum Version: "
+"LOCKED"
+"Password Secured"
