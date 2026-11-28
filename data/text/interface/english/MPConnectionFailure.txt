@@ -1,0 +1,8 @@
+""
+"OK"
+"Connection to the game server could not be established or was broken during login"
+"Connection to the game server could not be established"
+"Connection to the game server timed out during login"
+"The server requires a more recent version of the game"
+"The server has been locked and is not accepting players"
+"The server rejected the provided password"
