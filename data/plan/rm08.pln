@@ -1,0 +1,283 @@
+m8.map
+M08
+m08.mis
+8
+"TeamMember0" "RESERVE1" 45 Reservef.bmp RsrvRecn.rsv ai 0 0 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember1" "RESERVE2" 46 Reservef.bmp RsrvRecn.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember2" "RESERVE3" 47 Reservef.bmp RsrvRecn.rsv ai 1 0 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember3" "RESERVE4" 48 Reservef.bmp RsrvRecn.rsv ai 1 1 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember4" "RESERVE5" 49 Reservef.bmp RsrvRecn.rsv ai 2 0 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember5" "RESERVE6" 50 Reservef.bmp RsrvRecn.rsv ai 2 1 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember6" "RESERVE7" 51 Reservef.bmp RsrvRecn.rsv avatar 3 0 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember7" "RESERVE8" 52 Reservef.bmp RsrvRecn.rsv ai 3 1 0 
+"TEAM MEMBER"
+"Wood Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_camo"
+3
+"wood_light_a"
+"wood_light_b"
+"wood_light_c"
+3
+"light_wood.eq"        1
+"frag.eq"        3
+"hbsensor.eq"        1
+
+"m08.mis"
+
+4
+
+0
+2
+leader member 40243.9 32787 40087.4
+117
+"Blitz Clear" 
+68
+MoveTo 40243.9 32787 40087.4 0
+MoveTo 40896.7 32777 37687 1
+MoveTo 41215 32777 37687 1
+MoveTo 41215 32777 37787 1
+MoveTo 41700 32777 38309.9 0
+MoveTo 42740.7 32777 38177 1
+MoveTo 43097 32777 38190.8 1
+MoveTo 44674.2 32777 39883.2 0
+MoveTo 43335 32777 40628.8 1
+MoveTo 43335 32777 40801.4 1
+MoveTo 43435 32837 40801.4 1
+MoveTo 44127 33537 40801.4 1
+MoveTo 44227 33587 40801.4 1
+MoveTo 44227 33587 40801.4 0
+MoveTo 44502.9 33587 40328.3 1
+MoveTo 44577.9 33587 38032.9 0
+MoveTo 41267.1 33587 38025.7 1
+MoveTo 41120.8 33587 38090.8 0
+MoveTo 41253.6 33587 40314.9 1
+MoveTo 41799.8 33587 40649.4 0
+MoveTo 43476.9 33587 40622.2 1
+MoveTo 44215 33587 40630.9 1
+MoveTo 44227 33587 40801.4 1
+MoveTo 44127 33537 40801.4 1
+MoveTo 43435 32837 40801.4 1
+MoveTo 43335 32777 40801.4 1
+MoveTo 43335 32777 40801.4 0
+MoveTo 43385 32777 40631 1
+MoveTo 44128.7 32777 40247 1
+MoveTo 44787 32777 40181 1
+MoveTo 44887 32777 40181 1
+MoveTo 45377.2 32777 40295.4 0
+MoveTo 47407 32797 38767 1
+MoveTo 47407 32827 38667 1
+MoveTo 47386.1 32827 38118.5 0
+MoveTo 47407 32827 37877 1
+MoveTo 47407 32827 37777 1
+MoveTo 47147 32827 37777 1
+MoveTo 47147 32827 37877 1
+MoveTo 47061.6 32827 38029.1 0
+MoveTo 47147 32827 37877 1
+MoveTo 47147 32827 37777 1
+MoveTo 47457 32827 37637 1
+MoveTo 47557 32827 37637 1
+MoveTo 47709.2 32827 37636.4 0
+MoveTo 47557 32827 37637 1
+MoveTo 47457 32827 37637 1
+MoveTo 47407 32827 37777 1
+MoveTo 47407 32827 37877 1
+MoveTo 47457 32827 37907 1
+MoveTo 47557 32887 37907 1
+MoveTo 47952 33227 37877 1
+MoveTo 47952 33247 37777 1
+MoveTo 47952 33247 37777 0
+MoveTo 47471 33247 37505.2 0
+MoveTo 47952 33247 37777 1
+MoveTo 47952 33227 37877 1
+MoveTo 47557 32887 37907 1
+MoveTo 47457 32827 37907 1
+MoveTo 47457 32827 37907 0
+MoveTo 47407 32827 37877 1
+MoveTo 47407 32827 37777 1
+MoveTo 46967.7 32827 37663.2 0
+MoveTo 46827 32827 37437 1
+MoveTo 46827 32797 37337 1
+MoveTo 46432.7 32777 37113.2 0
+MoveTo 45075.7 32777 37492.3 0
+MoveTo 45716.5 32777 37195.5 0
+
+1
+2
+leader member 39307.4 32787 39992.9
+180
+"Blitz Clear" 
+36
+MoveTo 39307.4 32787 39992.9 0
+MoveTo 37566 32777 39508.5 0
+MoveTo 38600.4 32777 34060.8 0
+MoveTo 41627 32777 26750.5 1
+MoveTo 41627 32777 26650.5 1
+MoveTo 41687.9 32777 25624.4 0
+MoveTo 42826.3 32777 23884 0
+MoveTo 44817.2 32777 25423.1 0
+MoveTo 44527 32777 24177.3 1
+MoveTo 44508.7 32777 24091 1
+MoveTo 44842.7 32777 23639.2 0
+MoveTo 44629.2 32777 23947 1
+MoveTo 43353.1 32777 23822.5 0
+MoveTo 43746.9 32777 23637 1
+MoveTo 43846.9 32837 23637 1
+MoveTo 44526.9 33517 23637 1
+MoveTo 44626.9 33587 23637 1
+MoveTo 44626.9 33587 23637 0
+MoveTo 44915.1 33587 24114.8 1
+MoveTo 45067.7 33587 26521.3 0
+MoveTo 41423.3 33587 26592 0
+MoveTo 41618.1 33587 23761.2 0
+MoveTo 43886.9 33587 23815.9 1
+MoveTo 44624.7 33587 23807.5 1
+MoveTo 44626.9 33587 23637 1
+MoveTo 44526.9 33517 23637 1
+MoveTo 43846.9 32837 23637 1
+MoveTo 43746.9 32777 23637 1
+MoveTo 43746.9 32777 23637 0
+MoveTo 43797 32777 23807 1
+MoveTo 44540.7 32777 24191 1
+MoveTo 45199 32777 24257 1
+MoveTo 45299 32777 24257 1
+MoveTo 45285.2 32777 26751 1
+MoveTo 43636.9 32777 29689.9 0
+MoveTo 44337.3 32777 31077.3 0
+
+2
+2
+leader member 39643.1 32777 40059.5
+186
+"Blitz Clear" 
+3
+MoveTo 39643.1 32777 40059.5 0
+MoveTo 35461.9 32777 39480.7 0
+MoveTo 38180.9 32777 27546.3 0
+
+3
+2
+leader member 39997.1 32777 40133
+113
+"Deliberate Engage" 
+4
+MoveTo 39997.1 32777 40133 0
+MoveTo 40896.7 32777 37687 1
+MoveTo 42436.7 32777 36072.1 0
+MoveTo 44575.6 32777 36360.5 0
+
