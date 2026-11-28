@@ -1,0 +1,482 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+VicCondM8Easy.txt	// Victory Conditions file name
+
+6			// Number of landmarks
+
+// Hawker Landmark
+1			// Unique number id
+44510.7 32787 29516.2	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Insertion Area
+2			// Unique number id
+39757.9 32777 40387.1	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Hanger A
+3			// Unique number id
+42921.1 32777 39372.1	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Hanger B
+4			// Unique number id
+43384.6 32777 24668.3	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// House
+5			// Unique number id
+47382.8 32827 38037.5	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+// Contol Room
+6			// Unique number id
+47649.5 33247 37645.9	// Location
+0			// Is Primary Objective	1==TRUE, 0==FALSE
+
+
+// Specific Action Objects
+0			// Number of action objects
+
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+11				// Number of Terrorists
+
+
+
+//---------------------------------------
+//-- Runners to Hawker Group.
+//---------------------------------------
+
+// Non-armed terrorist that runs for the hawker
+"Scientist2"
+MTER_V3.ter
+M8_h1.kit
+1				// Location Known	1==TRUE, 0==FALSE
+1				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+Bored				// Initial alertness state
+
+47071.3 32817 37982.3 111
+"Deliberate Engage"
+1
+"GuardSpot" 1000000		// Guard spot for this many milliseconds
+
+// When actor hears a team member, run for cessna plane.
+Ready 	4			// Alert Contingency Plan
+"GuardSpot"	7.0
+"PatrolPath" 	"Once"  3
+	47071.3 32817 37982.3
+	47164.4 32817 37725.0
+	46921.6 32817 37488.3
+ChangeSOP "Blitz Advance"
+"PatrolPath" 	"Once"  6
+	46868.7 32767 37142.9
+	44465.5 32767 30179.6
+	43474.0 32767 29924.1
+	41187.3 32767 26817.1
+	40903.8 32767 25313.1
+	40428.0 32767 25296.7
+Alert 0				// Ready Contingency Plan
+
+
+
+
+// Scientist Guard1
+"ScientistGuard1"
+MTER_V3.ter
+M8T1_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+46868.2 32817 37733.4 132	 // Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"GuardSpot"	1000000.0
+
+Ready 4				// Ready Contingency Plan
+"PatrolPath" 	"Once"  1
+	46839.1 32817 37486.4
+ChangeSOP "Blitz Advance"
+"PatrolPath" 	"Once"  4
+	46796.1 32767 37121.3
+	44734.0 32767 31957.0
+	43706.7 32767 30806.3
+	43124.8 32767 30751.1
+"GuardSpot"	10000000.0
+Alert 0				// Alert Contingency Plan
+
+
+
+
+
+// House Guard
+// Stays upstairs and acts as a sniper.
+"HouseGuardA"
+MTER_V3.ter
+M8T2_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+47698.4 33237 37478.6 140
+47482 33237 37457.7 122
+47980.3 33237 37688.8 76
+
+Bored
+47482 33237 37457.7 122		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000.0
+
+Ready 0				// Ready Contingency Plan
+
+Alert 0				// Alert Contingency Plan
+
+
+
+
+// Hanger Patrol
+"HangerPatrolB"
+MTER_V3.ter
+M8T1_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+45004.4 33577 24025.6 124	 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+1				// Number of plan steps
+"PatrolPath" "Track" 3
+	45058.3 33577 25459.4
+	45004.4 33577 24025.6
+	41986.4 33577 23944.7
+	
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once"	3
+	44861.7 33577 23947.7
+	44850.0 33577 23598.7
+	43925.0 32907 23612.8
+"GuardSpot"	10000000.0
+
+Alert 0		
+
+
+
+
+// Outside Patrol
+"OutsidePatrolA"
+MTER_R3.ter
+M8T2_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+46344.1 32767 32617.4 124	 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Loop" 2
+	46317.4 32767 34122.2 
+	46137.4 32767 27496.6 
+
+Ready 2				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+
+// Outside Patrol
+"OutsidePatrolB"
+MTER_V3.ter
+M8T2_m16.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+47375.2 32767 37035.8 64	 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath" "Track" 2
+	47947.4 32767 37029.7 
+	46752.7 32767 37004.9 
+
+
+Ready 2				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+
+// Outside Patrol
+"OutsideGuardA"
+MTER_V3.ter
+M8T1_45.kit
+1				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+46436 32767 36744.1 152	 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000
+
+Ready 2				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+
+// Hanger Guard A
+// On hearing moves out the side door of hanger and guards the back door of the house.
+"HangerGuardA"
+MTER_V3.ter
+M8T1_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+ 44699.5 32767 39865.6 180
+ 44523.0 32767 37992.8 210
+ 43784.7 32767 40244.6 82
+
+Bored
+
+44699.5 32767 39865.6 180 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000.0
+
+Ready 3				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once"	4
+	44458.3 32767 40081.1
+	45014.8 32767 40192.2
+	46333.0 32767 38158.0
+	46453.8 32767 37137.0
+"GuardSpot"	10000000.0
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+// Hanger Guard B
+"HangerGuardB"
+MTER_V2.ter
+M8T2_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+ 41708 32767 38364.3 152
+ 41089.9 32767 38671.6 98
+ 42085.9 32767 39154.9 155
+
+Bored
+41708 32767 38364.3 152		// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000
+
+Ready 4				// Ready Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"PatrolPath"	"Once"	3
+	41266.7 32767 37912.4
+	41193.5 32767 37589.4
+	41167.9 32767 36556.6
+"GuardSpot"	4.0
+"PatrolPath"	"Track"	2
+	39228.6 32767 36629.8
+	41889.1 32767 36635.8
+Alert 1				// Alert Contingency Plan
+"InvestigateDisturbance"
+
+
+
+
+// Hanger Guard C
+"HangerGuardC"
+MTER_V3.ter
+M8T1_m16.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+3				// Count of random start locations
+41503.1 32767 25703 21
+42589.7 32767 26365.3 197
+42437.8 32767 25438 230
+
+Bored
+
+41503.1 32767 25703 21	 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"GuardSpot" 1000000
+
+Ready 3				// Ready Contingency Plan
+"PatrolPath"	"Once"	2
+	41658.7 32767 26422.7
+	41596.4 32767 26906.3
+"ChangeSOP"	"Deliberate Engage"
+"PatrolPath"	"Track"	3
+	42446.5 32767 27162.7
+	40992.3 32767 27081.8
+	41007.4 32767 25261.7
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+
+// Hanger Guard D
+"HangerGuardD"
+MTER_V3.ter
+M8T2_45.kit
+0				// Location Known	1==TRUE, 0==FALSE
+0				// Is Primary Objective	1==TRUE, 0==FALSE
+1				// Is Icon Shown	1==TRUE, 0==FALSE
+
+0				// Count of random start locations
+
+Bored
+
+44791.2 32767 25392.5 156 	// Default Start / icon location
+"Deliberate Engage"		// Starting SOP
+
+1				// Number of plan steps
+"PatrolPath"	"Track"	3
+	44791.2 32767 25392.5
+	44169.9 32767 24700.6
+	44002.4 32767 24036.3
+
+Ready 2				// Ready Contingency Plan
+"PatrolPath"	"Once"	2
+	44562.9 32767 24521.5
+	45107.9 32767 24333.1
+"GuardSpot"	1000000.0
+
+Alert 2				// Alert Contingency Plan
+"ChangeSOP"	"Blitz Engage"
+"InvestigateDisturbance"
+
+
+
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0				// Number of Hostage
+
+
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+1			// Number of Vehicles
+
+//---------------------------------------------------------
+//--- Hawker ----------------------------------------------
+
+plane		// Type of vehicle
+1		// Number of planes that share this path
+"Hawker"	hawker.vcl
+
+0		// Number of planes that spawn characters.
+
+1		// Number of actors to engulf
+"Scientist2"	// Names of actors to engulf
+
+0.0		// Time delay for plane takeoff.
+
+44510.7 32777 29516.2
+9
+"Deliberate Engage" 
+3
+"PatrolPath"
+	"Once"
+	7
+	44710.2 32777 31396.6
+	44702.6 32777 32716.6
+	44385.5 32777 33709.9
+	43723.2 32777 34353.8
+	42766.5 32777 34717.1
+	41421.1 32777 34796.3
+	35648.1 32777 34864.3
+ChangeSOP "Blitz Engage" 
+"PatrolPath"
+	"Once" 1
+	15417.8 32777 35234.4
+
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+1
+39182.9 32777 40849.5
+40324.3 32777 39935.3
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// Use extraction
+0
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+0							// This is an adversarial mission?
+
+
