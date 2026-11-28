@@ -1,0 +1,30 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+10	// Number of landmarks
+0	"Insertion Zone"		"Start your plans here."
+1	"Insertion Zone"		"Start your plans here."
+2	"Insertion Zone"		"Start your plans here."
+3	"Security Room"		"A chokepoint. Watch for ambushes."
+4	"Security Room"		"A chokepoint. Watch for ambushes."
+5	"Security Room"		"A chokepoint. Watch for ambushes."
+6	"Central Core"		"This ramp connects the main domes with the laboratory area."
+7	"Upper Entrance"		"This hallway leads to the upper catwalks of the lab."
+8	"Lower Entrance"		"The main security checkpoint for the laboratory. This area is probably heavily defended."
+9	"Lab Entrance"		"This room contains the entrance to the lab where John Brightling is believed to be hiding."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of terrorists
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+0	// Number of hostages
