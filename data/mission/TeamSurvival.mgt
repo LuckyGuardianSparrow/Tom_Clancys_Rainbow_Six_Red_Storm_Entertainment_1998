@@ -1,0 +1,14 @@
+// Multiplayer game basics: Name and description
+VC_AGT_TS_NAME
+VC_AGT_TS_DESCRIPTION
+
+// Victory conditions
+0						// No additional victory conditions are applied
+
+// Side Specific Rules
+1						// Sides are allowed
+0						// Start in the bases, not randomly
+0						// Do not create hostages
+	
+// Mission Limitations
+1						// All missions are valid
