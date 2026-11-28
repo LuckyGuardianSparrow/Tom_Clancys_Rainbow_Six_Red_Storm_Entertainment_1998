@@ -1,0 +1,29 @@
+//-- Success Conditions --
+//------------------------
+//-- Get Dr. Winston to extraction zone
+//------------------------
+
+SPECIFIC_HUMAN_CONDITION
+DESCRIPTION VC_M10_FREE_WINSTON
+  GOAL_TYPE PRIMARY_GOAL
+  ACTOR	Winston
+  HAS_REACHED_EXTRACTION_ZONE 1
+  RESULT SUCCESS
+
+
+//-- Failure Conditions --
+//------------------------
+//-- All team members killed, Winston killed, or  bomb detonated
+//------------------------
+
+// Winston killed
+SPECIFIC_HUMAN_CONDITION
+  ACTOR	Winston
+  HAS_BEEN_KILLED 1
+  RESULT FAILURE
+
+// Bomb
+OBJECT_CONDITION
+  OBJECT "Bomb"
+  GOAL_TYPE NOT_GOAL
+  RESULT FAILURE
