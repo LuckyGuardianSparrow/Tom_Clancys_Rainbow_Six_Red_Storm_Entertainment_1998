@@ -1,0 +1,12 @@
+Laboratory protocols group all biological hazards into four categories.  The levels are designated in ascending order by degree of protection required for personnel working with the agent.
+
+Level 1 - Agent not known to cause disease in healthy adults.  No safety equipment required.
+
+Level 2 - Agent may cause disease through injection, ingestion or mucous membrane exposure.  Lab coats, gloves and face protection required.
+
+Level 3 - Agent has potential for air-borne transmission; disease may have serious consequences.  Requires protective lab clothing, gloves, and respirators.
+
+Level 4 - Agent poses high risk of lethal disease through air-borne transmission.  Requires full-body, air-supplied, positive pressure personnel suit.
+
+RAINBOW operatives should note that when operating in the vicinity of a Level 4 agent, any breach of suit integrity may result in death, and any release of such an agent into the outside environment may have unforeseen and potentially serious consequences.
+
