@@ -1,0 +1,90 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m8.map"		// Map file name
+"M08"			// Map directory
+"M08 Winter Hawk"		// Name of mission
+M08.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+50000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+50000.0f		// Software Far clipping plane
+0				// Fog is on
+45 45 55		// RGB for fog
+30000.0f		// Fog start
+45000.0f		// Fog end
+50 50 55		// Ambient lighting color value
+10 10 10		// Background color (should match fog, if on)
+
+// Clouds information
+0					// Clouds are on?
+"08_clouds.bmp"		// Cloud texture name
+0.5f				// Clouds texture multiplier
+0.5f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	1
+End
+FogRooms			// List of rooms in which fog should be drawn
+	1
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+4500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+10000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+18			// Number of filtered kits
+0
+1
+2
+3
+4
+5
+7
+8
+9
+10
+11
+12
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+1			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+1 	// Difficulty Settings Exists
+M08Easy.mdf
+M08Med.mdf
+M08Hard.mdf
+
