@@ -1,0 +1,164 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"m09.map"		// Map file name
+"M09"			// Map directory
+"Mint"			// Name of mission
+M09.pln			// Default plan file name
+test0.brf		// Briefing file name
+test0.dbf		// Debriefing file name
+"default.bmp"		// Mission picture file name
+
+// Renderer options
+10.0f			// Hardware Near clipping plane
+21000.0f		// Hardware Far clipping plane
+10.0f			// Software Near clipping plane
+21000.0f		// Software Far clipping plane
+0			// Fog is on
+202 233 237		// RGB for fog
+12000.0f			// Fog start
+20000.0f			// Fog end
+50 60 70		// Ambient lighting color value
+5 5 5 		// Background color (should match fog, if on)
+
+// Clouds information
+1					// Clouds are on?
+"09_clouds.bmp"		// Cloud texture name
+1.5f				// Clouds texture multiplier
+0.5f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+	1
+	3
+	18
+	24
+	25
+	31
+End
+FogRooms			// List of rooms in which fog should be drawn
+	1
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0 	// Difficulty Settings Exists
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+18							// Number of spawn points
+
+// Spawn points
+31988.4 33247 29251.2
+32831.5 33247 31514
+32052.1 33247 32767.1
+31286.1 33247 32697.2
+30283.9 33247 33165.3
+29959.6 33247 33212.3
+30092.2 33247 31638.3
+30170.3 33247 30818.3
+30143.8 33247 29631.4
+30976.2 33247 29524
+30883.4 32767 29686.3
+30274.1 32767 29444.1
+30285.3 32767 33156.3
+29963.6 32767 33160.7
+29297.5 32767 31266.4
+34026.8 32707 33321.7
+35391.8 32707 31952.6
+32910.8 32827 29278.9
+
+// Team information
+
+// Side One: Base
+30498.4 32767 29193.8
+29916.5 32767 29777.9
+
+// Side Two: Base
+32924.9 33247 29553.1
+33556.9 33247 30065.7
+
