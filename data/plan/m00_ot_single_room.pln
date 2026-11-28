@@ -1,0 +1,90 @@
+killhouse_single.map
+M00
+m00_ot_single_room.mis
+4
+"TeamMember0" "RESERVE1" 20 Reservef.bmp RsrvAslt.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Black Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"black_medium_a"
+"black_medium_b"
+"black_medium_c"
+3
+"medium_black.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember1" "RESERVE2" 21 Reservef.bmp RsrvAslt.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Black Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"black_medium_a"
+"black_medium_b"
+"black_medium_c"
+3
+"medium_black.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember2" "RESERVE3" 22 Reservef.bmp RsrvAslt.rsv ai 0 2 0 
+"TEAM MEMBER"
+"Black Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"black_medium_a"
+"black_medium_b"
+"black_medium_c"
+3
+"medium_black.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember3" "RESERVE4" 23 Reservef.bmp RsrvAslt.rsv ai 0 3 0 
+"TEAM MEMBER"
+"Black Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"black_medium_a"
+"black_medium_b"
+"black_medium_c"
+3
+"medium_black.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"m00_ot_single_room.mis"
+
+1
+
+0
+4
+leader member member member 32934.1 32787 32709.6
+0
+"Deliberate Engage" 
+7
+MoveTo 32934.1 32787 32709.6 0
+MoveTo 32937.4 32787 32934.4 0
+UseInventoryItem "Flashbang"
+MoveTo 32877 32787 32937 1
+MoveTo 32777 32787 32937 1
+MoveTo 32625.8 32787 32966.7 0
+MoveTo 32641.2 32787 32665.6 0
+
