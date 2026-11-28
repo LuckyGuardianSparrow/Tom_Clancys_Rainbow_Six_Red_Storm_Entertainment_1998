@@ -1,0 +1,85 @@
+killhouse_office.map
+M00
+m00_killhouse_office.mis
+4
+"TeamMember0" "RESERVE1" 20 Reservef.bmp RsrvAslt.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Breach-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember1" "RESERVE2" 21 Reservef.bmp RsrvAslt.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember2" "RESERVE3" 22 Reservef.bmp RsrvAslt.rsv ai 0 2 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember3" "RESERVE4" 23 Reservef.bmp RsrvAslt.rsv ai 0 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"m00_killhouse_office.mis"
+
+1
+
+0
+4
+leader member member member 32529.7 32787 32162.2
+193
+"Deliberate Engage" 
+2
+MoveTo 32529.7 32787 32162.2 0
+MoveTo 32088.4 32787 32175 0
+
