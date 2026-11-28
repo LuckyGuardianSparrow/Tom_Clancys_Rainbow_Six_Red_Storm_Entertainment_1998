@@ -1,0 +1,26 @@
+//-------------------------------------
+// Header text for uniforms kit screen
+//-------------------------------------
+22
+"Urban Light"
+"Urban Medium"
+"Urban Breach"
+"Camo Light"
+"Camo Medium"
+"Camo Heavy"
+"Bio Suit"
+"Black Light"
+"Black Medium"
+"Black Heavy"
+"Street Light"
+"Street Medium"
+"Street Heavy"
+"Wood Light"
+"Wood Medium"
+"Wood Heavy"
+"Desert Light"
+"Desert Medium"
+"Desert Heavy"
+"Tan Light"
+"Tan Medium"
+"Tan Heavy"
