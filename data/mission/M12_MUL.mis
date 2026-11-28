@@ -1,0 +1,158 @@
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"M12.map"			// Map file name
+"M12"				// Map directory
+"Skyscraper"			// Name of mission
+M12.pln				// Default plan file name
+test0.brf			// Briefing file name
+test0.dbf			// Debriefing file name
+"default.bmp"			// Mission picture file name
+
+// Renderer options
+10.0f				// Hardware Near clipping plane
+20000.0f			// Hardware Far clipping plane
+10.0f				// Software Near clipping plane
+20000.0f			// Software Far clipping plane
+0					// Fog is on
+45 45 55			// RGB for fog
+500.0f				// Fog start
+6000.0f				// Fog end
+55 35 40			// Ambient lighting color value
+0 0 0				// Background color (should match fog, if on)
+
+// Clouds information
+0				// Clouds are on?
+"nightsky2.bmp"			// Cloud texture name
+1.0f				// Clouds texture multiplier
+0.1f				// Clouds speed multiplier
+OutdoorRooms		// List of rooms in which clouds should be drawn
+End
+FogRooms			// List of rooms in which fog should be drawn
+End
+BackgroundColors	// List of rooms with alternate background colors
+End
+
+// AI Line of sight info
+2500.0			// Max Distance
+
+// Rules info
+0					// Full Surveillance On?
+
+// Gore info
+0			// Gore disabled for this mission
+
+// Plan map info.
+2000.0			// Initial zoom distance
+500.0			// Minimum zoom distance
+4000.0			// Maximum zoom distance
+0.0			// Initial camera rotation in degrees
+0.0			// Compass Rotation
+
+1.0	2.5		// Min and Max Waypoint scale
+2.5	6.0		// Min and Max Waypoint connector scale
+1.0	2.5		// Min and Max Icon scale
+
+0			// Time since last mission
+
+16			// Number of filtered kits
+3
+4
+5
+6
+7
+8
+9
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+// Roster modifiers
+0			// restrict to operatives that went on the previous mission
+0			// only allow operatives that went on the previous mission
+0			// number of operatives to activate this mission
+0			// number of operatives that become unavailable this mission
+
+0 	// Difficulty Settings Exists
+
+//---------------------------------------------------------
+// MISSION DATA
+//---------------------------------------------------------
+"[Base on Game Type]" // Victory Conditions file name
+
+0			// Number of landmarks
+
+// Specific Action Objects
+0			// Number of action objects
+
+//---------------------------------------------------------
+// TERRORIST DATA
+//---------------------------------------------------------
+0				// Number of Terrorists
+
+//---------------------------------------------------------
+// HOSTAGE DATA
+//---------------------------------------------------------
+0                               // Number of Hostages
+
+//---------------------------------------------------------
+// VEHICLE DATA
+//---------------------------------------------------------
+0				// Number of Vehicles
+
+//---------------------------------------------------------
+// SINGLE PLAYER INSERTION ZONES
+//---------------------------------------------------------
+0				// Number of insertion zones
+
+//---------------------------------------------------------
+// EXTRACTION ZONE
+//---------------------------------------------------------
+0			// No Extraction Zone
+
+//---------------------------------------------------------
+// ADVERSARIAL DATA
+//---------------------------------------------------------
+
+1							// This is an adversarial mission
+
+// Teamless information
+18							// Number of spawn points
+
+// Spawn points
+31964.9 31287 31895.5
+31239.5 31287 31327.1
+31893.8 31287 31139.7
+32828.7 31287 31259.2
+33160.8 31287 32209.6
+33154.9 31287 33326.1
+33081.9 30707 34675.3
+33631.2 30707 33876.2
+29927.7 31867 33450.5
+32360.5 31867 34524.7
+32228 31867 32304.2
+33045.8 31867 30548.9
+32263.1 31867 31275.9
+32803.2 31867 31256.1
+29675.1 31927 30828.8
+33327.7 33017.6 34338.4
+35048 33037 32480.8
+32021.6 33037 32064.2
+
+// Team information
+
+// Side One: Base
+33368.3 33307 32819.2
+34121.1 33307 32031.8
+
+// Side Two: Base
+30342.1 31287 31306.5
+31199 31287 30779.8
+
+
