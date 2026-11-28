@@ -1,0 +1,19 @@
+// Multiplayer game basics: Name and description
+VC_AGT_DB_NAME
+VC_AGT_DB_DESCRIPTION
+
+// Victory conditions
+1							  // Additional victory conditions are applied
+"DoubleBluffVicCond.txt" // Additional victory condition filename
+
+// Side Specific Rules
+1						// Sides are allowed
+0						// Start in the bases, not randomly
+1						// Create hostages
+HOSTAGES_START_IN_BASES	// Hostage start location
+MHOST_2.hst				// Hostage actor file
+M1_H1.kit				// Hostage kit file
+
+	
+// Mission Limitations
+1						// All missions are valid
