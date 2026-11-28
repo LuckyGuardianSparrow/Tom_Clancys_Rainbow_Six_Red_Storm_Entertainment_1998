@@ -1,0 +1,40 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+3	// Number of landmarks
+
+0	"Basement"	"One interior and one exterior stair. Dangerous."
+1	"Entranceway"	"The only stairs up to the second floor are nearby. Beware of nearby rooms." 
+2	"Extraction Zone"	"Return all hostages here."
+
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+14	// Number of terrorists
+"OutsideA"	"Rebel"		"Patrolling back of house."
+"OutsideB"	"Rebel"		"Patrolling back of house."
+"FrontA"	"Rebel"		"Patrolling front porch."
+"FrontB"	"Rebel"		"Patrolling front porch."
+"Basement A"	"Rebel"		"Guarding entrance to cellar."
+"Basement B"	"Rebel"		"Guarding relief worker."
+"Patrol 2B"	"Rebel"		"Patrolling second floor."
+"Patrol 2A"	"Rebel"		"Guarding Dr. Winston."
+"Patrol 1A"	"Rebel"		"Patrolling first floor."
+"Patrol 1B"	"Rebel"		"Patrolling first floor."
+"spawn1"	"Rebel"		"Rebel encampment."
+"spawn2"	"Rebel"		"Rebel encampment."
+"spawn3"	"Rebel"		"Rebel encampment."
+"spawn4"	"Rebel"		"Rebel encampment."
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+2	// Number of hostages
+"M2H1"	"Dr. Winston"		"Guarded closely. Use extreme caution."
+"M2H2"	"Relief Worker"		"Guarded closely. Use extreme caution."
