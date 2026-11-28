@@ -1,0 +1,25 @@
+//-------------------------------------
+// header text for all equipment files
+//-------------------------------------
+20				// number of headers
+"None"
+"Demolitions Kit"
+"Electronics Kit"
+"Lockpick Kit"
+"Flashbang"
+"Frag Grenade"
+"Breaching Charge"
+"CAR-15"
+"M-16 A2"
+"HK MP5 A2"
+"HK MP5K-PDW"
+"HK MP5SD5"
+"Benelli M1"
+"HK .40 USP"
+"HK .40 USP-SD"
+"HK .45 MARK23"
+"HK .45 MARK23-SD"
+"Beretta 92FS 9mm"
+"Beretta 92FS 9mm-SD"
+"Heartbeat Sensor"
+
