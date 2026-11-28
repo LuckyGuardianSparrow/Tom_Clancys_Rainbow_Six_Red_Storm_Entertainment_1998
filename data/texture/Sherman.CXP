@@ -1,0 +1,416 @@
+//  Glass
+Material 15_greenglass_01bmp.bmp	colorkey 0 0 0	End
+Material 05_glass.bmp			colorkey 0 0 0	End
+Material 07_glass.bmp			colorkey 0 0 0	End
+Material 08_glass.bmp			colorkey 0 0 0	End
+Material 09_glass.bmp			colorkey 0 0 0	End
+Material 11_glass.bmp			colorkey 0 0 0	End
+Material 12_glass.bmp			colorkey 0 0 0	End
+Material 13_glass.bmp			colorkey 0 0 0	End
+Material 13_solarium_glass.bmp		colorkey 0 0 0	End
+Material 13_glass.bmp			colorkey 0 0 0	End
+Material glass.bmp			colorkey 0 0 0	End
+
+//  Training Levels
+Material bullet_hole_wood_2.bmp		colorkey 72 72 48	End
+Material hanging_light_grill_1.bmp	colorkey 0 0 0		End
+Material cargonet_3.bmp			colorkey 0 0 0		End
+Material treeline2.bmp			colorkey 0 0 0		End
+Material sheet.bmp			colorkey 0 0 0		End
+Material bedsprings.bmp			colorkey 0 0 0		End
+Material grass_side_view.bmp		colorkey 0 0 0		End
+Material 00_treeline_1.bmp		colorkey 96 128 144	End
+Material shrubline_1.bmp		colorkey 40 72 64	End
+
+//  M01	Embassy
+Material 01_planks.BMP			colorkey 64 16 16	End
+Material 01_chain.BMP			colorkey 224 224 160	End
+Material ladderrungs.bmp		colorkey 0 0 0		End
+Material wallhanging.bmp		colorkey 16 16 80	End
+Material 12_tsde1.bmp			colorkey 0 0 0		End
+Material flowers.bmp			colorkey 64 160 32	End
+Material flowersside4.BMP		colorkey 96 96 112	End
+Material flowersside5.BMP		colorkey 96 96 112	End
+Material flowerstop3.BMP		colorkey 88 88 96	End
+Material flowerstop.bmp			colorkey 88 88 96	End
+Material tfncy1.bmp			colorkey 32 16 16	End
+Material tablelegsdeco.bmp		colorkey 0 0 0		End
+Material fireescaperail.bmp		colorkey 0 0 0		End
+Material fireescapegrill.bmp		colorkey 0 0 0		End
+Material 01_vines_gazeebo_2.bmp		colorkey 88 120 88	End
+Material 01_vines_gazeebo_1.bmp		colorkey 88 120 88	End
+Material background128-3.BMP		colorkey 128 128 196	End
+Material bathcabinetfront.BMP		colorkey 184 184 184	End
+Material buildingposter.BMP		colorkey 128 128 192	End
+Material cabinetbottomdoor.bmp		colorkey 64 32 16	End
+Material cabinetbottom.BMP		colorkey 64 32 16	End
+Material cabinetdoor.BMP		colorkey 64 32 16	End
+Material cathedraltop.bmp		colorkey 128 136 176	End
+Material ceiling_rosette2_white.BMP	colorkey 255 255 255	End
+Material chairlegs.BMP			colorkey 0 0 0		End
+Material chandelier.BMP			colorkey 255 255 255	End
+Material endtableside.bmp		colorkey 16 0 0		End
+Material hedgelimbs.BMP			colorkey 0 0 0		End
+Material offchair_back.BMP		colorkey 64 72 168	End
+Material offchair_pedistal.BMP		colorkey 0 0 0		End
+Material offchair_wheel.BMP		colorkey 32 24 32	End
+Material Pianolgb.bmp			colorkey 48 48 48	End
+Material Pianolgs.bmp			colorkey 48 48 48	End
+Material Pnornd2.bmp			colorkey 48 48 48	End
+Material rail_turned1.BMP		colorkey 200 200 200	End
+Material Rail1.bmp			colorkey 200 200 200	End
+Material Railing2.bmp			colorkey 200 200 200	End
+Material rodiron2.BMP			colorkey 0 0 0		End
+Material Sheet2.bmp			colorkey 144 176 192	End
+Material Towertop.bmp			colorkey 128 128 196	End
+Material Tree2.bmp			colorkey 64 128 64	End
+Material Tree.bmp				colorkey 64 128 64	End
+Material chairback2.bmp			colorkey 64 32 16		End
+Material officechair_wheel.bmp	colorkey 32 24 32		End
+
+//  M02	Congo
+Material 02_treellimbs_4.bmp		colorkey 16 40 32		End
+Material treeline_thick_1(new2).bmp	colorkey 16 40 32		End
+Material 02_treelimbs_3(new2).bmp	colorkey 16 40 32		End
+Material 02_treetops_3(new2).bmp	colorkey 16 36 36		End
+Material 02_treeline_4.bmp		colorkey 64 88 88		End
+Material tree_single_branch_2.BMP	colorkey 88 88 48 	End
+Material tree_single_crown_2.BMP	colorkey 88 88 48		End
+Material new_treline_part_3.bmp		colorkey 16 40 32	End
+Material Tree_Limbs.bmp			colorkey 80 80 80		End
+Material treetop.bmp			colorkey 0 0 0		End
+Material branches.bmp			colorkey 72 56 56		End
+Material branchleaves02.bmp		colorkey 24 32 16		End
+Material leaf_wall_tuft2.bmp		colorkey 32 32 32		End
+Material ferns4.bmp			colorkey 40 48 40		End
+Material grass_clump.bmp		colorkey 0 0 0		End
+Material rail_metal_congo_1.bmp	colorkey 0 0 0		End
+Material crop_top.bmp			colorkey 0 0 0		End
+Material barbs.bmp			colorkey 0 0 0		End
+Material ground_plants.bmp		colorkey 40 48 40	End
+Material Congo_lantern(rugged)02.bmp	colorkey 0 0 0		End
+Material Congo_lantern(rugged)01.bmp	colorkey 0 0 0		End
+Material bedsprings.bmp			colorkey 0 0 0		End
+Material Fire_02.bmp			colorkey 104 16 16	End
+Material crappy_moon.bmp		colorkey 248 248 248 	End
+Material sp_fire_cycle_2.tga	colorkey 255 88 0	textureformat 0 4 4 4 4	End
+Material sp_fire_cycle_3.tga	colorkey 255 88 0	textureformat 0 4 4 4 4	End
+Material sp_fire_cycle_4.tga	colorkey 255 88 0	textureformat 0 4 4 4 4	End
+Material sp_fire_cycle_1.tga
+	colorkey 255 88 0 textureformat 0 4 4 4 4	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.1		// interval
+	3		// # of textures
+	sp_fire_cycle_2.tga
+	sp_fire_cycle_3.tga
+	sp_fire_cycle_4.tga
+End
+
+
+//  M03 OilRig
+Material 04_pipes_pvc_2.bmp		colorkey 24 32 32	End
+Material 04_pipes_pvc_1.bmp		colorkey 24 32 32	End
+Material 03_xbeam_hall_01.bmp		colorkey 128 128 128	End
+Material 03_rail_tower_01.bmp		colorkey 0 0 0		End
+Material 03_tower_01.bmp		colorkey 96 32 32	End
+Material 03_braces_tower_01.bmp		colorkey 32 32 32	End
+Material 03_brace_ladder_01.bmp		colorkey 0 0 0		End
+Material m03_rail_yelo_01.bmp
+	colorkey 64 64 0	
+End
+Material m03_floor_gril_yelo_02.bmp	
+	colorkey 64 64 0	
+End
+Material 10_turgid_Ocean_1.bmp
+//	scroll	1	0.003f	0.0f	
+//	animated
+//	1		// type (0 = cycle, 1 = oscillate)
+//	0.25	// interval
+//	3		// # of textures
+//	water_ocean_ani_2.bmp
+//	water_ocean_ani_3.bmp
+//	water_ocean_ani_4.bmp
+End
+
+//  M04 SunDevil
+Material 03_rail_metal_ornate_1.bmp	colorkey 0 0 0		End
+Material 11_cwb2.bmp			colorkey 0 0 0		End
+Material 02_fan_blade_01.BMP	      	colorkey 188 188 188 	End
+
+//  M05 Wonderworld
+Material moonlight2.bmp			colorkey 160 184 200	End
+Material 05_fence_metal_1.BMP		colorkey 80 96 96 	End
+Material 05_catwalkrails1.BMP		colorkey 0 0 0	 	End
+Material 05_catwalkfloor1.BMP		colorkey 0 0 0	 	End
+Material newboatsails1.BMP		colorkey 160 160 160	End
+Material hos2.BMP			colorkey 240 240 0 	End
+Material leaf2.BMP			colorkey 0 0 0	 	End
+Material 05_chain.BMP			colorkey 32 32 40 	End
+Material exposedframing1.BMP		colorkey 0 0 0	 	End
+Material bridge2.BMP			colorkey 0 0 0	 	End
+Material rope2.bmp			colorkey 128 80 0	End
+
+//  M06 Dam
+Material 16_lightblock01.bmp		colorkey 216 216 216	End
+Material doorhandle.bmp			colorkey 160 160 160	End
+Material backgrnd.bmp			colorkey 80 200 248	End
+Material back2.bmp			colorkey 220 248 248	End
+Material back1.bmp			colorkey 80 200 248	End
+Material blackpixel.bmp			colorkey 0 0 0		End
+Material pipes1.bmp			colorkey 0 0 0		End
+Material pipe1.bmp			colorkey 0 0 0		End
+Material pipes2.bmp			colorkey 0 0 0		End
+Material pipes.bmp			colorkey 0 0 0		End
+Material generatorrails1.bmp		colorkey 120 136 136	End
+Material chainfence.bmp			colorkey 0 0 0		End
+Material stopsign2.bmp			colorkey 180 0 0	End
+
+//  M07 Hotzone
+Material	sp_m7_spray_mist_2.tga	colorkey 112 104 184	textureformat 0 4 4 4 4	End
+Material	sp_m7_spray_mist_3.tga	colorkey 112 104 184	textureformat 0 4 4 4 4	End
+Material	sp_m7_spray_mist_4.tga	colorkey 112 104 184	textureformat 0 4 4 4 4	End
+Material sp_m7_spray_mist_1.tga
+	colorkey 112 104 184 textureformat 0 4 4 4 4	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.05		// interval
+	3		// # of textures
+	sp_m7_spray_mist_2.tga
+	sp_m7_spray_mist_3.tga
+	sp_m7_spray_mist_4.tga
+End
+Material firgidl.bmp		colorkey 255 255 255		End
+Material monkecg.bmp		colorkey 0 0 0			End
+Material monkecge.bmp		colorkey 0 0 0			End
+Material workgrat.bmp		colorkey 0 0 0			End
+Material 07_light_hanger.bmp	colorkey 80 80 80			End
+
+//  M08 Airport
+Material 08_vane_box_vanes.bmp		colorkey 0 0 0		End
+Material 08_Railing.bmp				colorkey 0 0 0		End
+Material 08_mngear.bmp				colorkey 0 0 0		End
+Material 08_nsegear.bmp				colorkey 0 0 0		End
+Material 08xtank.bmp				colorkey 0 0 0		End
+
+Material 08_propeller_2.tga	colorkey 104 104 104	textureformat 0 4 4 4 4	End
+Material 08_propeller_3.tga	colorkey 104 104 104	textureformat 0 4 4 4 4	End
+Material 08_propeller_1.tga
+	colorkey 104 104 104 textureformat 0 4 4 4 4	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.01		// interval
+	2		// # of textures
+	08_propeller_2.tga
+	08_propeller_3.tga
+End
+
+//  M09 Mint
+Material 09_buildings1.bmp		colorkey 224 224 248	End
+Material 09_atrium_rail.bmp		colorkey 0 0 0    	End
+Material 09_jail_Bars_lock_1.bmp	colorkey 16 48 56	End
+Material 09_jail_Bars_1.bmp		colorkey 16 48 56	End
+Material halbeam1.bmp			colorkey 0 0 0		End
+Material 09_whrhs_railing.bmp		colorkey 160 48 48	End
+Material 09_whrhs_railing_2.bmp	colorkey 160 48 48	End
+Material 09_metal_shelving_long.bmp	colorkey 0 0 0		End
+Material 09_symbol_ec_2.bmp		colorkey 24 72 124	End
+Material 09_treeline_1.bmp		colorkey 96 128 144	End
+Material 09_floor_grill_1.bmp		
+	colorkey 160 48 48	End
+Material 09_money_eurodollar_2.bmp
+	scroll 0 -0.45 0.0
+End
+Material 09_lights_production_1.bmp	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.25		// interval
+	1		// # of textures
+	09_lights_production_2.bmp
+End
+Material sp_marble_water_1.bmp	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.1		// interval
+	3		// # of textures
+	sp_marble_water_2.bmp
+	sp_marble_water_3.bmp
+	sp_marble_water_4.bmp
+End
+Material 09_water_pool_1.bmp	
+	animated
+	0		// type (0 = cycle, 1 = oscillate)
+	0.06		// interval
+	4		// # of textures
+	09_pool_1.bmp
+	09_pool_2.bmp
+	09_pool_3.bmp
+	09_pool_4.bmp
+End
+
+//  M10 Ship
+Material 10_background.bmp		colorkey 104 120 120	End
+Material radarequip1.bmp		colorkey 104 120 120	End
+Material 04_pipes_pvc_2.bmp		colorkey 24 32 32	End
+Material 04_pipes_pvc_1.bmp		colorkey 24 32 32	End
+Material 10_shorline_1.bmp		colorkey 72 80 96	End
+Material 15_light_bulb_white_02.bmp	colorkey 200 200 200	End
+Material 15_light_bulb_white.bmp	colorkey 200 200 200	End
+Material 10_beam_hole_yellow_1.bmp	colorkey 56 48 40	End
+Material 10_bulb_lite_red_01.bmp	colorkey 255 32 32	End
+Material 10_bulb_lite_red_02.bmp	colorkey 255 32 32	End
+Material 10_light_cage_01.bmp		colorkey 0 0 0 		End
+Material 10_light_cage_02.bmp		colorkey 0 0 0 		End
+Material 10_hose_wheel_1.bmp		colorkey 132 124 96	End
+Material 10_life_preserver_1.bmp	colorkey 136 136 120	End
+Material 10_lite_grill_01.bmp		colorkey 40 40 40  	End
+Material 10_rail_rusty_1.BMP		colorkey 0 0 0		End
+Material 10_frame_96_32_32.BMP		colorkey 96 32 32	End
+
+//  M11 Anne Lang
+Material 11_irongate.bmp		colorkey 0 0 0		End
+Material 11_hedgelimbs.bmp		colorkey 0 0 0		End
+Material 11_tree_small.bmp		colorkey 24 24 24	End
+Material 11_rail_turned1.bmp		colorkey 200 200 200	End
+Material 11_plant_ficas_1.bmp		colorkey 56 56 32 	End
+Material 11_treeline_1.bmp		colorkey 96 128 144	End
+Material 11_light_fixturearm32.bmp	colorkey 24 16 16		End
+Material 11_ceiling_rosette2.BMP	colorkey 255 255 255	End
+Material bathcabinetfront.BMP		colorkey 180 180 180	End
+Material 11_water_creek.bmp
+	scroll 0 0.25 0
+End
+Material 11_endt5.bmp		colorkey 0 0 0 		End
+
+//  M12 DeepMagic
+Material 12_bars.bmp			colorkey 0 0 0		End
+Material 12atr_wg1.bmp			colorkey 0 0 0		End
+Material nightsky2.bmp			colorkey 0 0 0		End
+Material skyline5.bmp			colorkey 0 0 0		End
+Material stall_divider.bmp		colorkey 0 0 0		End
+Material workgrat.bmp			colorkey 0 0 0		End
+Material elevatorrail.bmp		colorkey 0 0 0		End
+Material atrail.bmp			colorkey 0 0 0		End
+Material barbs.bmp			colorkey 0 0 0		End
+Material chainfence.bmp			colorkey 0 0 0		End
+Material transamerica.bmp		colorkey 8 0 40		End
+
+//  M13 LoneWolf
+Material 13_background1.bmp		colorkey 160 160 160	End
+Material constructionlightback.bmp	colorkey 128 160 184	End
+Material constructionlightbasebars.bmp	colorkey 160 160 128	End
+Material constructionlightfront.bmp	colorkey 128 160 184	End
+Material constructionlightside.bmp	colorkey 128 160 184	End
+Material constructionlightback.bmp	colorkey 128 160 184	End
+Material railing.bmp			colorkey 0 0 0		End
+Material sign_back.bmp			colorkey 0 0 0		End
+Material sign_back03.bmp		colorkey 0 0 0		End
+Material sign_kangaroo.bmp		colorkey 0 0 0		End
+Material sign_nopassing.bmp		colorkey 255 255 255	End
+Material sign_sharpdecline.bmp		colorkey 0 0 0		End
+Material sign_slipperyroad.bmp		colorkey 0 0 0		End
+Material sign_speed110.bmp		colorkey 0 0 0		End
+Material sign_wrongway.bmp		colorkey 0 0 0		End
+Material 13_water.bmp			scroll 0 0.0 0.15	End
+
+//  M14 Research Station
+Material 13_treeline_thick_1.bmp	colorkey 32 72 32 	End
+Material 13_leaf_wall.bmp		colorkey 32 32 32 	End
+Material 13_jungle_top.bmp		colorkey 96 104 64 	End
+Material 13_leaf_wall2.bmp		colorkey 16 32 24 	End
+Material 13_treeline_jungle_1.bmp	colorkey 32 72 32 	End
+Material 13_tree_top_parallax.bmp	colorkey 96 104 64 	End
+Material 13_tree_mid_parallax.bmp	colorkey 96 104 64 	End
+Material 13_tree_lower_parallax.bmp	colorkey 32 72 32 	End
+Material 13_railing_1.bmp		colorkey 120 136 136	End
+Material 13_ferns4.BMP			colorkey 40 48 40	End
+Material tower.bmp			colorkey 96 32 32	End
+Material m4_railing1.bmp		colorkey 0 0 0		End
+Material floor_grill_flat_1.bmp	colorkey 0 0 0		End
+Material 13_cargonet.bmp		colorkey 64 48 24 	End
+
+//  M15 Olympic Village
+Material 15_bio_bomb_wire_01.BMP	colorkey 32 32 32 	End
+Material 15_braces_ceiling_01.BMP	colorkey 18 0 0	 	End
+Material 15_metal_shelving_long.BMP	colorkey 0 0 0 		End
+Material 15_pipe_tile_crnr_01.BMP	colorkey 0 0 0	 	End
+Material 15_pipe_tile_strt_01.BMP	colorkey 0 0 0	 	End
+Material 15_pipe_tile_xing_01.BMP	colorkey 0 0 0	 	End
+Material 15_pipes_thin_1.BMP		colorkey 0 0 0	 	End
+Material "15_piping (strait).BMP"	colorkey 0 0 0	 	End
+Material 15_pipe_tile_crnr_01.BMP	colorkey 0 0 0	 	End
+Material 15_pipes_thin_2.BMP		colorkey 24 32 32 	End
+Material 15_pipes_thick_2.BMP		colorkey 24 32 32 	End
+Material 15_shelf_steel_01.BMP		colorkey 24 32 32 	End
+Material 15_chainfence_01.BMP		colorkey 40 40 40 	End
+Material 15_wheel_base_01.BMP		colorkey 0 0 0	 	End
+Material table_folding_legs_01.BMP	colorkey 48 32 0 	End
+Material table_folding_brace_01.BMP	colorkey 48 32 0 	End
+Material 15_wires_trans_01.BMP		colorkey 0 0 0 		End
+Material fireextinguisherdial.BMP	colorkey 120 16 16 	End
+
+//  M16 BioDome
+Material sunlight.bmp			colorkey 160 184 200	End
+Material 16_horizonlogo01.bmp		colorkey 32 32 32	End
+Material 16_suit.bmp			colorkey 196 196 196	End
+Material 16_securityrails1.bmp		colorkey 40 40 40	End
+Material benchbase.bmp			colorkey 0 0 0		End
+Material bigroomrails1.bmp		colorkey 120 136 136	End
+Material gratelight.bmp			colorkey 220 220 220	End
+Material 16_pipegrate.bmp		colorkey 0 0 0		End
+Material tunneltruss.bmp		colorkey 64 64 80	End
+Material 06_300grill.bmp		colorkey 0 0 0		End
+Material 16_catwalkrails1.bmp		colorkey 40 48 48	End
+Material 16_end_trus_frame_1.bmp	colorkey 96 32 32	End
+Material 16_lightrack1.bmp		colorkey 40 40 40	End
+Material 16_treeline1-2.bmp		colorkey 40 64 64	End
+Material 16_treetop2.bmp		colorkey 40 64 64	End
+Material 16_treelimbs4.bmp		colorkey 40 64 64	End
+Material 16_jungletreeline.bmp		colorkey 40 64 64	End
+Material 16_jungletreelinetrim.bmp	colorkey 40 64 64	End
+Material tunnelglass.tga		colorkey 80 120 160 textureformat 0 4 4 4 4	End
+Material 16_pipes.bmp			colorkey 0 0 0		End
+Material 16_pipe1.bmp			colorkey 0 0 0		End
+
+//  Weapons
+Material ak_barrel_1.bmp		colorkey 0 0 0 			End
+Material m16a2_topsight_1_64.bmp	colorkey 48 56 56			End
+Material m16a2_foresight_1_64.bmp	colorkey 48 56 56			End
+Material car-15_topsight_64.bmp	colorkey 0 0 0			End
+Material uzi_site_rear_1_16.bmp	colorkey 48 48 48			End
+Material uzi_site_for_1_8.bmp		colorkey 48 48 48			End
+Material rangerover_wheel.bmp		colorkey 80 80 80			End
+Material suspension.bmp			colorkey 0 0 0			End
+Material rr_suspension.bmp		colorkey 0 0 0			End
+Material "wheel face.tga"		colorkey 56 40 40 textureformat 0 4 4 4 4	End
+Material "wheel face.bmp"		colorkey 56 40 40			End
+Material wheel_face.bmp			colorkey 56 40 40			End
+
+//  Special Effects
+Material blood_pool_1.BMP			colorkey 120 16 16 	End
+Material blooddroplet.bmp			colorkey 240 0 0	End
+Material bullet_hole_simple_1.BMP		colorkey 128 128 128 	End
+Material sp_metal_hit_1.bmp			colorkey 160 144 144	End
+Material sp_wood_hit_1.bmp			colorkey 112 96 64 	End
+Material door_charge.bmp			colorkey 0 0 0	 	End
+Material mussle_flash_front.tga		colorkey 240 232 216 textureformat 0 4 4 4 4	End
+Material mussle_flash_side.tga		colorkey 240 232 216 textureformat 0 4 4 4 4	End
+Material sparks1.bmp		        	colorkey 224 192 136	End
+Material breach_charge.bmp			colorkey 0  0  0	End
+Material sp_flicker_flash2tga.tga		colorkey 248 192 80 	textureformat 0 4 4 4 4	End
+Material smoke2.tga				colorkey 128 128 112	textureformat 0 4 4 4 4	End
+Material sp_fire_grenade_cycle_1.tga		textureformat 0 4 4 4 4	End
+Material sp_fire_grenade_cycle_bott.tga		textureformat 0 4 4 4 4	End
+Material 01_light_flare_streetlight_1.TGA	textureformat 0 4 4 4 4	End
+Material reticule.bmp				colorkey 0 0 0		End
+Material reticuleCenter.bmp			colorkey 0 0 0		End
+Material shadow2.tga				textureformat 0 4 4 4 4		colorkey 248 248 248	End
+
+//  Map Icons
+Material stairdn.bmp			colorkey 57 130 151 	End
+Material stairup.bmp			colorkey 57 130 151 	End
+Material ladderUp.bmp			colorkey 57 130 151 	End
+Material ladderDn3.bmp			colorkey 57 130 151 	End
+
+//  Characters
+Material breach_glass.bmp		colorkey 0 0 0		End
