@@ -1,0 +1,10 @@
+//-------------------------------------
+// Shell Text for Tutorial Menu Widget
+//-------------------------------------
+"LOAD TUTORIAL"
+"OPTIONS"
+"CANCEL"
+"OK"
+"TUTORIALS"
+"GROUPINGS"
+"TUTORIALS"
