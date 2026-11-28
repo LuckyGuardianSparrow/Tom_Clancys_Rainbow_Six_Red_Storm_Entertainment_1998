@@ -1,0 +1,53 @@
+//-----------------------------------------------------------
+//-- Landmarks ----------------------------------------------
+//-----------------------------------------------------------
+// Format <Integer> Id	<String> name <String>	Description
+
+9	// Number of landmarks
+
+0	"Computer Terminal"	"Controls the virus release.  Deactivate before attempting to disarm virus bombs."
+1	"Virus Bomb"		"Consists of containment vessels, a timing mechanism, and a high-frequency sonic vaporizer.  Must be disarmed within 30 seconds of computer deactivation."
+2	"Virus Bomb"		"Consists of containment vessels, a timing mechanism, and a high-frequency sonic vaporizer.  Must be disarmed within 30 seconds of computer deactivation."
+3	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+4	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+5	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+6	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+7	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+8	"Alarm Switch"	"Can be used by guards to raise the alarm if the team is detected.  This will result in virus release."
+	
+//-----------------------------------------------------------
+//-- Terrorists ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+16	// Number of terrorists
+"Sewer1"	"Sewer Guard"		"Patroling sewer entrances."
+"Sewer2"	"Sewer Guard"		"Patroling sewer entrances."
+"Patrol1Q1"	"Patrol Guard"		"Blue section guard."
+"Guard1Q1"	"Guard"			"Blue section guard."
+"Patrol2Q1"	"Patrol Guard"		"Blue section guard."
+"Patrol1Q2"	"Patrol Guard"		"Yellow section guard."
+"Guard1Q2"	"Guard"			"Yellow section guard."
+"Patrol1Q3"	"Patrol Guard"		"White section guard."
+"Patrol2Q3"	"Patrol Guard"		"White section guard."
+"Guard1Q3"	"Guard"			"White section guard."
+"Patrol1Q4"	"Patrol Guard"		"Green section guard."
+"Patrol1Q0"	"Patrol Guard"		"Central guard."
+"Patrol2Q0"	"Patrol Guard"		"Central guard."
+"PatrolM1"	"Patrol Guard"		"Watch commander."
+"PatrolM2"	"Patrol Guard"		"Watch commander."
+"PatrolM3"	"Patrol Guard"		"Watch commander."
+
+
+//-----------------------------------------------------------
+//-- Hostages ---------------------------------------------
+//-----------------------------------------------------------
+// Format <token> 	<Localized name>	<description>
+
+5	// Number of hostages
+"Janitor1"	"Staff"			"Village staff member."
+"Janitor2"	"Staff"			"Village staff member."
+"Janitor3"	"Staff"			"Village staff member."
+"Janitor4"	"Staff"			"Village staff member."
+"Janitor5"	"Staff"			"Village staff member."
+
