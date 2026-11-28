@@ -1,0 +1,33 @@
+killhouse_2story.map
+M00
+m00_killhouse_2story.mis
+1
+"TeamMember0" "Arnavisca, Santiago" 0 arnavisf.bmp Arnavisc.act ai 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"m00_killhouse_2story.mis"
+
+1
+
+0
+1
+leader 33063 32787 32445.8
+216
+"Deliberate Engage" 
+1
+MoveTo 33063 32787 32445.8 0
+
