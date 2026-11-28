@@ -1,0 +1,61 @@
+//---------------------------------
+// Names of missions used in game
+// (here for localization purposes
+//---------------------------------
+42
+// default
+"Unknown Mission"			"00.00.00 0000       UNKNOWN"
+// 1 through 16
+"M01 Operation: Steel Wind"		"02.07.00 1700        LONDON"
+"M02 Operation: Cold Thunder"		"04.15.00 0200         CONGO"
+"M03 Operation: Angel Wire"		"06.25.00 0530     NORTH SEA"
+"M04 Operation: Sun Devil"		"08.03.00 0630        BRAZIL"
+"M05 Operation: Ghost Dance"		"08.27.00 1830     BARCELONA"
+"M06 Operation: Blue Sky"		"09.05.00 1400       HUNGARY"
+"M07 Operation: Fire Walk"		"09.10.00 0300         IDAHO"
+"M08 Operation: Winter Hawk"		"09.10.00 0600         IDAHO"
+"M09 Operation: Red Wolf"		"09.13.00 1500      BRUSSELS"
+"M10 Operation: Razor Ice"		"09.19.00 2300   SOUTHAMPTON"
+"M11 Operation: Yellow Knife"		"09.23.00 0200    ALEXANDRIA"
+"M12 Operation: Deep Magic"		"09.26.00 0400 SAN FRANCISCO"
+"M13 Operation: Lone Fox"		"09.30.00 1900     AUSTRALIA"
+"M14 Operation: Black Star"		"09.30.00 1000        BRAZIL"
+"M15 Operation: Wild Arrow"		"10.01.00 0300        SYDNEY"
+"M16 Operation: Mystic Tiger"		"10.01.00 0600        BRAZIL"
+// Fire and Movement ... 17 through 22
+"Shooting Range I"			"11.04.99 0630      HEREFORD"
+"Shooting Range II"			"11.04.99 0630      HEREFORD"
+"Obstacle Course"			"11.04.99 0630      HEREFORD"
+"Grenade Practice"			"11.04.99 0630      HEREFORD"
+"Door Breaching"			"11.04.99 0630      HEREFORD"
+"Fire and Movement"			"11.04.99 0630      HEREFORD"
+// Room Clearing ... 23 through 28
+"Single Room I"				"11.04.99 0630      HEREFORD"
+"Single Room II"			"11.04.99 0630      HEREFORD"
+"Single Room III"			"11.04.99 0630      HEREFORD"
+"Double Room I"				"11.04.99 0630      HEREFORD"
+"Double Room II"			"11.04.99 0630      HEREFORD"
+"Double Room III"			"11.04.99 0630      HEREFORD"
+// Hostage Rescue ... 29 through 31
+"Office I"   				"11.04.99 0630      HEREFORD"	
+"Office II"				"11.04.99 0630      HEREFORD"
+"Office III"				"11.04.99 0630      HEREFORD"
+"Two Story I"  				"11.04.99 0630      HEREFORD"	
+"Two Story II"			 	"11.04.99 0630      HEREFORD"
+"Two Story III"				"11.04.99 0630      HEREFORD"
+// Open Training
+"Shooting Range"			"11.04.99 0630      HEREFORD"
+"Demolitions"				"11.04.99 0630      HEREFORD"
+"City Street"				"11.04.99 0630      HEREFORD"
+"Single Room"				"11.04.99 0630      HEREFORD"
+"Double Room"				"11.04.99 0630      HEREFORD"
+"Office"				"11.04.99 0630      HEREFORD"
+"Two Story"				"11.04.99 0630      HEREFORD"
+
+
+
+
+
+
+
+
