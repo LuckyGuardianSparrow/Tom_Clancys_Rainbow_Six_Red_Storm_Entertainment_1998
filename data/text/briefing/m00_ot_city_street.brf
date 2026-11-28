@@ -1,0 +1,15 @@
+//------------------------------
+// Briefing Data 
+//------------------------------
+37				// position of name and time-stamp in localization file
+3				// number of mission-specific pictures
+"m00_1.bmp"
+"m00_2.bmp"
+"m00_3.bmp"
+"m00_ot_city_street.mis"	// objective text
+1				// number of briefs
+// mission orders
+"" 				// name of briefer
+""				// picture of briefer
+"m00_ot_city_street.txt"		// briefer's text
+""				// briefer's audio
