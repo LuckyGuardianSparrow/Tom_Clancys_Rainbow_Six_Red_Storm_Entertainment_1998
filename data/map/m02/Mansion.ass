@@ -1,0 +1,87 @@
+AMBIENT_LOOPS
+  l_ejngnt.wav
+    32 35
+    18 35
+    27 35
+    33 35
+    17 40
+    20 50
+    35 45
+    11 45
+    12 35
+    13 35
+    14 50
+    16 40
+    19 35
+    22 50
+    15 45
+    28 45
+    29 40
+    25 40
+    26 35
+    30 40
+    31 50
+    21 40
+    50 60
+    55 45
+    36 45
+    51 65
+    53 55
+    54 55
+    52 55
+AMBIENT_SPOT_SOUNDS
+  50 3 8
+    a_jbird1.wav 35 50
+    a_jbird2.wav 25 40
+    a_jfrog1.wav 40 50
+    a_jfrog2.wav 40 50
+    a_jbug1.wav 50 60
+    a_jbug2.wav 50 60
+    a_jmnk1.wav 35 45
+    a_jmnk2.wav 30 40
+  36 2 5
+    a_rtsq1.wav 20 35
+    a_rtsq2.wav 25 40
+    a_rtsc1.wav 35 55
+    a_rtsc2.wav 35 55
+  51 3 8
+    a_jbird1.wav 35 50
+    a_jbird2.wav 25 40
+    a_jfrog1.wav 40 50
+    a_jfrog2.wav 40 50
+    a_jbug1.wav 50 60
+    a_jbug2.wav 50 60
+    a_jmnk1.wav 35 45
+    a_jmnk2.wav 30 40
+  53 3 8
+    a_jbird1.wav 35 50
+    a_jbird2.wav 25 40
+    a_jfrog1.wav 40 50
+    a_jfrog2.wav 40 50
+    a_jbug1.wav 50 60
+    a_jbug2.wav 50 60
+    a_jmnk1.wav 35 45
+    a_jmnk2.wav 30 40
+  54 3 8
+    a_jbird1.wav 35 50
+    a_jbird2.wav 25 40
+    a_jfrog1.wav 40 50
+    a_jfrog2.wav 40 50
+    a_jbug1.wav 50 60
+    a_jbug2.wav 50 60
+    a_jmnk1.wav 35 45
+    a_jmnk2.wav 30 40
+  52 3 8
+    a_jbird1.wav 35 50
+    a_jbird2.wav 25 40
+    a_jfrog1.wav 40 50
+    a_jfrog2.wav 40 50
+    a_jbug1.wav 50 60
+    a_jbug2.wav 50 60
+    a_jmnk1.wav 35 45
+    a_jmnk2.wav 30 40
+AMBIENT_3D_SOUNDS
+  1  l_fire.wav  36660.3  32180  35360.2  100
+  0
+  300  2500
+end
