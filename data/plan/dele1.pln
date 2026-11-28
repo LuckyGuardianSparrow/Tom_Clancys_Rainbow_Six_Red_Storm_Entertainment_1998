@@ -1,0 +1,33 @@
+M01.map
+M01
+m01.mis
+1
+"TeamMember0" "Mafra, Delean" 5 deleanf.bmp Delean.act avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-M-16A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_m16.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"frag.eq"        3
+"lock.eq"        1
+
+"m01.mis"
+
+1
+
+0
+1
+leader 29446.5 32167 34422
+69
+"Deliberate Engage" 
+1
+MoveTo 29446.5 32167 34422 0
+
