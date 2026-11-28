@@ -1,0 +1,123 @@
+killhouse_office.map
+M00
+m00_ot_office.mis
+4
+"TeamMember0" "RESERVE1" 20 Reservef.bmp RsrvAslt.rsv avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember1" "RESERVE2" 21 Reservef.bmp RsrvAslt.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember2" "RESERVE3" 22 Reservef.bmp RsrvAslt.rsv ai 0 2 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"TeamMember3" "RESERVE4" 23 Reservef.bmp RsrvAslt.rsv ai 0 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5-A2"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5.wpn"        5
+"Secondary"        "sw_45.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"flashbng.eq"        3
+
+"m00_ot_office.mis"
+
+1
+
+0
+4
+leader member member member 33371 32787 32173.2
+254
+"Deliberate Clear" 
+40
+MoveTo 33371 32787 32173.2 0
+MoveTo 33367 32787 32267 1
+MoveTo 33367 32787 32367 1
+MoveTo 33289.6 32787 32830.9 0
+MoveTo 33267 32787 32867 1
+MoveTo 33167 32787 32867 1
+MoveTo 32105.5 32787 32830.9 0
+MoveTo 32157 32787 32767 1
+MoveTo 32157 32787 32667 1
+MoveTo 32068.3 32787 32434.1 0
+MoveTo 32196 32787 32420.6 0
+MoveTo 32157 32787 32667 1
+MoveTo 32157 32787 32767 1
+MoveTo 32125.9 32787 32951.8 0
+MoveTo 32658.9 32787 32951.8 0
+ChangeSOP "Deliberate Escort" 
+MoveTo 32667 32787 32967 1
+MoveTo 32667 32787 33067 1
+MoveTo 32605.3 32787 33076.3 0
+MoveTo 32734.9 32787 33139.9 0
+MoveTo 32700.5 32787 33303.3 0
+MoveTo 32484 32787 33303.3 0
+MoveTo 32476.8 32787 33092.1 0
+MoveTo 32667 32787 33067 1
+MoveTo 32667 32787 32967 1
+MoveTo 32685.5 32787 32921.3 0
+MoveTo 32568.5 32787 32757.2 0
+MoveTo 32557 32787 32767 1
+MoveTo 32557 32787 32667 1
+MoveTo 32509 32787 32434.1 0
+MoveTo 32729.3 32787 32434.1 0
+MoveTo 32557 32787 32667 1
+MoveTo 32557 32787 32767 1
+MoveTo 32523.8 32787 32860.8 0
+MoveTo 32057 32787 32867 1
+MoveTo 31957 32787 32867 1
+MoveTo 31893.1 32787 32816.1 0
+MoveTo 31857 32787 32367 1
+MoveTo 31857 32787 32267 1
+MoveTo 31856.6 32787 32160.7 0
+
