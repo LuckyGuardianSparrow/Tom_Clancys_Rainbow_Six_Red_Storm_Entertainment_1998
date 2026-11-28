@@ -1,0 +1,10 @@
+//------------------------------------------------
+// Header text for primary weapons in kit screen
+//------------------------------------------------
+6				// number of items
+"HK MP5-A2"
+"HK MP5SD5"
+"HK MP5K-PDW"
+"CAR-15"
+"M-16A2"
+"Benelli M1 Tactical 12-Guage"
