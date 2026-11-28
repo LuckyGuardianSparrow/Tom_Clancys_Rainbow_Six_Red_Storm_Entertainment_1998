@@ -1,0 +1,160 @@
+m06.map
+M06
+m06.mis
+8
+"TeamMember0" "Beckenbauer, Lars" 1 beckenbf.bmp Beckenba.act ai 0 2 0 
+"TEAM MEMBER"
+"Urban Breach-Benelli M1 Tactical 12-Guage"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_shotgun.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"        1
+"demo.eq"        1
+"frag.eq"        3
+
+"TeamMember1" "McAllen, Roger" 11 mcallenf.bmp McAllen.act ai 1 2 0 
+"TEAM MEMBER"
+"Urban Breach-Benelli M1 Tactical 12-Guage"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_shotgun.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"        1
+"demo.eq"        1
+"frag.eq"        3
+
+"TeamMember2" "Morris, Gerald" 12 morrisf.bmp Morris.act ai 1 3 0 
+"TEAM MEMBER"
+"Urban Breach-Benelli M1 Tactical 12-Guage"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_shotgun.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_breach_a"
+"grey_breach_b"
+"grey_breach_c"
+3
+"heavy_hrt.eq"        1
+"demo.eq"        1
+"frag.eq"        3
+
+"TeamMember3" "Yacoby, Ayana" 19 yacobyf.bmp Yacoby.act ai 0 1 0 
+"TEAM MEMBER"
+"Urban Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_light_a"
+"grey_light_b"
+"grey_light_c"
+3
+"light_hrt.eq"        1
+"flashbng.eq"        3
+"hbsensor.eq"        1
+
+"TeamMember4" "Chavez, Ding" 4 chavezf.bmp Chavez.act avatar 0 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember5" "Arnavisca, Santiago" 0 arnavisf.bmp Arnavisc.act ai 1 0 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember6" "Bogart, Daniel" 2 bogartf.bmp Bogart.act ai 0 3 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"TeamMember7" "Raymond, Renee" 15 raymondf.bmp Raymond.act ai 1 1 0 
+"TEAM MEMBER"
+"Urban Medium-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"grey_medium_a"
+"grey_medium_b"
+"grey_medium_c"
+3
+"medium_hrt.eq"        1
+"flashbng.eq"        3
+"frag.eq"        3
+
+"m06.mis"
+
+2
+
+0
+4
+leader member member member 48032.9 33857 19761.3
+220
+"Deliberate Engage" 
+1
+MoveTo 48032.9 33857 19761.3 0
+
+1
+4
+leader member member member 47725.3 33857 20020.6
+220
+"Deliberate Engage" 
+1
+MoveTo 47725.3 33857 20020.6 0
+
