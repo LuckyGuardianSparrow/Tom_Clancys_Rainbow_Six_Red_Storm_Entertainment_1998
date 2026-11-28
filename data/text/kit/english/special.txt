@@ -1,0 +1,14 @@
+//---------------------------------------------
+// Header text for special items in kit screen
+//---------------------------------------------
+10				// number of items
+"Empty"
+"Demolitions Kit"
+"Electronics Kit"
+"Lockpick Kit"
+"Frag Grenades"
+"Flashbangs"
+"Door Charges"
+"Primary Mag"
+"Secondary Mags"
+"Heartbeat Sensor"
