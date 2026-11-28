@@ -1,0 +1,438 @@
+m09.map
+M09
+m09.mis
+8
+"TeamMember0" "RESERVE1" 45 Reservef.bmp RsrvRecn.rsv ai 0 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember1" "RESERVE2" 46 Reservef.bmp RsrvRecn.rsv ai 0 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember2" "RESERVE3" 47 Reservef.bmp RsrvRecn.rsv ai 1 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember3" "RESERVE4" 48 Reservef.bmp RsrvRecn.rsv ai 1 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember4" "RESERVE5" 49 Reservef.bmp RsrvRecn.rsv ai 2 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember5" "RESERVE6" 50 Reservef.bmp RsrvRecn.rsv ai 2 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember6" "RESERVE7" 51 Reservef.bmp RsrvRecn.rsv avatar 3 0 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"TeamMember7" "RESERVE8" 52 Reservef.bmp RsrvRecn.rsv ai 3 1 0 
+"TEAM MEMBER"
+"Black Light-HK MP5SD5"
+"none.bmp"
+"dummy.txt"
+"Primary"        "pw_mp5sd.wpn"        5
+"Secondary"        "sw_45sd.wpn"        3
+"team_hrt"
+3
+"black_light_a"
+"black_light_b"
+"black_light_c"
+3
+"light_black.eq"        1
+"hbsensor.eq"        1
+"frag.eq"        3
+
+"m09.mis"
+
+4
+
+0
+2
+leader member 28590.8 32717 33790.4
+112
+"Blitz Clear" 
+138
+MoveTo 28590.8 32717 33790.4 0
+MoveTo 29567 32777 31317 1
+MoveTo 29667 32777 31317 1
+MoveTo 29967 32777 31317 1
+MoveTo 30067 32777 31317 1
+MoveTo 30117.1 32777 31322.1 0
+MoveTo 30053.3 32777 31767 1
+MoveTo 29768.5 32777 32062.8 0
+MoveTo 30067 32777 31753.2 1
+MoveTo 30235.1 32777 30476.5 0
+MoveTo 29853.4 32777 30780.2 0
+MoveTo 31411.1 32837 31268.3 0
+MoveTo 31450.8 32837 30967 1
+MoveTo 31683.5 32837 30574.9 0
+MoveTo 31685.8 32837 32095.3 0
+MoveTo 30267 32777 32480.7 1
+MoveTo 30257 32777 32667 1
+MoveTo 30257 32777 32767 1
+MoveTo 30477 32777 32880.8 1
+MoveTo 30568.8 32777 33374.1 0
+MoveTo 30361.9 32777 33474.5 0
+MoveTo 30477 32777 32973.3 1
+MoveTo 30463.2 32777 32867 1
+MoveTo 30257 32777 32767 1
+MoveTo 30257 32777 32667 1
+MoveTo 30232.8 32777 32594 0
+MoveTo 29977 32777 32667 1
+MoveTo 29977 32777 32767 1
+MoveTo 29767 32777 32880.8 1
+MoveTo 29726.1 32777 33360 0
+MoveTo 29916.8 32777 33360 0
+MoveTo 29714.5 32777 32882.1 0
+MoveTo 29977 32777 32767 1
+MoveTo 29977 32777 32667 1
+MoveTo 30099.8 32777 32402.8 0
+MoveTo 30457 32777 30167 1
+MoveTo 30457 32777 30067 1
+MoveTo 29777 32777 29953.3 1
+MoveTo 29724.4 32777 29522 0
+MoveTo 29752.5 32777 29987.6 0
+MoveTo 30457 32777 30067 1
+MoveTo 30457 32777 30167 1
+MoveTo 30573.4 32777 30332.7 0
+MoveTo 30777 32777 30167 1
+MoveTo 30777 32777 30067 1
+MoveTo 31267 32777 29953.3 1
+MoveTo 31225 32777 29278.5 0
+MoveTo 30861.6 32777 29186.8 0
+MoveTo 30864.6 32777 29697.8 0
+MoveTo 31267 32777 29860.8 1
+MoveTo 31308.8 32777 29956.1 0
+MoveTo 30777 32777 30067 1
+MoveTo 30777 32777 30167 1
+MoveTo 30736.4 32777 30471.6 0
+MoveTo 31477 32837 30153.2 1
+MoveTo 31622 32837 29707 1
+MoveTo 31622 32837 29607 1
+MoveTo 31717 32837 29577 1
+MoveTo 31717 32877 29477 1
+MoveTo 31727 32997 29307 1
+MoveTo 31727 33037 29207 1
+MoveTo 31727 33037 29207 0
+MoveTo 31527 33037 29207 1
+MoveTo 31527 33077 29307 1
+MoveTo 31527 33217 29507 1
+MoveTo 31527 33257 29607 1
+MoveTo 31527 33257 29607 0
+MoveTo 31622 33257 29607 1
+MoveTo 31622 33257 29707 1
+MoveTo 31477 33257 29957 1
+MoveTo 31377 33257 29957 1
+MoveTo 30930.9 33257 29782.2 0
+MoveTo 31377 33257 29957 1
+MoveTo 31477 33257 29957 1
+MoveTo 31427 33257 30067 1
+MoveTo 31463.2 33257 30167 1
+MoveTo 30457 33257 30167 1
+MoveTo 30457 33257 30067 1
+MoveTo 30278.2 33257 29644.5 0
+MoveTo 30457 33257 30067 1
+MoveTo 30457 33257 30167 1
+MoveTo 30356.5 33257 30438.1 0
+MoveTo 30267 33257 30317 1
+MoveTo 30167 33257 30317 1
+MoveTo 29987.9 33257 30490.6 0
+MoveTo 29757 33257 30827 1
+MoveTo 29757 33257 30927 1
+MoveTo 29767.2 33257 31691.6 0
+MoveTo 29767 33257 32017 1
+MoveTo 29767 33257 32117 1
+MoveTo 29737.5 33257 32428.9 0
+MoveTo 29977 33257 32667 1
+MoveTo 29977 33257 32767 1
+MoveTo 29767 33257 32880.8 1
+MoveTo 29705.8 33257 33175.4 0
+MoveTo 29767 33257 32973.3 1
+MoveTo 29780.7 33257 32867 1
+MoveTo 29977 33257 32767 1
+MoveTo 29977 33257 32667 1
+MoveTo 30257 33257 32667 1
+MoveTo 30257 33257 32767 1
+MoveTo 30477 33257 32880.8 1
+MoveTo 30444.3 33257 33175.4 0
+MoveTo 30477 33257 32973.3 1
+MoveTo 30463.2 33257 32867 1
+MoveTo 30257 33257 32767 1
+MoveTo 30257 33257 32667 1
+MoveTo 30347.1 33257 31893.5 0
+MoveTo 30374 33257 32123.8 1
+MoveTo 30777 33257 32467 1
+MoveTo 30777 33257 32567 1
+MoveTo 30900.3 33257 33079.4 0
+MoveTo 31377 33257 33457 1
+MoveTo 31477 33257 33457 1
+MoveTo 31684.9 33257 33437.6 0
+MoveTo 31707 33257 33217 1
+MoveTo 31707 33257 33117 1
+MoveTo 31707 33257 32727 1
+MoveTo 31707 33257 32627 1
+MoveTo 31708.3 33257 32308.4 0
+MoveTo 31467 33257 32407 1
+MoveTo 31367 33257 32407 1
+MoveTo 30887.3 33257 32289.8 0
+MoveTo 31367 33257 32407 1
+MoveTo 31467 33257 32407 1
+MoveTo 31707 33257 32627 1
+MoveTo 31707 33257 32727 1
+MoveTo 31767 33257 32917 1
+MoveTo 31867 33257 32917 1
+MoveTo 32953.1 33257 32959.1 0
+MoveTo 32757 33257 32717 1
+MoveTo 32757 33257 32617 1
+MoveTo 32404.9 33257 32497.3 0
+MoveTo 32809.1 33257 32443.2 0
+MoveTo 32172 33257 31978.3 1
+MoveTo 32020.8 33257 30619.2 0
+MoveTo 32183.5 33257 30298.6 0
+MoveTo 32827 33257 30285.8 0
+
+1
+2
+leader member 28644 32727 34162
+68
+"Deliberate Engage" 
+35
+MoveTo 28644 32727 34162 0
+MoveTo 34084.8 32717 33576 0
+MoveTo 34037 32717 33217 1
+MoveTo 34037 32717 33117 1
+MoveTo 34123.4 32717 32816.8 0
+MoveTo 34037 32717 32467 1
+MoveTo 34037 32717 32367 1
+MoveTo 34351 32717 31407.6 0
+MoveTo 34735.8 32837 30409.3 0
+MoveTo 34167 32837 29917 1
+MoveTo 34167 32837 29817 1
+MoveTo 33943.7 32837 29392.9 0
+MoveTo 33573.2 32837 29547 1
+MoveTo 32829.1 32837 29593.8 0
+MoveTo 32807.7 32837 32220.2 0
+MoveTo 32712.9 32837 32137 1
+MoveTo 32426.7 32837 32123.2 1
+MoveTo 32226.7 32837 32123.3 1
+MoveTo 32083.2 32837 31297 1
+MoveTo 31927 32837 31297 1
+MoveTo 31927 32877 31397 1
+MoveTo 31927 33217 31887 1
+MoveTo 31927 33257 31987 1
+MoveTo 31927 33257 31987 0
+MoveTo 31954.4 33257 32332.9 0
+MoveTo 32238.5 33257 32317.2 0
+ChangeSOP "Blitz Clear" 
+MoveTo 33690.8 33257 32348.7 0
+MoveTo 33767 33257 30237 1
+MoveTo 33767 33257 30137 1
+MoveTo 33690.5 33257 30016 0
+MoveTo 32241.3 33257 30016 0
+MoveTo 33152.8 33257 29741.6 0
+MoveTo 33697.6 33257 29843.9 0
+MoveTo 33778.1 33257 30153.7 0
+
+2
+2
+leader member 28661.7 32727 34632.1
+68
+"Deliberate Engage" 
+70
+MoveTo 28661.7 32727 34632.1 0
+MoveTo 34885.4 32717 33890.5 0
+MoveTo 34037 32717 33217 1
+MoveTo 34037 32717 33117 1
+MoveTo 34898.4 32717 32803 0
+MoveTo 35487 32717 32467 1
+MoveTo 35487 32717 32367 1
+MoveTo 35482.7 32717 31744.2 0
+MoveTo 34167 32837 29917 1
+MoveTo 34167 32837 29817 1
+MoveTo 34143.2 32837 29807 1
+MoveTo 33867 32837 29820.8 1
+MoveTo 33599.5 32837 30207.2 0
+MoveTo 33617 32837 32637 1
+MoveTo 33617 32837 32737 1
+MoveTo 33536.4 32837 32935 0
+MoveTo 32767 32837 33057 1
+MoveTo 32667 32837 33057 1
+MoveTo 32267 32837 32797 1
+MoveTo 32167 32837 32797 1
+MoveTo 31903.1 32837 32952.4 0
+MoveTo 31867 32837 32927 1
+MoveTo 31767 32837 32927 1
+MoveTo 31647.6 32837 32984.1 0
+MoveTo 31477 32837 32917 1
+MoveTo 31377 32837 32917 1
+MoveTo 30925.8 32837 32770.1 0
+MoveTo 31377 32837 32917 1
+MoveTo 31477 32837 32917 1
+MoveTo 31477 32837 33457 1
+MoveTo 31377 32837 33457 1
+MoveTo 30999.8 32837 33347 0
+MoveTo 31377 32837 33457 1
+MoveTo 31477 32837 33457 1
+MoveTo 31767 32837 33372 1
+MoveTo 31867 32837 33372 1
+MoveTo 31897 32837 33467 1
+MoveTo 31997 32877 33467 1
+MoveTo 32167 32997 33467 1
+MoveTo 32267 33037 33467 1
+MoveTo 32267 33037 33467 0
+MoveTo 32267 33037 33277 1
+MoveTo 32167 33077 33277 1
+MoveTo 31967 33217 33277 1
+MoveTo 31867 33257 33277 1
+MoveTo 31867 33257 33277 0
+MoveTo 31828.8 33257 33455 0
+MoveTo 31867 33257 33372 1
+MoveTo 31767 33257 33372 1
+MoveTo 31707 33257 33217 1
+MoveTo 31707 33257 33117 1
+MoveTo 31767 33257 32917 1
+MoveTo 31867 33257 32917 1
+MoveTo 32757 33257 32717 1
+MoveTo 32757 33257 32617 1
+MoveTo 32883.7 33257 30336.8 1
+MoveTo 33137.5 33257 30217.1 0
+MoveTo 33604.9 33257 30245.3 0
+MoveTo 33606.5 33257 30662.5 0
+MoveTo 33709.6 33257 30273.8 0
+ChangeSOP "Blitz Clear" 
+UseInventoryItem "Flashbang"
+MoveTo 33767 33257 30237 1
+MoveTo 33767 33257 30137 1
+MoveTo 33347.2 33257 29736.8 0
+MoveTo 33047 33257 29533.3 1
+MoveTo 32932.3 33257 29329.3 0
+MoveTo 31962 33257 29259.8 0
+MoveTo 32173.8 33257 30091.4 0
+MoveTo 32667.4 33257 30020.7 0
+
+3
+2
+leader member 28164.3 32717 33860.7
+104
+"Deliberate Engage" 
+23
+MoveTo 28164.3 32717 33860.7 0
+MoveTo 29257 32757 32143.3 1
+MoveTo 29567 32777 31317 1
+MoveTo 29667 32777 31317 1
+MoveTo 29967 32777 31317 1
+MoveTo 30067 32777 31317 1
+MoveTo 31477 32837 30153.2 1
+MoveTo 31668.8 32837 29840.9 0
+MoveTo 31622 32837 29707 1
+MoveTo 31622 32837 29607 1
+MoveTo 31717 32837 29577 1
+MoveTo 31717 32877 29477 1
+MoveTo 31727 32997 29307 1
+MoveTo 31727 33037 29207 1
+MoveTo 31727 33037 29207 0
+MoveTo 31527 33037 29207 1
+MoveTo 31527 33077 29307 1
+MoveTo 31527 33217 29507 1
+MoveTo 31527 33257 29607 1
+MoveTo 31622 33257 29607 1
+MoveTo 31622 33257 29707 1
+MoveTo 31580.4 33257 29832.7 0
+MoveTo 31695 33257 29788.4 0
+
