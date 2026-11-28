@@ -1,0 +1,15 @@
+// -------------------------------
+//      Primary Weapons File
+// -------------------------------
+
+"primary.txt"				// filename of localized header text
+6					// number of weapons
+//------------------------------------------------------------------------------------------------------
+//Description Filename	Picture Filename	Weapon Filename		# of Magazines
+//------------------------------------------------------------------------------------------------------
+"pw_mp5.txt"		"MP5N_A2.bmp"		"pw_mp5.wpn"		5
+"pw_mp5sd.txt"		"MP5SD.bmp"		"pw_mp5sd.wpn"		5
+"pw_mp5k.txt"		"MP5K_PDW.bmp"		"pw_mp5k.wpn"		5
+"pw_car15.txt"		"CAR15.bmp"		"pw_car15.wpn"		5
+"pw_m16.txt"		"M16.bmp"		"pw_m16.wpn"		5
+"pw_shotgun.txt"	"Benelli_12Guage.bmp"	"pw_shotgun.wpn"	5
